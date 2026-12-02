@@ -1,0 +1,2440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PondPhuwin Study &amp; Collector Binder</title>
+
+  <!-- Google Fonts: Instrument Serif, Eagle Lake, Covered By Your Grace, Momo Signature -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Eagle+Lake&family=Instrument+Serif:ital@0;1&family=Momo+Signature&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      /* Dusty Pink, Sage Green, Warm Espresso Brown & Dove Gray Palette */
+      --ppw-pink: #df859e;
+      --ppw-pink-soft: #fbe8ee;
+      --ppw-pink-deep: #b34f6c;
+      --ppw-green: #5b7e66;
+      --ppw-green-soft: #e6efe9;
+      --ppw-green-deep: #3b5644;
+      --ppw-brown: #5c4033;
+      --ppw-brown-dark: #36231a;
+      --ppw-brown-muted: #866b5e;
+      --ppw-gray-desk: #ece9e6;
+      --ppw-gray-paper: #fcfaf8;
+      --ppw-gray-soft: #e4e0dc;
+      --ppw-gray-border: #d2cbc4;
+
+      --font-serif: 'Instrument Serif', Georgia, serif;
+      --font-eagle: 'Eagle Lake', cursive;
+      --font-grace: 'Covered By Your Grace', cursive;
+      --font-signature: 'Momo Signature', cursive;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--ppw-brown-dark);
+      min-height: 100vh;
+      padding: 14px 16px 84px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      background-color: var(--ppw-gray-desk);
+      background-image:
+        radial-gradient(rgba(92, 64, 51, 0.08) 1px, transparent 0),
+        radial-gradient(circle at 12% 6%, rgba(223, 133, 158, 0.22), transparent 36%),
+        radial-gradient(circle at 88% 10%, rgba(91, 126, 102, 0.2), transparent 38%);
+      background-size: 22px 22px, 100% 100%, 100% 100%;
+    }
+
+    .shell {
+      max-width: 1140px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    /* ================= 1. TOP SLIM UTILITY STRIP ================= */
+    .utility-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--ppw-gray-paper);
+      border: 1px solid var(--ppw-gray-border);
+      border-bottom: 3px solid var(--ppw-brown);
+      border-radius: 18px;
+      padding: 12px 20px;
+      box-shadow: 0 6px 18px rgba(54, 35, 26, 0.07);
+    }
+
+    .brand-block {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      font-weight: 400;
+      line-height: 1.05;
+      color: var(--ppw-brown-dark);
+    }
+
+    .brand-tagline {
+      font-family: var(--font-grace);
+      font-size: 1.15rem;
+      color: var(--ppw-brown-muted);
+    }
+
+    .utility-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .coin-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--ppw-pink-soft);
+      border: 1.5px solid var(--ppw-pink);
+      color: var(--ppw-brown-dark);
+      padding: 6px 15px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      box-shadow: 0 2px 8px rgba(223, 133, 158, 0.24);
+    }
+
+    .coin-icon-img {
+      width: 22px;
+      height: 22px;
+      object-fit: contain;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .coin-word {
+      font-family: var(--font-eagle);
+      font-size: 0.8rem;
+      color: var(--ppw-brown);
+    }
+
+    .account-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--ppw-gray-soft);
+      border: 1px solid var(--ppw-gray-border);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ppw-brown);
+    }
+
+    .btn-pill {
+      border: none;
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.12s, background 0.2s, opacity 0.2s;
+    }
+
+    .btn-pill:hover {
+      transform: translateY(-1px);
+      opacity: 0.94;
+    }
+
+    .btn-brown {
+      background: var(--ppw-brown);
+      color: #fff;
+    }
+
+    .btn-green {
+      background: var(--ppw-green);
+      color: #fff;
+    }
+
+    .btn-pink {
+      background: linear-gradient(135deg, var(--ppw-pink) 0%, var(--ppw-pink-deep) 100%);
+      color: #fff;
+    }
+
+    .btn-soft {
+      background: var(--ppw-gray-soft);
+      color: var(--ppw-brown-dark);
+      border: 1px solid var(--ppw-gray-border);
+    }
+
+    /* ================= 2. HERO FOCUS COMMAND BAR (HORIZONTAL RIBBON) ================= */
+    .focus-ribbon {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: linear-gradient(120deg, var(--ppw-gray-paper) 0%, var(--ppw-green-soft) 55%, var(--ppw-pink-soft) 100%);
+      border: 1.5px solid var(--ppw-gray-border);
+      border-radius: 22px;
+      padding: 14px 22px;
+      box-shadow: 0 8px 22px rgba(54, 35, 26, 0.06);
+    }
+
+    .focus-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* Circular Analog-Inspired Progress Ring */
+    .timer-ring-wrap {
+      position: relative;
+      width: 156px;
+      height: 156px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .timer-ring-svg {
+      width: 156px;
+      height: 156px;
+      transform: rotate(-90deg);
+    }
+
+    .timer-ring-bg {
+      fill: #fff;
+      stroke: var(--ppw-gray-soft);
+      stroke-width: 7;
+    }
+
+    .timer-ring-progress {
+      fill: none;
+      stroke: var(--ppw-green);
+      stroke-width: 7;
+      stroke-linecap: round;
+      transition: stroke-dashoffset 0.35s ease, stroke 0.3s ease;
+    }
+
+    .timer-ring-text {
+      position: absolute;
+      font-family: var(--font-serif);
+      font-size: 2.65rem;
+      color: var(--ppw-brown-dark);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.5px;
+    }
+
+    .focus-controls-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .focus-caption {
+      font-family: var(--font-grace);
+      font-size: 1.15rem;
+      color: var(--ppw-brown);
+    }
+
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .preset-chip {
+      background: #fff;
+      color: var(--ppw-brown);
+      border: 1px solid var(--ppw-gray-border);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+
+    .preset-chip.active,
+    .preset-chip:hover {
+      background: var(--ppw-brown);
+      color: #fff;
+      border-color: var(--ppw-brown);
+    }
+
+    .custom-inline-box {
+      display: none;
+      align-items: center;
+      gap: 5px;
+      background: #fff;
+      border: 1px solid var(--ppw-green);
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .custom-inline-box.open {
+      display: inline-flex;
+    }
+
+    .custom-inline-input {
+      width: 52px;
+      border: none;
+      font-weight: 700;
+      font-size: 0.8rem;
+      color: var(--ppw-brown-dark);
+      text-align: center;
+      background: transparent;
+    }
+
+    .custom-inline-input:focus {
+      outline: none;
+    }
+
+    .timer-action-btns {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .focus-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .today-mini-pill {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px dashed var(--ppw-green);
+      border-radius: 16px;
+      padding: 8px 14px;
+      text-align: right;
+    }
+
+    .today-mini-label {
+      font-family: var(--font-eagle);
+      font-size: 0.68rem;
+      color: var(--ppw-brown-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .today-mini-val {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      color: var(--ppw-green-deep);
+      line-height: 1.1;
+    }
+
+    /* ================= 3. FOLDER-STYLE WORKSPACE TABS ================= */
+    .folder-tabs-bar {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      padding: 0 14px;
+      margin-bottom: -1px;
+      position: relative;
+      z-index: 5;
+      flex-wrap: wrap;
+    }
+
+    .folder-tab {
+      background: var(--ppw-gray-soft);
+      color: var(--ppw-brown-muted);
+      border: 1.5px solid var(--ppw-gray-border);
+      border-bottom: none;
+      border-radius: 16px 16px 0 0;
+      padding: 10px 20px;
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s, transform 0.15s;
+    }
+
+    .folder-tab:hover {
+      background: #f5f1ee;
+      color: var(--ppw-brown-dark);
+    }
+
+    .folder-tab.active {
+      background: var(--ppw-gray-paper);
+      color: var(--ppw-brown-dark);
+      border-top: 4px solid var(--ppw-pink);
+      padding-bottom: 12px;
+      box-shadow: 0 -4px 12px rgba(54, 35, 26, 0.04);
+    }
+
+    .workspace-board {
+      background: var(--ppw-gray-paper);
+      border: 1.5px solid var(--ppw-gray-border);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: 0 12px 30px rgba(54, 35, 26, 0.08);
+      position: relative;
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    /* ================= TAB 1: RING-BOUND COLLECTOR ALBUM SPREAD ================= */
+    .album-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1.5px dashed var(--ppw-gray-border);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      background: var(--ppw-gray-soft);
+      color: var(--ppw-brown);
+      border: 1px solid var(--ppw-gray-border);
+      border-radius: 999px;
+      padding: 5px 13px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+
+    .filter-pill.active,
+    .filter-pill:hover {
+      background: var(--ppw-green);
+      color: #fff;
+      border-color: var(--ppw-green);
+    }
+
+    .album-pagination {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ppw-brown);
+    }
+
+    /* Ring-Bound Spread Container */
+    .ring-binder-spread {
+      position: relative;
+      background: linear-gradient(90deg, #f7f3f0 0%, #fcfaf8 48%, #e9e3de 50%, #fcfaf8 52%, #f7f3f0 100%);
+      border: 2px solid var(--ppw-brown);
+      border-radius: 20px;
+      padding: 22px 20px;
+      box-shadow: inset 0 0 24px rgba(92, 64, 51, 0.08);
+    }
+
+    .binder-rings-strip {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      margin-bottom: 14px;
+      padding: 4px 0;
+    }
+
+    .binder-ring {
+      width: 34px;
+      height: 12px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #b8b0aa 0%, #6d655f 55%, #cfc8c2 100%);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+    }
+
+    /* 9-Pocket / Multi-Pocket Photocard Grid */
+    .album-pockets-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    @media (max-width: 720px) {
+      .album-pockets-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+    }
+
+    .pocket-sleeve {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1.5px solid rgba(210, 203, 196, 0.9);
+      border-radius: 16px;
+      padding: 10px;
+      box-shadow: inset 0 1px 4px rgba(255, 255, 255, 0.9), 0 3px 10px rgba(54, 35, 26, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .photocard {
+      width: 100%;
+      aspect-ratio: 55 / 85;
+      border-radius: 12px;
+      overflow: hidden;
+      position: relative;
+      background: #e9e4df;
+      border: 1.5px solid var(--ppw-gray-border);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .photocard.unlocked {
+      cursor: pointer;
+      border-color: var(--ppw-green);
+    }
+
+    .photocard.unlocked:hover {
+      transform: translateY(-4px) rotate(-1deg) scale(1.02);
+      box-shadow: 0 10px 22px rgba(91, 126, 102, 0.3);
+    }
+
+    .photocard img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photocard.locked {
+      border: 1.5px dashed var(--ppw-pink-deep);
+      cursor: pointer;
+    }
+
+    .photocard.locked img.blurred-preview {
+      filter: blur(15px) brightness(0.76) saturate(0.85);
+      transform: scale(1.16);
+      pointer-events: none;
+    }
+
+    .locked-frosted-badge {
+      position: absolute;
+      inset: 0;
+      background: rgba(54, 35, 26, 0.22);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 8px;
+    }
+
+    .locked-frosted-badge span.lock-icon {
+      font-size: 1.6rem;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+    }
+
+    .locked-frosted-badge span.lock-tag {
+      font-family: var(--font-eagle);
+      font-size: 0.66rem;
+      color: #fff;
+      background: rgba(54, 35, 26, 0.75);
+      padding: 2px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.6px;
+    }
+
+    .pocket-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--ppw-brown);
+      padding: 0 2px;
+    }
+
+    .pocket-tag {
+      font-family: var(--font-grace);
+      font-size: 1rem;
+      color: var(--ppw-brown-muted);
+    }
+
+    /* ================= TAB 2: PACK BOUTIQUE (FOIL BOOSTER ENVELOPES) ================= */
+    .boutique-header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .boutique-title {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 400;
+    }
+
+    .boutique-sub {
+      font-family: var(--font-grace);
+      font-size: 1.25rem;
+      color: var(--ppw-brown-muted);
+    }
+
+    .foil-packs-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 16px;
+    }
+
+    .foil-envelope {
+      position: relative;
+      border-radius: 18px;
+      border: 2px solid var(--ppw-brown);
+      padding: 18px 14px 16px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(160deg, #fff 0%, var(--ppw-pink-soft) 100%);
+      box-shadow: 0 8px 18px rgba(54, 35, 26, 0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+      overflow: hidden;
+    }
+
+    .foil-envelope::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 12px;
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(92, 64, 51, 0.16),
+        rgba(92, 64, 51, 0.16) 6px,
+        transparent 6px,
+        transparent 12px
+      );
+      border-bottom: 1px dashed rgba(92, 64, 51, 0.35);
+    }
+
+    .foil-envelope:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(54, 35, 26, 0.14);
+    }
+
+    .foil-envelope.phuwin-style {
+      background: linear-gradient(160deg, #fff 0%, var(--ppw-green-soft) 100%);
+    }
+
+    .foil-envelope.duo-style {
+      background: linear-gradient(160deg, #fff 0%, #ede3dc 100%);
+    }
+
+    .foil-envelope.special-style {
+      background: linear-gradient(160deg, #fff 0%, var(--ppw-gray-soft) 100%);
+    }
+
+    .foil-envelope.mystery-style {
+      background: linear-gradient(145deg, var(--ppw-pink-soft) 0%, #fff 50%, var(--ppw-green-soft) 100%);
+      border-color: var(--ppw-green-deep);
+    }
+
+    .envelope-emblem {
+      width: 100%;
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 6px;
+    }
+
+    .envelope-pack-image {
+      display: none;
+      max-width: 100%;
+      max-height: 76px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .envelope-pack-fallback {
+      font-size: 2.3rem;
+      line-height: 1;
+    }
+
+    .envelope-title {
+      font-family: var(--font-eagle);
+      font-size: 0.92rem;
+      color: var(--ppw-brown-dark);
+    }
+
+    .envelope-remaining {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ppw-brown-muted);
+      background: rgba(255, 255, 255, 0.78);
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--ppw-gray-border);
+    }
+
+    @keyframes packTearShake {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      20% { transform: rotate(-4deg) scale(1.04); }
+      40% { transform: rotate(4deg) scale(1.06); }
+      60% { transform: rotate(-3deg) scale(1.05); }
+      80% { transform: rotate(3deg) scale(1.03); }
+    }
+
+    .foil-envelope.tearing {
+      animation: packTearShake 0.45s ease-in-out;
+    }
+
+    /* ================= TAB 3: FULL-WIDTH STUDY JOURNAL ================= */
+    .journal-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    @media (max-width: 760px) {
+      .journal-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .journal-stats-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .journal-stat-card {
+      background: #fff;
+      border: 1.5px solid var(--ppw-gray-border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .journal-stat-card.green-tint {
+      background: var(--ppw-green-soft);
+      border-color: #b8cdbf;
+    }
+
+    .journal-stat-card.pink-tint {
+      background: var(--ppw-pink-soft);
+      border-color: #eab9c7;
+    }
+
+    .journal-stat-label {
+      font-family: var(--font-eagle);
+      font-size: 0.75rem;
+      color: var(--ppw-brown-muted);
+      text-transform: uppercase;
+    }
+
+    .journal-stat-big {
+      font-family: var(--font-serif);
+      font-size: 2.5rem;
+      color: var(--ppw-brown-dark);
+      line-height: 1.1;
+      margin-top: 4px;
+    }
+
+    .journal-chart-card {
+      background: #fff;
+      border: 1.5px solid var(--ppw-gray-border);
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .week-bars-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 10px;
+      align-items: end;
+      background: var(--ppw-gray-paper);
+      padding: 16px 12px 10px;
+      border-radius: 14px;
+      border: 1px dashed var(--ppw-gray-border);
+      margin-top: 12px;
+    }
+
+    .day-bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .day-bar-time {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--ppw-brown);
+      min-height: 16px;
+    }
+
+    .day-bar-track {
+      width: 100%;
+      max-width: 28px;
+      height: 110px;
+      background: var(--ppw-gray-soft);
+      border-radius: 12px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      padding: 3px;
+    }
+
+    .day-bar-fill {
+      width: 100%;
+      background: linear-gradient(180deg, var(--ppw-green) 0%, var(--ppw-green-deep) 100%);
+      border-radius: 9px;
+      transition: height 0.35s ease;
+      min-height: 6px;
+    }
+
+    .day-bar-col.is-today .day-bar-fill {
+      background: linear-gradient(180deg, var(--ppw-pink) 0%, var(--ppw-pink-deep) 100%);
+    }
+
+    .day-bar-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--ppw-brown-muted);
+    }
+
+    .day-bar-col.is-today .day-bar-label {
+      background: var(--ppw-pink-deep);
+      color: #fff;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    /* ================= 4. BOTTOM FOOTER BAR ================= */
+    .bottom-footer {
+      background: var(--ppw-gray-paper);
+      border: 1px solid var(--ppw-gray-border);
+      border-radius: 20px;
+      padding: 16px 22px;
+      box-shadow: 0 6px 18px rgba(54, 35, 26, 0.06);
+    }
+
+    .footer-progress-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--ppw-brown-dark);
+      margin-bottom: 6px;
+    }
+
+    .footer-progress-track {
+      width: 100%;
+      height: 12px;
+      background: var(--ppw-gray-soft);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--ppw-gray-border);
+      margin-bottom: 14px;
+    }
+
+    .footer-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--ppw-pink) 0%, var(--ppw-green) 100%);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .footer-links-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--ppw-gray-border);
+      font-size: 0.85rem;
+    }
+
+    .social-handles {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .social-handles a {
+      color: var(--ppw-brown);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .social-handles a:hover {
+      color: var(--ppw-pink-deep);
+      text-decoration: underline;
+    }
+
+    .built-with-ai-tag {
+      font-family: var(--font-signature);
+      font-size: 1.15rem;
+      color: var(--ppw-green-deep);
+      background: var(--ppw-green-soft);
+      border: 1px solid #bfd1c5;
+      padding: 3px 14px;
+      border-radius: 999px;
+    }
+
+    /* ================= 5. FLOATING WIDGETS (BOTTOM-LEFT GUIDE & BOTTOM-RIGHT STICKERS) ================= */
+    .floating-left {
+      position: fixed;
+      bottom: 16px;
+      left: 16px;
+      z-index: 160;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .floating-right {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      z-index: 160;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+    }
+
+    .fab-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      border: 1.5px solid var(--ppw-brown);
+      background: var(--ppw-gray-paper);
+      color: var(--ppw-brown-dark);
+      font-weight: 700;
+      font-size: 0.83rem;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(54, 35, 26, 0.18);
+      transition: transform 0.15s, background 0.2s;
+    }
+
+    .fab-pill:hover {
+      transform: translateY(-2px);
+      background: var(--ppw-pink-soft);
+    }
+
+    .fab-pill.stickers-btn {
+      background: var(--ppw-green);
+      color: #fff;
+      border-color: var(--ppw-green-deep);
+    }
+
+    .fab-pill.stickers-btn:hover {
+      background: var(--ppw-green-deep);
+    }
+
+    .floating-card {
+      display: none;
+      width: min(320px, calc(100vw - 32px));
+      background: var(--ppw-gray-paper);
+      border: 1.5px solid var(--ppw-brown);
+      border-top: 5px solid var(--ppw-pink);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: 0 12px 28px rgba(54, 35, 26, 0.22);
+      font-size: 0.83rem;
+      line-height: 1.45;
+    }
+
+    .floating-card.open {
+      display: block;
+    }
+
+    .floating-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .floating-card-head h3 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 400;
+    }
+
+    .floating-card ol {
+      padding-left: 18px;
+      color: var(--ppw-brown);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .sticker-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+      margin: 10px 0;
+    }
+
+    .sticker-emoji-btn {
+      background: #fff;
+      border: 1px solid var(--ppw-gray-border);
+      border-radius: 10px;
+      padding: 6px 0;
+      font-size: 1.25rem;
+      cursor: pointer;
+      transition: transform 0.12s, background 0.15s;
+    }
+
+    .sticker-emoji-btn:hover {
+      background: var(--ppw-pink-soft);
+      transform: scale(1.08);
+    }
+
+    .sticker-url-row {
+      display: flex;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .sticker-url-input {
+      flex: 1;
+      padding: 7px 9px;
+      border-radius: 9px;
+      border: 1px solid var(--ppw-gray-border);
+      font-size: 0.8rem;
+      background: #fff;
+      color: var(--ppw-brown-dark);
+    }
+
+    /* Draggable Public Sticker Stage */
+    #stickerStage {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 130;
+    }
+
+    .dropped-sticker {
+      position: absolute;
+      pointer-events: auto;
+      cursor: grab;
+      user-select: none;
+      touch-action: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dropped-sticker:active {
+      cursor: grabbing;
+      transform: scale(1.08);
+    }
+
+    .dropped-sticker .sticker-emoji {
+      font-size: 2.2rem;
+      filter: drop-shadow(0 3px 6px rgba(54, 35, 26, 0.22));
+    }
+
+    .dropped-sticker img {
+      width: 66px;
+      height: 66px;
+      object-fit: contain;
+      pointer-events: none;
+      filter: drop-shadow(0 3px 6px rgba(54, 35, 26, 0.22));
+    }
+
+    .dropped-sticker .del-sticker {
+      position: absolute;
+      top: -6px;
+      right: -6px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--ppw-brown-dark);
+      color: #fff;
+      border: none;
+      font-size: 11px;
+      line-height: 1;
+      cursor: pointer;
+      opacity: 0;
+      transition: opacity 0.15s;
+    }
+
+    .dropped-sticker:hover .del-sticker {
+      opacity: 1;
+    }
+
+    /* ================= ICONIC REVEAL & MODALS ================= */
+    @keyframes iconicRevealFlip {
+      0% {
+        opacity: 0;
+        transform: scale(0.55) rotateY(165deg);
+        filter: blur(16px) brightness(1.6);
+      }
+      55% {
+        opacity: 1;
+        transform: scale(1.06) rotateY(-8deg);
+        filter: blur(2px) brightness(1.18);
+      }
+      80% {
+        transform: scale(0.98) rotateY(3deg);
+        filter: blur(0px) brightness(1.04);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) rotateY(0deg);
+        filter: blur(0px) brightness(1);
+      }
+    }
+
+    @keyframes revealGlow {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(223, 133, 158, 0.65), 0 12px 28px rgba(91, 126, 102, 0.35);
+      }
+      50% {
+        box-shadow: 0 0 26px 10px rgba(223, 133, 158, 0.45), 0 12px 28px rgba(91, 126, 102, 0.45);
+      }
+    }
+
+    .iconic-reveal-card {
+      animation: iconicRevealFlip 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards, revealGlow 2.2s ease-in-out infinite 0.85s;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(54, 35, 26, 0.68);
+      backdrop-filter: blur(3px);
+      justify-content: center;
+      align-items: center;
+      z-index: 220;
+      padding: 16px;
+    }
+
+    .modal-content {
+      background: var(--ppw-gray-paper);
+      color: var(--ppw-brown-dark);
+      padding: 24px;
+      border-radius: 22px;
+      border: 1px solid var(--ppw-gray-border);
+      border-top: 6px solid var(--ppw-pink);
+      text-align: center;
+      max-width: 370px;
+      width: 100%;
+      box-shadow: 0 18px 42px rgba(54, 35, 26, 0.25);
+    }
+
+    .pulled-card-container {
+      width: 175px;
+      height: 270px;
+      margin: 14px auto;
+      perspective: 900px;
+    }
+
+    .view-card-container {
+      width: 235px;
+      height: 362px;
+      margin: 14px auto;
+    }
+
+    .auth-form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .auth-input {
+      padding: 10px 12px;
+      border: 1px solid var(--ppw-gray-border);
+      background: #fff;
+      color: var(--ppw-brown-dark);
+      border-radius: 10px;
+      font-size: 0.9rem;
+    }
+
+    .auth-input:focus {
+      outline: none;
+      border-color: var(--ppw-pink-deep);
+    }
+
+    .toast-banner {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-130%);
+      background: var(--ppw-brown-dark);
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 8px 22px rgba(54, 35, 26, 0.25);
+      z-index: 300;
+      transition: transform 0.25s ease;
+      pointer-events: none;
+    }
+
+    .toast-banner.show {
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toast-banner" id="toastBanner"></div>
+
+  <!-- Draggable Public Sticker Layer -->
+  <div id="stickerStage"></div>
+
+  <!-- 1. TOP SLIM UTILITY STRIP -->
+  <header class="shell utility-strip">
+    <div class="brand-block">
+      <h1 class="brand-title">PondPhuwin Study &amp; Collector Binder</h1>
+      <span class="brand-tagline">Focus deeply, earn Coins, and unblur your PondPhuwin album</span>
+    </div>
+
+    <div class="utility-actions">
+      <div class="coin-pill">
+        <img id="coinIconImg" class="coin-icon-img" alt="Coin" />
+        <span><span id="coinCount">0</span> <span class="coin-word">Coins</span></span>
+      </div>
+
+      <span class="account-chip" id="userEmail">Guest Mode</span>
+      <button type="button" class="btn-pill btn-brown" id="loginBtn">Log In</button>
+      <button type="button" class="btn-pill btn-green" id="signupBtn">Sign Up</button>
+    </div>
+  </header>
+
+  <!-- 2. HERO FOCUS COMMAND BAR (FULL-WIDTH HORIZONTAL RIBBON) -->
+  <section class="shell focus-ribbon" aria-label="Study Timer Ribbon">
+    <div class="focus-left">
+      <div class="timer-ring-wrap">
+        <svg class="timer-ring-svg" viewBox="0 0 100 100">
+          <circle class="timer-ring-bg" cx="50" cy="50" r="42"></circle>
+          <circle class="timer-ring-progress" id="timerRingProgress" cx="50" cy="50" r="42" stroke-dasharray="263.89" stroke-dashoffset="0"></circle>
+        </svg>
+        <div class="timer-ring-text" id="timer">25:00</div>
+      </div>
+
+      <div class="focus-controls-stack">
+        <span class="focus-caption">Earn 10 Coins every 5 minutes studied (runs smoothly across tabs)</span>
+        <div class="preset-row">
+          <button type="button" class="preset-chip active" data-minutes="25">25m</button>
+          <button type="button" class="preset-chip" data-minutes="30">30m</button>
+          <button type="button" class="preset-chip" data-minutes="60">60m</button>
+          <button type="button" class="preset-chip" id="customPresetBtn">Custom</button>
+
+          <div class="custom-inline-box" id="customInlineBox">
+            <input type="number" id="customMinutesInput" class="custom-inline-input" min="1" max="180" value="45" />
+            <button type="button" class="btn-pill btn-green" id="applyCustomBtn" style="padding: 3px 10px; font-size: 0.74rem;">Set</button>
+          </div>
+        </div>
+
+        <div class="timer-action-btns">
+          <button type="button" class="btn-pill btn-pink" id="startBtn" style="padding: 8px 18px;">Start</button>
+          <button type="button" class="btn-pill btn-soft" id="resetBtn" style="padding: 8px 16px;">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="focus-right">
+      <div class="today-mini-pill">
+        <div class="today-mini-label" id="todayDateLabel">Today's Focus</div>
+        <div class="today-mini-val" id="todayStudyDisplay">0m</div>
+      </div>
+      <button type="button" class="btn-pill btn-brown" id="quickPullBtn" style="padding: 11px 16px;">
+        🎲 Pull 1 Pack (50 Coins)
+      </button>
+    </div>
+  </section>
+
+  <!-- 3. CENTER WORKSPACE WITH 3 FOLDER-STYLE TABS -->
+  <main class="shell">
+    <nav class="folder-tabs-bar" aria-label="Workspace Sections">
+      <button type="button" class="folder-tab active" data-tab="album">📖 Collector Album</button>
+      <button type="button" class="folder-tab" data-tab="boutique">🎁 Pack Boutique</button>
+      <button type="button" class="folder-tab" data-tab="journal">📊 Study Journal</button>
+    </nav>
+
+    <div class="workspace-board">
+
+      <!-- TAB 1: RING-BOUND COLLECTOR ALBUM SPREAD -->
+      <div class="tab-panel active" id="panel-album">
+        <div class="album-toolbar">
+          <div class="filter-pills" id="binderFilters">
+            <button type="button" class="filter-pill active" data-filter="all">All (60)</button>
+            <button type="button" class="filter-pill" data-filter="pond">Pond (15)</button>
+            <button type="button" class="filter-pill" data-filter="phuwin">Phuwin (15)</button>
+            <button type="button" class="filter-pill" data-filter="duo">Duo (15)</button>
+            <button type="button" class="filter-pill" data-filter="special">Special (15)</button>
+          </div>
+
+          <div class="album-pagination">
+            <button type="button" class="btn-pill btn-soft" id="prevPageBtn" style="padding: 5px 11px;">◀ Prev</button>
+            <span id="pageIndicator">Page 1 / 7</span>
+            <button type="button" class="btn-pill btn-soft" id="nextPageBtn" style="padding: 5px 11px;">Next ▶</button>
+            <button type="button" class="btn-pill btn-brown" id="toggleSpreadBtn" style="padding: 5px 11px;">Show All</button>
+          </div>
+        </div>
+
+        <div class="ring-binder-spread">
+          <div class="binder-rings-strip" aria-hidden="true">
+            <span class="binder-ring"></span>
+            <span class="binder-ring"></span>
+            <span class="binder-ring"></span>
+            <span class="binder-ring"></span>
+            <span class="binder-ring"></span>
+            <span class="binder-ring"></span>
+          </div>
+
+          <div class="album-pockets-grid" id="binderGrid"></div>
+        </div>
+      </div>
+
+      <!-- TAB 2: PACK BOUTIQUE (FOIL BOOSTER ENVELOPES) -->
+      <div class="tab-panel" id="panel-boutique">
+        <div class="boutique-header">
+          <h2 class="boutique-title">🎁 PondPhuwin Foil Pack Boutique</h2>
+          <p class="boutique-sub">Each booster envelope costs 50 Coins and reveals 1 guaranteed uncollected photocard</p>
+        </div>
+
+        <div class="foil-packs-row">
+          <div class="foil-envelope" id="env-pond">
+            <div class="envelope-emblem"><img class="envelope-pack-image" data-pack-image="pond" alt="Pond Pack artwork" /><span class="envelope-pack-fallback">🌸</span></div>
+            <div class="envelope-title">Pond Pack</div>
+            <div class="envelope-remaining" id="rem-pond">15 / 15 left</div>
+            <button type="button" class="btn-pill btn-pink" data-pack="pond">Tear Open (50 Coins)</button>
+          </div>
+
+          <div class="foil-envelope phuwin-style" id="env-phuwin">
+            <div class="envelope-emblem"><img class="envelope-pack-image" data-pack-image="phuwin" alt="Phuwin Pack artwork" /><span class="envelope-pack-fallback">🌿</span></div>
+            <div class="envelope-title">Phuwin Pack</div>
+            <div class="envelope-remaining" id="rem-phuwin">15 / 15 left</div>
+            <button type="button" class="btn-pill btn-green" data-pack="phuwin">Tear Open (50 Coins)</button>
+          </div>
+
+          <div class="foil-envelope duo-style" id="env-duo">
+            <div class="envelope-emblem"><img class="envelope-pack-image" data-pack-image="duo" alt="PondPhuwin Duo artwork" /><span class="envelope-pack-fallback">🤎</span></div>
+            <div class="envelope-title">PondPhuwin Duo</div>
+            <div class="envelope-remaining" id="rem-duo">15 / 15 left</div>
+            <button type="button" class="btn-pill btn-brown" data-pack="duo">Tear Open (50 Coins)</button>
+          </div>
+
+          <div class="foil-envelope special-style" id="env-special">
+            <div class="envelope-emblem"><img class="envelope-pack-image" data-pack-image="special" alt="Special Eras Pack artwork" /><span class="envelope-pack-fallback">✨</span></div>
+            <div class="envelope-title">Special Eras Pack</div>
+            <div class="envelope-remaining" id="rem-special">15 / 15 left</div>
+            <button type="button" class="btn-pill btn-brown" data-pack="special">Tear Open (50 Coins)</button>
+          </div>
+
+          <div class="foil-envelope mystery-style" id="env-random">
+            <div class="envelope-emblem"><img class="envelope-pack-image" data-pack-image="random" alt="Mystery Mix Pack artwork" /><span class="envelope-pack-fallback">🎲</span></div>
+            <div class="envelope-title">Mystery Mix Pack</div>
+            <div class="envelope-remaining" id="rem-random">60 / 60 left</div>
+            <button type="button" class="btn-pill btn-pink" data-pack="random">Tear Open (50 Coins)</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: FULL-WIDTH STUDY JOURNAL -->
+      <div class="tab-panel" id="panel-journal">
+        <div class="journal-grid">
+          <div class="journal-stats-col">
+            <div class="journal-stat-card green-tint">
+              <div class="journal-stat-label">Today's Focus</div>
+              <div class="journal-stat-big" id="journalTodayBig">0m</div>
+            </div>
+
+            <div class="journal-stat-card pink-tint">
+              <div class="journal-stat-label">7-Day Study Total</div>
+              <div class="journal-stat-big" id="weeklyTotalBadge">0m</div>
+            </div>
+
+            <div class="journal-stat-card">
+              <div class="journal-stat-label">Binder Milestone</div>
+              <div class="journal-stat-big" id="journalMilestoneBig">0 / 60</div>
+            </div>
+          </div>
+
+          <div class="journal-chart-card">
+            <div>
+              <h2 style="font-family: var(--font-serif); font-size: 1.85rem; font-weight: 400;">📅 Past 7 Days Focus Log</h2>
+              <p style="font-family: var(--font-grace); font-size: 1.15rem; color: var(--ppw-brown-muted);">
+                Your daily study sessions are tracked automatically in your local timezone
+              </p>
+            </div>
+            <div class="week-bars-grid" id="weekBarsGrid"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- 4. BOTTOM FOOTER BAR (PROGRESS BAR ABOVE SOCIAL LINKS & BUILT WITH AI TAG) -->
+  <footer class="shell bottom-footer">
+    <div class="footer-progress-head">
+      <span id="binderProgress">Collected: 0 / 60 photocards</span>
+      <span id="binderPercent">0%</span>
+    </div>
+    <div class="footer-progress-track">
+      <div class="footer-progress-fill" id="binderProgressBar"></div>
+    </div>
+
+    <div class="footer-links-row">
+      <div class="social-handles">
+        <a href="https://www.instagram.com/pp.n0te" target="_blank" rel="noopener noreferrer">Instagram: @pp.n0te</a>
+        <span>•</span>
+        <a href="https://www.youtube.com/@pp.n0te" target="_blank" rel="noopener noreferrer">YouTube: @pp.n0te</a>
+        <span>•</span>
+        <a href="https://www.tiktok.com/@1lyan1a" target="_blank" rel="noopener noreferrer">TikTok: @1lyan1a</a>
+      </div>
+      <span class="built-with-ai-tag">Built with AI</span>
+    </div>
+  </footer>
+
+  <!-- 5A. FLOATING HOW-TO-USE GUIDE (BOTTOM-LEFT) -->
+  <div class="floating-left">
+    <div class="floating-card" id="guidePopover">
+      <div class="floating-card-head">
+        <h3>✨ How to Use</h3>
+        <button type="button" id="closeGuideBtn" style="border:none; background:none; font-size:1.1rem; cursor:pointer; color:var(--ppw-brown);">✕</button>
+      </div>
+      <ol>
+        <li><strong>Start Studying:</strong> Pick a preset in the top ribbon and click <em>Start</em>. The timer keeps running even if you switch tabs!</li>
+        <li><strong>Collect Coins:</strong> Earn <strong>10 Coins</strong> for every 5 minutes studied.</li>
+        <li><strong>Unblur Cards:</strong> Open <em>Pack Boutique</em> (50 Coins) to tear open a pack and reveal blurred photocards.</li>
+        <li><strong>Decorate:</strong> Click <em>Stickers &amp; Emojis</em> on the right to drop draggable emojis or sticker PNG links anywhere.</li>
+      </ol>
+    </div>
+
+    <button type="button" class="fab-pill" id="toggleGuideBtn">❓ How to Use</button>
+  </div>
+
+  <!-- 5B. FLOATING STICKERS & EMOJIS DRAWER (BOTTOM-RIGHT) -->
+  <div class="floating-right">
+    <div class="floating-card" id="stickersDrawer">
+      <div class="floating-card-head">
+        <h3>🎀 Stickers &amp; Emojis</h3>
+        <button type="button" id="closeStickersBtn" style="border:none; background:none; font-size:1.1rem; cursor:pointer; color:var(--ppw-brown);">✕</button>
+      </div>
+      <p style="font-size:0.78rem; color:var(--ppw-brown-muted);">Tap an emoji or paste a sticker PNG link to drop &amp; drag on your desk:</p>
+
+      <div class="sticker-grid" id="stickerPalette"></div>
+
+      <div class="sticker-url-row">
+        <input type="url" id="stickerPngInput" class="sticker-url-input" placeholder="Paste sticker PNG URL..." />
+        <button type="button" class="btn-pill btn-green" id="addStickerPngBtn">Add PNG</button>
+      </div>
+
+      <div style="margin-top:10px; display:flex; justify-content:flex-end;">
+        <button type="button" class="btn-pill btn-soft" id="clearStickersBtn" style="font-size:0.74rem; padding:5px 10px;">Clear Stickers</button>
+      </div>
+    </div>
+
+    <button type="button" class="fab-pill stickers-btn" id="toggleStickersBtn">🎀 Stickers &amp; Emojis</button>
+  </div>
+
+  <!-- ICONIC CARD PULL REVEAL MODAL -->
+  <div class="modal" id="pullModal">
+    <div class="modal-content">
+      <h2 style="font-family:var(--font-serif); font-size:1.95rem; font-weight:400;">🎉 Photocard Unlocked!</h2>
+      <div class="pulled-card-container">
+        <div class="photocard iconic-reveal-card" id="modalCardSlot"></div>
+      </div>
+      <h3 id="modalCardName" style="font-family:var(--font-eagle); font-size:0.98rem; margin-bottom:14px; color:var(--ppw-brown);">Card Name</h3>
+      <button type="button" class="btn-pill btn-pink" id="closePullModalBtn" style="padding: 10px 20px;">Collect &amp; Save</button>
+    </div>
+  </div>
+
+  <!-- ENLARGED PHOTOCARD VIEWER MODAL -->
+  <div class="modal" id="viewModal">
+    <div class="modal-content" style="max-width: 320px;">
+      <h2 id="viewCardName" style="font-family:var(--font-serif); font-size:1.75rem; font-weight:400;">Card Name</h2>
+      <div class="view-card-container">
+        <div class="photocard" id="viewCardSlot" style="width:100%; height:100%;"></div>
+      </div>
+      <button type="button" class="btn-pill btn-brown" id="closeViewModalBtn" style="padding: 9px 20px;">Close</button>
+    </div>
+  </div>
+
+  <!-- EMAIL SIGN-UP / LOG-IN MODAL -->
+  <div class="modal" id="authModal">
+    <div class="modal-content">
+      <h2 id="authModalTitle" style="font-family:var(--font-serif); font-size:1.9rem; font-weight:400;">Log In</h2>
+      <p style="font-size:0.8rem; color:var(--ppw-brown-muted); margin-top:4px;">Save your Coins, unlocked cards &amp; study streak with your email.</p>
+      <form class="auth-form" id="authForm">
+        <input type="email" id="authEmail" class="auth-input" placeholder="Email address" required />
+        <input type="password" id="authPassword" class="auth-input" placeholder="Password" required />
+        <button type="submit" class="btn-pill btn-pink" id="authSubmitBtn" style="padding: 10px;">Submit</button>
+        <button type="button" class="btn-pill btn-soft" id="closeAuthModalBtn" style="padding: 9px;">Cancel</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    /* ====================================================================
+       0. CUSTOM COIN PNG LINK (PASTE YOUR PERMPOON COIN PNG URL BELOW)
+       ==================================================================== */
+    const COIN_ICON_URL = '';
+
+    /* ====================================================================
+       PACK BOUTIQUE ENVELOPE IMAGE LINKS (PASTE DIRECT IMAGE URLS BELOW)
+       Leave a link empty to show the original emoji fallback.
+       ==================================================================== */
+    const packEnvelopeImages = {
+      pond: '',
+      phuwin: '',
+      duo: '',
+      special: '',
+      random: ''
+    };
+
+    document.querySelectorAll('.envelope-pack-image').forEach((img) => {
+      const url = (packEnvelopeImages[img.dataset.packImage] || '').trim();
+      const fallback = img.nextElementSibling;
+
+      if (url) {
+        img.onerror = () => {
+          img.style.display = 'none';
+          if (fallback) fallback.style.display = 'inline';
+        };
+        img.onload = () => {
+          img.style.display = 'block';
+          if (fallback) fallback.style.display = 'none';
+        };
+        img.src = url;
+      } else if (fallback) {
+        fallback.style.display = 'inline';
+      }
+    });
+
+    /* ====================================================================
+       1. PONDPHUWIN PHOTOCARD IMAGE LINKS (PASTE 15 IMAGE URLS PER PACK)
+       ==================================================================== */
+    const packImages = {
+      pond: [
+        'https://i.pinimg.com/736x/48/21/1c/48211c01e10cb6c0e881e5b1aa799000.jpg',
+        '', '', '', '', '', '', '', '', '', '', '', '', '', ''
+      ],
+      phuwin: [
+        '', '', '', '', '', '', '', '', '', '', '', '', '', '', ''
+      ],
+      duo: [
+        '', '', '', '', '', '', '', '', '', '', '', '', '', '', ''
+      ],
+      special: [
+        '', '', '', '', '', '', '', '', '', '', '', '', '', '', ''
+      ]
+    };
+
+    /* ====================================================================
+       2. AUTOMATIC DATABASE BUILDER (15 PER PACK x 4 PACKS = 60 CARDS)
+       ==================================================================== */
+    const packs = [
+      { key: 'pond', name: 'Pond', color: 'DF859E' },
+      { key: 'phuwin', name: 'Phuwin', color: '5B7E66' },
+      { key: 'duo', name: 'PondPhuwin Duo', color: '5C4033' },
+      { key: 'special', name: 'Special Eras', color: '7B7470' }
+    ];
+
+    const cardsDatabase = [];
+
+    packs.forEach((p) => {
+      const imgList = packImages[p.key] || [];
+
+      for (let i = 1; i <= 15; i++) {
+        const rawUrl = imgList[i - 1] ? imgList[i - 1].trim() : '';
+        const cardImg = rawUrl !== ''
+          ? rawUrl
+          : `https://placehold.co/165x255/${p.color}/FFFFFF?text=${encodeURIComponent(p.name + ' #' + i)}`;
+
+        cardsDatabase.push({
+          id: `${p.key}_${i}`,
+          name: `${p.name} #${i}`,
+          member: p.name,
+          pack: p.key,
+          image: cardImg
+        });
+      }
+    });
+
+    /* ====================================================================
+       SAFE STORAGE HELPER (IN-MEMORY FALLBACK IF LOCALSTORAGE IS BLOCKED)
+       ==================================================================== */
+    const memoryFallback = {};
+    function storageGet(key) {
+      try {
+        return window.localStorage.getItem(key);
+      } catch (e) {
+        return Object.prototype.hasOwnProperty.call(memoryFallback, key) ? memoryFallback[key] : null;
+      }
+    }
+
+    function storageSet(key, val) {
+      try {
+        window.localStorage.setItem(key, val);
+      } catch (e) {
+        memoryFallback[key] = val;
+      }
+    }
+
+    function storageRemove(key) {
+      try {
+        window.localStorage.removeItem(key);
+      } catch (e) {
+        delete memoryFallback[key];
+      }
+    }
+
+    /* ====================================================================
+       COIN ICON INITIALIZER & TOAST NOTIFICATION
+       ==================================================================== */
+    const DEFAULT_COIN_SVG =
+      'data:image/svg+xml;utf8,' +
+      encodeURIComponent(
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">' +
+        '<circle cx="32" cy="32" r="29" fill="#FDE68A" stroke="#5C4033" stroke-width="4"/>' +
+        '<circle cx="32" cy="32" r="21" fill="none" stroke="#B34F6C" stroke-width="2" stroke-dasharray="4 3"/>' +
+        '<text x="32" y="40" text-anchor="middle" font-size="24" font-family="Georgia, serif" font-weight="bold" fill="#36231A">C</text>' +
+        '</svg>'
+      );
+
+    function initCoinIcon() {
+      const img = document.getElementById('coinIconImg');
+      const customUrl = COIN_ICON_URL.trim();
+      img.onerror = () => {
+        img.src = DEFAULT_COIN_SVG;
+      };
+      img.src = customUrl !== '' ? customUrl : DEFAULT_COIN_SVG;
+    }
+
+    let toastTimeout = null;
+    function showToast(message) {
+      const el = document.getElementById('toastBanner');
+      el.textContent = message;
+      el.classList.add('show');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        el.classList.remove('show');
+      }, 3000);
+    }
+
+    /* ====================================================================
+       TIMEZONE-AWARE STUDY HISTORY HELPERS
+       ==================================================================== */
+    function getLocalDateKey(dateObj = new Date()) {
+      const year = dateObj.getFullYear();
+      const month = String(dateObj.getMonth() + 1).padStart(2, '0');
+      const day = String(dateObj.getDate()).padStart(2, '0');
+      return `${year}-${month}-${day}`;
+    }
+
+    function formatStudyDuration(totalSeconds) {
+      const totalMins = Math.floor(totalSeconds / 60);
+      if (totalMins < 60) {
+        return `${totalMins}m`;
+      }
+      const hrs = Math.floor(totalMins / 60);
+      const mins = totalMins % 60;
+      return mins > 0 ? `${hrs}h ${mins}m` : `${hrs}h`;
+    }
+
+    /* ====================================================================
+       EMAIL SIGN-UP / LOG-IN & GUEST PERSISTENCE SYSTEM
+       ==================================================================== */
+    let usersDb = {};
+    try {
+      usersDb = JSON.parse(storageGet('ppw_users_db')) || {};
+    } catch (e) {
+      usersDb = {};
+    }
+    let currentUser = storageGet('ppw_current_user') || null;
+    let authMode = 'login';
+
+    let coins = 0;
+    let unlockedCardIds = [];
+    let studyHistory = {};
+    let placedStickers = [];
+
+    let activeBinderFilter = 'all';
+    let currentAlbumPage = 1;
+    let showAllPockets = false;
+    const POCKETS_PER_PAGE = 9;
+
+    function initUserSession() {
+      const emailElem = document.getElementById('userEmail');
+      const loginBtn = document.getElementById('loginBtn');
+      const signupBtn = document.getElementById('signupBtn');
+
+      if (currentUser && usersDb[currentUser]) {
+        emailElem.textContent = `✉️ ${currentUser}`;
+        loginBtn.textContent = 'Log Out';
+        loginBtn.className = 'btn-pill btn-soft';
+        loginBtn.onclick = logoutUser;
+        signupBtn.style.display = 'none';
+
+        coins = usersDb[currentUser].coins || 0;
+        unlockedCardIds = usersDb[currentUser].unlockedCardIds || [];
+        studyHistory = usersDb[currentUser].studyHistory || {};
+        placedStickers = usersDb[currentUser].placedStickers || [];
+      } else {
+        currentUser = null;
+        emailElem.textContent = 'Guest Mode';
+        loginBtn.textContent = 'Log In';
+        loginBtn.className = 'btn-pill btn-brown';
+        loginBtn.onclick = () => openAuthModal('login');
+        signupBtn.style.display = 'inline-block';
+
+        coins = parseInt(storageGet('ppw_guest_coins'), 10) || 0;
+        try {
+          unlockedCardIds = JSON.parse(storageGet('ppw_guest_cards')) || [];
+          studyHistory = JSON.parse(storageGet('ppw_guest_study_history')) || {};
+          placedStickers = JSON.parse(storageGet('ppw_guest_stickers')) || [];
+        } catch (e) {
+          unlockedCardIds = [];
+          studyHistory = {};
+          placedStickers = [];
+        }
+      }
+
+      updateCoinDisplay(false);
+      renderBinder();
+      renderStudyTracker();
+      renderStickers();
+      updateBoutiqueCounts();
+    }
+
+    function saveUserData() {
+      if (currentUser && usersDb[currentUser]) {
+        usersDb[currentUser].coins = coins;
+        usersDb[currentUser].unlockedCardIds = unlockedCardIds;
+        usersDb[currentUser].studyHistory = studyHistory;
+        usersDb[currentUser].placedStickers = placedStickers;
+        storageSet('ppw_users_db', JSON.stringify(usersDb));
+      } else {
+        storageSet('ppw_guest_coins', String(coins));
+        storageSet('ppw_guest_cards', JSON.stringify(unlockedCardIds));
+        storageSet('ppw_guest_study_history', JSON.stringify(studyHistory));
+        storageSet('ppw_guest_stickers', JSON.stringify(placedStickers));
+      }
+    }
+
+    function openAuthModal(mode) {
+      authMode = mode;
+      document.getElementById('authModalTitle').textContent = mode === 'signup' ? 'Sign Up with Email' : 'Log In';
+      document.getElementById('authEmail').value = '';
+      document.getElementById('authPassword').value = '';
+      document.getElementById('authModal').style.display = 'flex';
+    }
+
+    function closeAuthModal() {
+      document.getElementById('authModal').style.display = 'none';
+    }
+
+    function handleAuthSubmit(e) {
+      e.preventDefault();
+      const email = document.getElementById('authEmail').value.trim().toLowerCase();
+      const password = document.getElementById('authPassword').value.trim();
+
+      if (!email || !password) {
+        showToast('Please enter both your email and password.');
+        return;
+      }
+
+      if (authMode === 'signup') {
+        if (usersDb[email]) {
+          showToast('Email already registered! Please log in instead.');
+          return;
+        }
+        usersDb[email] = {
+          password,
+          coins: coins,
+          unlockedCardIds: [...unlockedCardIds],
+          studyHistory: { ...studyHistory },
+          placedStickers: [...placedStickers]
+        };
+        storageSet('ppw_users_db', JSON.stringify(usersDb));
+        currentUser = email;
+        storageSet('ppw_current_user', currentUser);
+        showToast(`Account created! Welcome, ${email}`);
+      } else {
+        if (!usersDb[email] || usersDb[email].password !== password) {
+          showToast('Invalid email or password.');
+          return;
+        }
+        currentUser = email;
+        storageSet('ppw_current_user', currentUser);
+        showToast(`Welcome back, ${email}!`);
+      }
+
+      closeAuthModal();
+      initUserSession();
+    }
+
+    function logoutUser() {
+      storageRemove('ppw_current_user');
+      currentUser = null;
+      showToast('Logged out! Switched to Guest Mode.');
+      initUserSession();
+    }
+
+    /* ====================================================================
+       STUDY TRACKER RENDERER (RIBBON MINI PILL + JOURNAL TAB)
+       ==================================================================== */
+    function renderStudyTracker() {
+      const now = new Date();
+      const todayKey = getLocalDateKey(now);
+      const todaySeconds = studyHistory[todayKey] || 0;
+      const formattedToday = formatStudyDuration(todaySeconds);
+
+      const formattedTodayDate = now.toLocaleDateString(undefined, {
+        weekday: 'short',
+        month: 'short',
+        day: 'numeric'
+      });
+
+      document.getElementById('todayDateLabel').textContent = `Today • ${formattedTodayDate}`;
+      document.getElementById('todayStudyDisplay').textContent = formattedToday;
+      document.getElementById('journalTodayBig').textContent = formattedToday;
+
+      const days = [];
+      let maxSeconds = 1800;
+      let weeklyTotalSeconds = 0;
+
+      for (let i = 6; i >= 0; i--) {
+        const d = new Date(now);
+        d.setDate(now.getDate() - i);
+        const key = getLocalDateKey(d);
+        const secs = studyHistory[key] || 0;
+        weeklyTotalSeconds += secs;
+        if (secs > maxSeconds) maxSeconds = secs;
+
+        days.push({
+          key,
+          secs,
+          dayName: i === 0 ? 'Today' : d.toLocaleDateString(undefined, { weekday: 'short' }),
+          isToday: i === 0
+        });
+      }
+
+      document.getElementById('weeklyTotalBadge').textContent = formatStudyDuration(weeklyTotalSeconds);
+      document.getElementById('journalMilestoneBig').textContent = `${unlockedCardIds.length} / ${cardsDatabase.length}`;
+
+      const grid = document.getElementById('weekBarsGrid');
+      grid.innerHTML = '';
+
+      days.forEach((item) => {
+        const pct = item.secs > 0 ? Math.max(10, Math.min(100, Math.round((item.secs / maxSeconds) * 100))) : 6;
+        const timeLabel = item.secs >= 60 ? formatStudyDuration(item.secs) : (item.secs > 0 ? '<1m' : '-');
+
+        const col = document.createElement('div');
+        col.className = `day-bar-col ${item.isToday ? 'is-today' : ''}`;
+        col.title = `${item.key}: ${formatStudyDuration(item.secs)}`;
+        col.innerHTML = `
+          <div class="day-bar-time">${timeLabel}</div>
+          <div class="day-bar-track">
+            <div class="day-bar-fill" style="height: ${pct}%;"></div>
+          </div>
+          <div class="day-bar-label">${item.dayName}</div>
+        `;
+        grid.appendChild(col);
+      });
+    }
+
+    /* ====================================================================
+       BACKGROUND-SAFE TIMESTAMP TIMER + CIRCULAR RING PROGRESS
+       ==================================================================== */
+    const RING_CIRCUMFERENCE = 2 * Math.PI * 42;
+    let timerInterval = null;
+    let totalTimerSeconds = 1500;
+    let secondsLeft = 1500;
+    let endTime = null;
+    let isRunning = false;
+    let previousElapsedIntervals = 0;
+    let previousTrackedElapsed = 0;
+
+    function updateTimerVisuals() {
+      document.getElementById('timer').textContent = formatTime(secondsLeft);
+      const ratio = totalTimerSeconds > 0 ? secondsLeft / totalTimerSeconds : 1;
+      const offset = RING_CIRCUMFERENCE * (1 - ratio);
+      const ringEl = document.getElementById('timerRingProgress');
+      if (ringEl) {
+        ringEl.style.strokeDashoffset = String(offset);
+        ringEl.style.stroke = isRunning ? 'var(--ppw-pink-deep)' : 'var(--ppw-green)';
+      }
+    }
+
+    function updateCoinDisplay(save = true) {
+      document.getElementById('coinCount').textContent = coins;
+      if (save) saveUserData();
+    }
+
+    function formatTime(sec) {
+      const safeSec = Math.max(0, sec);
+      const m = Math.floor(safeSec / 60).toString().padStart(2, '0');
+      const s = (safeSec % 60).toString().padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function setActivePresetBtn(btnElement) {
+      document.querySelectorAll('.preset-chip').forEach((b) => b.classList.remove('active'));
+      if (btnElement) btnElement.classList.add('active');
+    }
+
+    function setTimerPreset(minutes, btnElement) {
+      if (isRunning) resetTimer();
+      totalTimerSeconds = minutes * 60;
+      secondsLeft = totalTimerSeconds;
+      previousElapsedIntervals = 0;
+      previousTrackedElapsed = 0;
+      updateTimerVisuals();
+      setActivePresetBtn(btnElement);
+    }
+
+    function syncTimerProgress() {
+      if (!isRunning || !endTime) return;
+
+      const remaining = Math.ceil((endTime - Date.now()) / 1000);
+      secondsLeft = Math.max(0, remaining);
+      updateTimerVisuals();
+
+      const elapsed = totalTimerSeconds - secondsLeft;
+
+      const deltaSeconds = elapsed - previousTrackedElapsed;
+      if (deltaSeconds > 0) {
+        const todayKey = getLocalDateKey(new Date());
+        studyHistory[todayKey] = (studyHistory[todayKey] || 0) + deltaSeconds;
+        previousTrackedElapsed = elapsed;
+        renderStudyTracker();
+      }
+
+      const currentIntervals = Math.floor(elapsed / 300);
+
+      if (currentIntervals > previousElapsedIntervals) {
+        const intervalsEarned = currentIntervals - previousElapsedIntervals;
+        coins += intervalsEarned * 10;
+        updateCoinDisplay();
+        previousElapsedIntervals = currentIntervals;
+        showToast(`+${intervalsEarned * 10} Coins earned for studying!`);
+      } else if (deltaSeconds > 0 && elapsed % 15 === 0) {
+        saveUserData();
+      }
+
+      if (secondsLeft <= 0) {
+        clearInterval(timerInterval);
+        isRunning = false;
+        endTime = null;
+        saveUserData();
+        showToast('🎉 Study session complete! Coins added!');
+        resetTimer();
+      }
+    }
+
+    function toggleTimer() {
+      if (isRunning) {
+        syncTimerProgress();
+        saveUserData();
+        clearInterval(timerInterval);
+        document.getElementById('startBtn').textContent = 'Start';
+        isRunning = false;
+        endTime = null;
+        updateTimerVisuals();
+      } else {
+        isRunning = true;
+        document.getElementById('startBtn').textContent = 'Pause';
+        endTime = Date.now() + secondsLeft * 1000;
+        updateTimerVisuals();
+        timerInterval = setInterval(syncTimerProgress, 500);
+      }
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && isRunning) {
+        syncTimerProgress();
+      }
+    });
+
+    function resetTimer() {
+      clearInterval(timerInterval);
+      isRunning = false;
+      endTime = null;
+      secondsLeft = totalTimerSeconds;
+      previousElapsedIntervals = 0;
+      previousTrackedElapsed = 0;
+      document.getElementById('startBtn').textContent = 'Start';
+      updateTimerVisuals();
+    }
+
+    /* ====================================================================
+       PACK BOUTIQUE & FOIL ENVELOPE TEAR-OPEN REVEAL
+       ==================================================================== */
+    function updateBoutiqueCounts() {
+      ['pond', 'phuwin', 'duo', 'special'].forEach((key) => {
+        const total = cardsDatabase.filter((c) => c.pack === key).length;
+        const left = cardsDatabase.filter((c) => c.pack === key && !unlockedCardIds.includes(c.id)).length;
+        const el = document.getElementById(`rem-${key}`);
+        if (el) el.textContent = `${left} / ${total} left`;
+      });
+
+      const totalAll = cardsDatabase.length;
+      const leftAll = cardsDatabase.filter((c) => !unlockedCardIds.includes(c.id)).length;
+      const randEl = document.getElementById('rem-random');
+      if (randEl) randEl.textContent = `${leftAll} / ${totalAll} left`;
+    }
+
+    function buyPack(packType) {
+      if (coins < 50) {
+        showToast('You need at least 50 Coins to tear open a pack! Keep studying!');
+        return;
+      }
+
+      const availablePool = packType === 'random'
+        ? cardsDatabase.filter((card) => !unlockedCardIds.includes(card.id))
+        : cardsDatabase.filter((card) => card.pack === packType && !unlockedCardIds.includes(card.id));
+
+      if (availablePool.length === 0) {
+        showToast(
+          packType === 'random'
+            ? '🎉 You collected all 60 PondPhuwin photocards!'
+            : '🎉 Every card in this pack is already unlocked! Try another pack!'
+        );
+        return;
+      }
+
+      const envEl = document.getElementById(`env-${packType}`);
+      if (envEl) {
+        envEl.classList.remove('tearing');
+        void envEl.offsetWidth;
+        envEl.classList.add('tearing');
+      }
+
+      const randomIndex = Math.floor(Math.random() * availablePool.length);
+      const pulledCard = availablePool[randomIndex];
+
+      coins -= 50;
+      updateCoinDisplay();
+
+      unlockedCardIds.push(pulledCard.id);
+      saveUserData();
+      renderBinder();
+      renderStudyTracker();
+      updateBoutiqueCounts();
+
+      setTimeout(() => {
+        showPullModal(pulledCard);
+      }, 240);
+    }
+
+    function cardFallbackSvg(label) {
+      return (
+        'data:image/svg+xml;utf8,' +
+        encodeURIComponent(
+          `<svg xmlns="http://www.w3.org/2000/svg" width="165" height="255" viewBox="0 0 165 255">` +
+          `<rect width="100%" height="100%" fill="#DF859E"/>` +
+          `<text x="50%" y="50%" fill="#36231A" font-size="16" font-family="Georgia, serif" text-anchor="middle" dominant-baseline="middle">${label}</text>` +
+          `</svg>`
+        )
+      );
+    }
+
+    function showPullModal(card) {
+      const slot = document.getElementById('modalCardSlot');
+      slot.className = 'photocard iconic-reveal-card';
+      slot.innerHTML = `<img src="${card.image}" alt="${card.name}" onerror="this.src='${cardFallbackSvg(card.name)}'">`;
+      document.getElementById('modalCardName').textContent = card.name;
+      document.getElementById('pullModal').style.display = 'flex';
+    }
+
+    function closePullModal() {
+      document.getElementById('pullModal').style.display = 'none';
+      renderBinder();
+    }
+
+    /* ====================================================================
+       RING-BOUND ALBUM SPREAD RENDERER (9-POCKET PAGES + BLURRED LOCKS)
+       ==================================================================== */
+    function openViewModal(card) {
+      const slot = document.getElementById('viewCardSlot');
+      slot.className = 'photocard';
+      slot.innerHTML = `<img src="${card.image}" alt="${card.name}" onerror="this.src='${cardFallbackSvg(card.name)}'">`;
+      document.getElementById('viewCardName').textContent = card.name;
+      document.getElementById('viewModal').style.display = 'flex';
+    }
+
+    function closeViewModal() {
+      document.getElementById('viewModal').style.display = 'none';
+    }
+
+    function renderBinder() {
+      const grid = document.getElementById('binderGrid');
+      grid.innerHTML = '';
+
+      const filteredCards = activeBinderFilter === 'all'
+        ? cardsDatabase
+        : cardsDatabase.filter((c) => c.pack === activeBinderFilter);
+
+      const totalPages = Math.max(1, Math.ceil(filteredCards.length / POCKETS_PER_PAGE));
+      if (currentAlbumPage > totalPages) currentAlbumPage = totalPages;
+
+      const visibleCards = showAllPockets
+        ? filteredCards
+        : filteredCards.slice((currentAlbumPage - 1) * POCKETS_PER_PAGE, currentAlbumPage * POCKETS_PER_PAGE);
+
+      const pageInd = document.getElementById('pageIndicator');
+      const prevBtn = document.getElementById('prevPageBtn');
+      const nextBtn = document.getElementById('nextPageBtn');
+      const toggleSpreadBtn = document.getElementById('toggleSpreadBtn');
+
+      if (showAllPockets) {
+        pageInd.textContent = `Showing All (${filteredCards.length})`;
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+        toggleSpreadBtn.textContent = '9-Pocket View';
+      } else {
+        pageInd.textContent = `Page ${currentAlbumPage} / ${totalPages}`;
+        prevBtn.disabled = currentAlbumPage <= 1;
+        nextBtn.disabled = currentAlbumPage >= totalPages;
+        toggleSpreadBtn.textContent = 'Show All';
+      }
+
+      visibleCards.forEach((card) => {
+        const isUnlocked = unlockedCardIds.includes(card.id);
+        const pocket = document.createElement('div');
+        pocket.className = 'pocket-sleeve';
+
+        const cardElem = document.createElement('div');
+        cardElem.className = `photocard ${isUnlocked ? 'unlocked' : 'locked'}`;
+
+        if (isUnlocked) {
+          cardElem.innerHTML = `<img src="${card.image}" alt="${card.name}" onerror="this.src='${cardFallbackSvg(card.name)}'">`;
+          cardElem.addEventListener('click', () => openViewModal(card));
+        } else {
+          cardElem.innerHTML = `
+            <img class="blurred-preview" src="${card.image}" alt="Locked Photocard" onerror="this.src='${cardFallbackSvg('PondPhuwin')}'">
+            <div class="locked-frosted-badge">
+              <span class="lock-icon">🔒</span>
+              <span class="lock-tag">Locked</span>
+            </div>
+          `;
+          cardElem.addEventListener('click', () => {
+            showToast('Locked! Study and pull a pack (50 Coins) to unblur this photocard.');
+          });
+        }
+
+        const caption = document.createElement('div');
+        caption.className = 'pocket-caption';
+        caption.innerHTML = `
+          <span>${card.name}</span>
+          <span class="pocket-tag">${isUnlocked ? 'Collected' : 'Blurred'}</span>
+        `;
+
+        pocket.appendChild(cardElem);
+        pocket.appendChild(caption);
+        grid.appendChild(pocket);
+      });
+
+      const total = cardsDatabase.length;
+      const count = unlockedCardIds.length;
+      const pct = total > 0 ? Math.round((count / total) * 100) : 0;
+
+      document.getElementById('binderProgress').textContent = `Collected: ${count} / ${total} photocards`;
+      document.getElementById('binderPercent').textContent = `${pct}%`;
+      document.getElementById('binderProgressBar').style.width = `${pct}%`;
+    }
+
+    /* ====================================================================
+       PUBLIC STICKERS & EMOJIS DRAWER (DRAGGABLE + PNG URL SUPPORT)
+       ==================================================================== */
+    const DEFAULT_EMOJIS = [
+      '🌸', '🌿', '🤎', '🧸', '✨', '🍓',
+      '🍵', '🎀', '💌', '🌷', '☁️', '🌙',
+      '🦋', '🍰', '📚', '🎧', '💫', '🫶'
+    ];
+
+    function initStickerPalette() {
+      const palette = document.getElementById('stickerPalette');
+      palette.innerHTML = '';
+      DEFAULT_EMOJIS.forEach((emoji) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'sticker-emoji-btn';
+        btn.textContent = emoji;
+        btn.addEventListener('click', () => addSticker('emoji', emoji));
+        palette.appendChild(btn);
+      });
+    }
+
+    function addSticker(type, content) {
+      const clean = content.trim();
+      if (!clean) return;
+
+      const x = Math.round(window.innerWidth * (0.32 + Math.random() * 0.34));
+      const y = Math.round(window.innerHeight * (0.28 + Math.random() * 0.34));
+
+      placedStickers.push({
+        id: 'stk_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+        type,
+        content: clean,
+        x,
+        y
+      });
+
+      saveUserData();
+      renderStickers();
+    }
+
+    function removeSticker(id) {
+      placedStickers = placedStickers.filter((s) => s.id !== id);
+      saveUserData();
+      renderStickers();
+    }
+
+    function renderStickers() {
+      const stage = document.getElementById('stickerStage');
+      stage.innerHTML = '';
+
+      placedStickers.forEach((stk) => {
+        const el = document.createElement('div');
+        el.className = 'dropped-sticker';
+        el.style.left = `${stk.x}px`;
+        el.style.top = `${stk.y}px`;
+
+        if (stk.type === 'png') {
+          const img = document.createElement('img');
+          img.src = stk.content;
+          img.alt = 'Sticker';
+          img.onerror = () => removeSticker(stk.id);
+          el.appendChild(img);
+        } else {
+          const span = document.createElement('span');
+          span.className = 'sticker-emoji';
+          span.textContent = stk.content;
+          el.appendChild(span);
+        }
+
+        const closeBtn = document.createElement('button');
+        closeBtn.type = 'button';
+        closeBtn.className = 'del-sticker';
+        closeBtn.textContent = '×';
+        closeBtn.title = 'Remove sticker';
+        closeBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          removeSticker(stk.id);
+        });
+        el.appendChild(closeBtn);
+
+        let dragging = false;
+        let offsetX = 0;
+        let offsetY = 0;
+
+        el.addEventListener('pointerdown', (e) => {
+          if (e.target === closeBtn) return;
+          dragging = true;
+          offsetX = e.clientX - stk.x;
+          offsetY = e.clientY - stk.y;
+          el.setPointerCapture(e.pointerId);
+        });
+
+        el.addEventListener('pointermove', (e) => {
+          if (!dragging) return;
+          stk.x = Math.max(8, Math.min(window.innerWidth - 58, e.clientX - offsetX));
+          stk.y = Math.max(8, Math.min(window.innerHeight - 58, e.clientY - offsetY));
+          el.style.left = `${stk.x}px`;
+          el.style.top = `${stk.y}px`;
+        });
+
+        el.addEventListener('pointerup', (e) => {
+          if (!dragging) return;
+          dragging = false;
+          el.releasePointerCapture(e.pointerId);
+          saveUserData();
+        });
+
+        stage.appendChild(el);
+      });
+    }
+
+    /* ====================================================================
+       WORKSPACE FOLDER TAB SWITCHER
+       ==================================================================== */
+    function switchWorkspaceTab(tabKey) {
+      document.querySelectorAll('.folder-tab').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.tab === tabKey);
+      });
+      document.querySelectorAll('.tab-panel').forEach((panel) => {
+        panel.classList.toggle('active', panel.id === `panel-${tabKey}`);
+      });
+    }
+
+    /* ====================================================================
+       DOM INITIALIZATION & NULL-SAFE EVENT LISTENERS
+       ==================================================================== */
+    document.addEventListener('DOMContentLoaded', () => {
+      initCoinIcon();
+      initStickerPalette();
+      initUserSession();
+      updateTimerVisuals();
+
+      // Workspace Folder Tabs
+      document.querySelectorAll('.folder-tab[data-tab]').forEach((tabBtn) => {
+        tabBtn.addEventListener('click', () => switchWorkspaceTab(tabBtn.dataset.tab));
+      });
+
+      // Auth Buttons & Form
+      document.getElementById('signupBtn').addEventListener('click', () => openAuthModal('signup'));
+      document.getElementById('closeAuthModalBtn').addEventListener('click', closeAuthModal);
+      document.getElementById('authForm').addEventListener('submit', handleAuthSubmit);
+      document.getElementById('authModal').addEventListener('click', (e) => {
+        if (e.target.id === 'authModal') closeAuthModal();
+      });
+
+      // Focus Ribbon Timer Presets & Controls
+      document.querySelectorAll('.preset-chip[data-minutes]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.getElementById('customInlineBox').classList.remove('open');
+          setTimerPreset(parseInt(btn.dataset.minutes, 10), btn);
+        });
+      });
+
+      document.getElementById('customPresetBtn').addEventListener('click', (e) => {
+        setActivePresetBtn(e.currentTarget);
+        document.getElementById('customInlineBox').classList.toggle('open');
+      });
+
+      document.getElementById('applyCustomBtn').addEventListener('click', () => {
+        const mins = parseInt(document.getElementById('customMinutesInput').value, 10);
+        if (mins && mins >= 1 && mins <= 180) {
+          setTimerPreset(mins, document.getElementById('customPresetBtn'));
+          document.getElementById('customInlineBox').classList.remove('open');
+          showToast(`Timer set to ${mins} minutes.`);
+        } else {
+          showToast('Enter minutes between 1 and 180.');
+        }
+      });
+
+      document.getElementById('startBtn').addEventListener('click', toggleTimer);
+      document.getElementById('resetBtn').addEventListener('click', resetTimer);
+      document.getElementById('quickPullBtn').addEventListener('click', () => buyPack('random'));
+
+      // Album Filters & 9-Pocket Pagination
+      document.querySelectorAll('.filter-pill[data-filter]').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          document.querySelectorAll('.filter-pill').forEach((p) => p.classList.remove('active'));
+          pill.classList.add('active');
+          activeBinderFilter = pill.dataset.filter;
+          currentAlbumPage = 1;
+          renderBinder();
+        });
+      });
+
+      document.getElementById('prevPageBtn').addEventListener('click', () => {
+        if (currentAlbumPage > 1) {
+          currentAlbumPage -= 1;
+          renderBinder();
+        }
+      });
+
+      document.getElementById('nextPageBtn').addEventListener('click', () => {
+        currentAlbumPage += 1;
+        renderBinder();
+      });
+
+      document.getElementById('toggleSpreadBtn').addEventListener('click', () => {
+        showAllPockets = !showAllPockets;
+        renderBinder();
+      });
+
+      // Pack Boutique Envelope Buttons
+      document.querySelectorAll('[data-pack]').forEach((btn) => {
+        btn.addEventListener('click', () => buyPack(btn.dataset.pack));
+      });
+
+      // Modals Close Handlers
+      document.getElementById('closePullModalBtn').addEventListener('click', closePullModal);
+      document.getElementById('pullModal').addEventListener('click', (e) => {
+        if (e.target.id === 'pullModal') closePullModal();
+      });
+
+      document.getElementById('closeViewModalBtn').addEventListener('click', closeViewModal);
+      document.getElementById('viewModal').addEventListener('click', (e) => {
+        if (e.target.id === 'viewModal') closeViewModal();
+      });
+
+      // Bottom-Left How-to-Use Guide Popover
+      const guidePopover = document.getElementById('guidePopover');
+      document.getElementById('toggleGuideBtn').addEventListener('click', () => {
+        guidePopover.classList.toggle('open');
+      });
+      document.getElementById('closeGuideBtn').addEventListener('click', () => {
+        guidePopover.classList.remove('open');
+      });
+
+      // Bottom-Right Stickers & Emojis Drawer
+      const stickersDrawer = document.getElementById('stickersDrawer');
+      document.getElementById('toggleStickersBtn').addEventListener('click', () => {
+        stickersDrawer.classList.toggle('open');
+      });
+      document.getElementById('closeStickersBtn').addEventListener('click', () => {
+        stickersDrawer.classList.remove('open');
+      });
+
+      document.getElementById('addStickerPngBtn').addEventListener('click', () => {
+        const input = document.getElementById('stickerPngInput');
+        const url = input.value.trim();
+        if (!url || (!url.startsWith('http://') && !url.startsWith('https://'))) {
+          showToast('Please paste a valid sticker PNG link (https://...).');
+          return;
+        }
+        addSticker('png', url);
+        input.value = '';
+      });
+
+      document.getElementById('clearStickersBtn').addEventListener('click', () => {
+        placedStickers = [];
+        saveUserData();
+        renderStickers();
+        showToast('Cleared all stickers.');
+      });
+    });
+  </script>
+</body>
+</html>
