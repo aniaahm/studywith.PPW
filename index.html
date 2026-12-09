@@ -627,38 +627,27 @@
 
     /* ================= 2. HERO FOCUS STAGE (BLURRED PHOTO BACKDROP + LARGE TIMER RING) ================= */
     .focus-hero {
-      position: relative;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      gap: 20px;
-      background: linear-gradient(165deg, rgba(250, 247, 245, 0.92) 0%, rgba(250, 232, 238, 0.88) 55%, rgba(237, 244, 250, 0.9) 100%);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 28px;
-      padding: 20px 28px 30px;
-      box-shadow: 4px 4px 0 rgba(58, 46, 57, 0.14);
-    }
+  position: relative;
+  overflow: hidden;
+}
 
-    /* Blurred Card Image Behind the Timer Ring / Focus Card */
-    .focus-bg-blur-photo {
-      position: absolute;
-      inset: -24px;
-      width: calc(100% + 48px);
-      height: calc(100% + 48px);
-      object-fit: cover;
-      filter: blur(18px) saturate(0.9);
-      opacity: 0.42;
-      pointer-events: none;
-      z-index: 0;
-    }
+.focus-bg-blur-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(18px) saturate(0.9);
+  transform: scale(1.12);
+  opacity: 0.42;
+  pointer-events: none;
+  z-index: 0;
+}
 
-    .focus-hero > *:not(.focus-bg-blur-photo) {
-      position: relative;
-      z-index: 1;
-    }
+.focus-hero > *:not(.focus-bg-blur-photo) {
+  position: relative;
+  z-index: 1;
+}
 
     .y2k-window-bar {
       width: 100%;
@@ -1778,12 +1767,15 @@
 
   <!-- 2. HERO FOCUS STAGE (BLURRED CARD PHOTO BACKDROP + LARGE TIMER RING) -->
   <section class="shell focus-hero" aria-label="Study Timer Stage">
-    <img
-      class="focus-bg-blur-photo"
-      src="https://i.pinimg.com/736x/83/e4/1a/83e41a828cd0faf8b1f0a4ae40d8b619.jpg"
-      alt=""
-      aria-hidden="true"
-    />
+  <video
+    class="focus-bg-blur-photo"
+    src="./assets/goofyppw.mp4"
+    autoplay
+    loop
+    muted
+    playsinline
+    aria-hidden="true"
+  ></video>
 
     <div class="y2k-window-bar">
       <div class="y2k-dots-group" aria-hidden="true">
