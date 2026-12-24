@@ -88,6 +88,17 @@
       filter: drop-shadow(1px 1px 0 rgba(58, 46, 57, 0.18));
     }
 
+    /* Puffy White Angel Wing Icon (Wishlist / Chase Pin) */
+    .puffy-wing-icon {
+      display: inline-block;
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      vertical-align: middle;
+      filter: drop-shadow(0 1.5px 2px rgba(58, 46, 57, 0.25));
+      transition: transform 0.18s ease, filter 0.18s ease;
+    }
+
     .shell {
       max-width: 1040px;
       width: 100%;
@@ -384,6 +395,57 @@
 
     .custom-inline-input:focus {
       outline: none;
+    }
+
+    /* Chasing Wishlist Pin Badge inside Hero Stage */
+    .chase-pin-badge {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #ffffff 0%, var(--y2k-pink-soft) 100%);
+      border: 1.5px solid var(--y2k-ink);
+      border-radius: 999px;
+      padding: 5px 14px 5px 10px;
+      box-shadow: 2.5px 2.5px 0 rgba(58, 46, 57, 0.14);
+      font-size: 1.05rem;
+      color: var(--y2k-ink);
+      animation: fadeSlideDown 0.28s ease;
+    }
+
+    .chase-pin-badge.active {
+      display: inline-flex;
+    }
+
+    @keyframes fadeSlideDown {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .chase-pin-label {
+      font-family: var(--font-grace);
+      font-size: 1.12rem;
+      color: var(--y2k-ink);
+    }
+
+    .chase-pin-unpin {
+      background: var(--y2k-cream);
+      border: 1.2px solid var(--y2k-ink);
+      color: var(--y2k-ink);
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      font-size: 0.78rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-left: 2px;
+      transition: background 0.15s ease;
+    }
+
+    .chase-pin-unpin:hover {
+      background: var(--y2k-pink-banner);
     }
 
     .timer-ring-wrap {
@@ -707,6 +769,14 @@
       display: flex;
       flex-direction: column;
       gap: 10px;
+      position: relative;
+    }
+
+    .pocket-sleeve-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
     }
 
     .pocket-sleeve-dots {
@@ -724,6 +794,34 @@
 
     .pocket-sleeve-dots span:nth-child(1) { background: var(--y2k-pink); }
     .pocket-sleeve-dots span:nth-child(2) { background: var(--y2k-lemon); }
+
+    .wing-pin-btn {
+      background: var(--y2k-cream);
+      border: 1.3px solid var(--y2k-ink);
+      border-radius: 999px;
+      padding: 2px 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--font-grace);
+      font-size: 0.88rem;
+      color: var(--y2k-ink);
+      transition: all 0.15s ease;
+      box-shadow: 1.5px 1.5px 0 rgba(58, 46, 57, 0.12);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .wing-pin-btn:hover {
+      background: var(--y2k-pink-soft);
+      transform: translateY(-1px);
+    }
+
+    .wing-pin-btn.is-pinned {
+      background: var(--y2k-pink-banner);
+      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.18);
+    }
 
     .photocard {
       width: 100%;
@@ -807,7 +905,7 @@
       white-space: nowrap;
     }
 
-    /* ================= TAB 2: PACK BOUTIQUE (3 COLUMNS + RECTANGULAR MYSTERY PACK) ================= */
+    /* ================= TAB 2: PACK BOUTIQUE ================= */
     .boutique-header {
       text-align: center;
       margin-bottom: 24px;
@@ -823,6 +921,21 @@
     .boutique-sub {
       font-family: var(--font-grace);
       font-size: 1.25rem;
+      color: var(--y2k-ink-muted);
+    }
+
+    .collection-tag-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .collection-tag-label {
+      font-family: var(--font-grace);
+      font-size: 1.05rem;
       color: var(--y2k-ink-muted);
     }
 
@@ -871,6 +984,27 @@
       box-shadow: 4px 4px 0 rgba(58, 46, 57, 0.18);
     }
 
+    .envelope-actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      width: 100%;
+      justify-content: center;
+    }
+
+    .envelope-actions-row .btn-pill {
+      flex: 1 1 auto;
+    }
+
+    .btn-peek {
+      padding: 6px 12px;
+      font-size: 0.96rem;
+      font-family: var(--font-grace);
+      background: var(--y2k-sky-light);
+      color: var(--y2k-ink);
+      white-space: nowrap;
+    }
+
     .envelope-square-frame {
       position: relative;
       width: 100%;
@@ -902,12 +1036,127 @@
       align-items: center;
       justify-content: center;
     }
+    /* ================= CARD PREVIEW MODAL (CLEAN, UNCROWDED) ================= */
+    .preview-modal-content {
+      max-width: 760px;
+      width: 100%;
+      max-height: 88vh;
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      text-align: left;
+      overflow-x: hidden;
+    }
 
-    .envelope-pack-image {
-      display: none;
+    .preview-modal-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1.5px dashed rgba(58, 46, 57, 0.25);
+    }
+
+    .preview-mode-group {
+      display: inline-flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .preview-cards-scroll {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      overflow-y: auto;
+      overflow-x: hidden;
+      padding: 6px 4px 12px;
+      max-height: 60vh;
+    }
+
+    @media (max-width: 720px) {
+      .preview-cards-scroll {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .preview-cards-scroll {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .preview-card-item {
+      background: #fff;
+      border: 1.5px solid var(--y2k-ink);
+      border-radius: 14px;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      min-width: 0;
+      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.1);
+    }
+
+    .preview-card-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 55 / 85;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1.2px solid var(--y2k-ink);
+      background: var(--y2k-sky-light);
+    }
+
+    .preview-card-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      display: block;
+      transition: filter 0.25s ease, transform 0.25s ease;
+    }
+
+    .preview-card-frame.is-blurred img {
+      filter: blur(11px) brightness(0.92);
+      transform: scale(1.1);
+    }
+
+    .preview-status-pill {
+      position: absolute;
+      bottom: 6px;
+      left: 6px;
+      font-family: var(--font-grace);
+      font-size: 0.78rem;
+      line-height: 1.1;
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1.1px solid var(--y2k-ink);
+      background: var(--y2k-lemon-soft);
+      color: var(--y2k-ink);
+      white-space: nowrap;
+    }
+
+    .preview-status-pill.owned {
+      background: #d5f3e5;
+    }
+
+    .preview-card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 0.92rem;
+      min-width: 0;
+    }
+
+    .preview-card-name {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      min-width: 0;
     }
 
     .envelope-pack-fallback {
@@ -942,6 +1191,227 @@
 
     .foil-envelope.tearing {
       animation: packTearShake 0.45s ease-in-out;
+    }
+
+    /* ================= CARD PREVIEW MODAL ================= */
+    .modal-content.preview-modal-content {
+      max-width: 780px;
+      width: 94vw;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      text-align: left;
+      overflow: hidden;
+      padding: 22px 24px;
+    }
+
+    .preview-modal-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1.5px dashed rgba(58, 46, 57, 0.25);
+      flex-shrink: 0;
+    }
+
+    .preview-mode-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .preview-cards-scroll {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 16px;
+      overflow-y: auto;
+      overflow-x: hidden;
+      padding: 12px 6px 16px;
+      max-height: 60vh;
+      width: 100%;
+    }
+
+    .preview-card-item {
+      box-sizing: border-box;
+      width: 100%;
+      overflow: hidden;
+      background: #fff;
+      border: 1.5px solid var(--y2k-ink);
+      border-radius: 15px;
+      padding: 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.12);
+    }
+
+    .preview-card-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 55 / 85;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1.2px solid var(--y2k-ink);
+      background: var(--y2k-sky-light);
+    }
+
+    .preview-card-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: filter 0.25s ease, transform 0.25s ease;
+    }
+
+    .preview-card-frame.is-blurred img {
+      filter: blur(11px) brightness(0.9);
+      transform: scale(1.12);
+    }
+
+    .preview-status-pill {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      font-family: var(--font-grace);
+      font-size: 0.78rem;
+      line-height: 1.2;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1.2px solid var(--y2k-ink);
+      background: var(--y2k-lemon-soft);
+      color: var(--y2k-ink);
+      max-width: calc(100% - 12px);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .preview-status-pill.owned {
+      background: #d5f3e5;
+    }
+
+    .preview-card-foot {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 6px;
+      font-size: 0.96rem;
+      width: 100%;
+    }
+
+    .preview-card-name {
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      color: var(--y2k-ink);
+    }
+
+    .preview-card-foot .wing-pin-btn {
+      width: 100%;
+      justify-content: center;
+      padding: 4px 8px;
+      box-sizing: border-box;
+    }
+
+    .preview-modal-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px dashed rgba(58, 46, 57, 0.25);
+    }
+
+    .preview-mode-group {
+      display: inline-flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .preview-cards-scroll {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      overflow-y: auto;
+      padding: 6px 4px 10px;
+      max-height: 58vh;
+    }
+
+    @media (max-width: 680px) {
+      .preview-cards-scroll {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .preview-card-item {
+      background: #fff;
+      border: 1.5px solid var(--y2k-ink);
+      border-radius: 15px;
+      padding: 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.12);
+    }
+
+    .preview-card-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 55 / 85;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1.2px solid var(--y2k-ink);
+      background: var(--y2k-sky-light);
+    }
+
+    .preview-card-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: filter 0.25s ease, transform 0.25s ease;
+    }
+
+    .preview-card-frame.is-blurred img {
+      filter: blur(11px) brightness(0.9);
+      transform: scale(1.12);
+    }
+
+    .preview-status-pill {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      font-family: var(--font-grace);
+      font-size: 0.85rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      border: 1.2px solid var(--y2k-ink);
+      background: var(--y2k-lemon-soft);
+      color: var(--y2k-ink);
+    }
+
+    .preview-status-pill.owned {
+      background: #d5f3e5;
+    }
+
+    .preview-card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      font-size: 0.96rem;
+    }
+
+    .preview-card-name {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     /* ================= TAB 3: FULL-WIDTH STUDY JOURNAL ================= */
@@ -1524,6 +1994,13 @@
       </div>
     </div>
 
+    <!-- WISHLIST / CHASE PIN BADGE (PUFFY WHITE ANGEL WING) -->
+    <div class="chase-pin-badge" id="chasePinBadge" role="status" aria-live="polite">
+      <span id="chasePinWingSlot"></span>
+      <span class="chase-pin-label" id="chasePinLabel">Chasing: —</span>
+      <button type="button" class="chase-pin-unpin" id="chasePinUnpinBtn" title="Unpin Chase Card">×</button>
+    </div>
+
     <div class="timer-ring-wrap" id="timerRingWrap">
       <span class="ring-speech-tag">♪ Focus Time</span>
       <svg class="timer-ring-svg" viewBox="0 0 100 100">
@@ -1570,14 +2047,7 @@
         <div class="album-toolbar">
           <div class="album-toolbar-top">
             <div class="filter-pills" id="binderFilters">
-              <button type="button" class="filter-pill active" data-filter="all">All</button>
-              <button type="button" class="filter-pill" data-filter="pond_pc">Pond PC</button>
-              <button type="button" class="filter-pill" data-filter="pond_random">Pond Random</button>
-              <button type="button" class="filter-pill" data-filter="phuwin_pc">Phuwin PC</button>
-              <button type="button" class="filter-pill" data-filter="phuwin_random">Phuwin Random</button>
-              <button type="button" class="filter-pill" data-filter="pondphuwin_pc">PondPhuwin PC</button>
-              <button type="button" class="filter-pill" data-filter="pondphuwin_random">PondPhuwin Random</button>
-              <button type="button" class="filter-pill" data-filter="mystery">Mystery Pack</button>
+              <!-- Generated dynamically so Special Collections appear automatically -->
             </div>
           </div>
 
@@ -1620,7 +2090,10 @@
       <div class="tab-panel" id="panel-boutique">
         <div class="boutique-header">
           <h2 class="boutique-title">PondPhuwin Foil Pack Boutique</h2>
-          <p class="boutique-sub">Each booster pack costs 50 Coins and reveals 1 uncollected photocard</p>
+          <p class="boutique-sub">Each booster pack costs 50 Coins • Peek inside any pack to pin a Chase Card</p>
+          <div class="collection-tag-bar" id="boutiqueCollectionTags">
+            <span class="collection-tag-label">Collection Sets:</span>
+          </div>
         </div>
 
         <div class="boutique-rows-stack">
@@ -1635,7 +2108,10 @@
                 </div>
                 <div class="envelope-title">Pond PC</div>
                 <div class="envelope-remaining" id="rem-pond_pc">0 / 0 left</div>
-                <button type="button" class="btn-pill btn-pink" data-pack="pond_pc">Tear Open (50 Coins)</button>
+                <div class="envelope-actions-row">
+                  <button type="button" class="btn-pill btn-pink" data-pack="pond_pc">Tear Open (50)</button>
+                  <button type="button" class="btn-pill btn-peek" data-preview-pack="pond_pc">Preview</button>
+                </div>
               </div>
 
               <div class="foil-envelope" id="env-pond_random">
@@ -1645,7 +2121,10 @@
                 </div>
                 <div class="envelope-title">Pond Random</div>
                 <div class="envelope-remaining" id="rem-pond_random">0 / 0 left</div>
-                <button type="button" class="btn-pill btn-soft" data-pack="pond_random">Tear Open (50 Coins)</button>
+                <div class="envelope-actions-row">
+                  <button type="button" class="btn-pill btn-soft" data-pack="pond_random">Tear Open (50)</button>
+                  <button type="button" class="btn-pill btn-peek" data-preview-pack="pond_random">Preview</button>
+                </div>
               </div>
             </div>
 
@@ -1658,7 +2137,10 @@
                 </div>
                 <div class="envelope-title">Phuwin PC</div>
                 <div class="envelope-remaining" id="rem-phuwin_pc">0 / 0 left</div>
-                <button type="button" class="btn-pill btn-green" data-pack="phuwin_pc">Tear Open (50 Coins)</button>
+                <div class="envelope-actions-row">
+                  <button type="button" class="btn-pill btn-green" data-pack="phuwin_pc">Tear Open (50)</button>
+                  <button type="button" class="btn-pill btn-peek" data-preview-pack="phuwin_pc">Preview</button>
+                </div>
               </div>
 
               <div class="foil-envelope" id="env-phuwin_random">
@@ -1668,7 +2150,10 @@
                 </div>
                 <div class="envelope-title">Phuwin Random</div>
                 <div class="envelope-remaining" id="rem-phuwin_random">0 / 0 left</div>
-                <button type="button" class="btn-pill btn-soft" data-pack="phuwin_random">Tear Open (50 Coins)</button>
+                <div class="envelope-actions-row">
+                  <button type="button" class="btn-pill btn-soft" data-pack="phuwin_random">Tear Open (50)</button>
+                  <button type="button" class="btn-pill btn-peek" data-preview-pack="phuwin_random">Preview</button>
+                </div>
               </div>
             </div>
 
@@ -1681,7 +2166,10 @@
                 </div>
                 <div class="envelope-title">PondPhuwin PC</div>
                 <div class="envelope-remaining" id="rem-pondphuwin_pc">0 / 0 left</div>
-                <button type="button" class="btn-pill btn-brown" data-pack="pondphuwin_pc">Tear Open (50 Coins)</button>
+                <div class="envelope-actions-row">
+                  <button type="button" class="btn-pill btn-brown" data-pack="pondphuwin_pc">Tear Open (50)</button>
+                  <button type="button" class="btn-pill btn-peek" data-preview-pack="pondphuwin_pc">Preview</button>
+                </div>
               </div>
 
               <div class="foil-envelope" id="env-pondphuwin_random">
@@ -1691,7 +2179,10 @@
                 </div>
                 <div class="envelope-title">PondPhuwin Random</div>
                 <div class="envelope-remaining" id="rem-pondphuwin_random">0 / 0 left</div>
-                <button type="button" class="btn-pill btn-brown" data-pack="pondphuwin_random">Tear Open (50 Coins)</button>
+                <div class="envelope-actions-row">
+                  <button type="button" class="btn-pill btn-brown" data-pack="pondphuwin_random">Tear Open (50)</button>
+                  <button type="button" class="btn-pill btn-peek" data-preview-pack="pondphuwin_random">Preview</button>
+                </div>
               </div>
             </div>
           </div>
@@ -1704,7 +2195,10 @@
             </div>
             <div class="envelope-title">Mystery Pack</div>
             <div class="envelope-remaining" id="rem-mystery">0 / 0 left</div>
-            <button type="button" class="btn-pill btn-pink" data-pack="mystery">Tear Open (50 Coins)</button>
+            <div class="envelope-actions-row" style="width:auto;">
+              <button type="button" class="btn-pill btn-pink" data-pack="mystery">Tear Open (50 Coins)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="mystery">Preview Cards</button>
+            </div>
           </div>
         </div>
       </div>
@@ -1783,7 +2277,7 @@
       <ol>
         <li><strong>Start Studying:</strong> Pick a preset above the ring and click <em>Start</em>. The timer keeps running even if you switch tabs!</li>
         <li><strong>Collect Coins:</strong> Earn <strong>10 Coins</strong> for every 5 minutes studied.</li>
-        <li><strong>Unblur Cards:</strong> Open <em>Pack Boutique</em> (50 Coins) to tear open a pack and reveal blurred photocards.</li>
+        <li><strong>Peek &amp; Chase:</strong> Open <em>Pack Boutique</em>, click <em>Peek / Preview Cards</em> on any pack, and tap the puffy white wing to pin a card right beside your timer!</li>
         <li><strong>Decorate:</strong> Click <em>Stickers &amp; Emojis</em> on the right to drop draggable emojis or sticker PNG links anywhere.</li>
       </ol>
     </div>
@@ -1815,10 +2309,30 @@
     <button type="button" class="fab-pill stickers-btn" id="toggleStickersBtn">🐼 Stickers &amp; Emojis</button>
   </div>
 
+  <!-- CARD PREVIEW MODAL -->
+  <div class="modal" id="previewModal">
+    <div class="modal-content preview-modal-content">
+      <div class="preview-modal-head">
+        <div>
+          <h2 id="previewModalTitle" style="font-family:var(--font-serif); font-size:1.95rem; font-weight:400; line-height:1.1;">Pack Preview</h2>
+          <p id="previewModalSub" style="font-family:var(--font-grace); font-size:1.1rem; color:var(--y2k-ink-muted);">Tap the puffy white wing on any locked card to pin it as your Chase Card</p>
+        </div>
+
+        <div class="preview-mode-group">
+          <button type="button" class="filter-pill active" id="previewClearBtn">Clear Preview</button>
+          <button type="button" class="filter-pill" id="previewBlurBtn">Blurred Preview</button>
+          <button type="button" class="btn-pill btn-soft" id="closePreviewModalBtn" style="padding: 4px 12px;">Close</button>
+        </div>
+      </div>
+
+      <div class="preview-cards-scroll" id="previewCardsGrid"></div>
+    </div>
+  </div>
+
   <!-- ICONIC CARD PULL REVEAL MODAL -->
   <div class="modal" id="pullModal">
     <div class="modal-content">
-      <h2 style="font-family:var(--font-serif); font-size:2.05rem; font-weight:400;">Photocard Unlocked!</h2>
+      <h2 id="pullModalHeading" style="font-family:var(--font-serif); font-size:2.05rem; font-weight:400;">Photocard Unlocked!</h2>
       <div class="pulled-card-container">
         <div class="photocard iconic-reveal-card" id="modalCardSlot"></div>
       </div>
@@ -1842,7 +2356,7 @@
   <div class="modal" id="authModal">
     <div class="modal-content">
       <h2 id="authModalTitle" style="font-family:var(--font-serif); font-size:2rem; font-weight:400;">Log In</h2>
-      <p style="font-family: var(--font-grace); font-size:1.1rem; color:var(--y2k-ink-muted); margin-top:4px;">Save your Coins, unlocked cards &amp; study streak with your email.</p>
+      <p style="font-family: var(--font-grace); font-size: 1.1rem; color:var(--y2k-ink-muted); margin-top:4px;">Save your Coins, unlocked cards, chase pin &amp; study streak with your email.</p>
       <form class="auth-form" id="authForm">
         <input type="email" id="authEmail" class="auth-input" placeholder="Email address" required />
         <input type="password" id="authPassword" class="auth-input" placeholder="Password" required />
@@ -1854,13 +2368,10 @@
 
   <script>
     /* ====================================================================
-       0. CUSTOM COIN PNG LINK (PASTE YOUR PERMPOON COIN PNG URL BELOW)
+       0. CUSTOM COIN PNG LINK, PACK IMAGES, COUNTS & WING HELPER
        ==================================================================== */
     const COIN_ICON_URL = '';
 
-    /* ====================================================================
-       PACK BOUTIQUE IMAGE LINKS (PASTE DIRECT IMAGE URLS BELOW)
-       ==================================================================== */
     const packEnvelopeImages = {
       pond_pc: 'https://i.pinimg.com/736x/c0/c4/09/c0c40918ac227386fa2364babffc23a2.jpg',
       pond_random: 'https://i.pinimg.com/736x/48/79/ad/4879add874c61e73ac57559d2021455a.jpg',
@@ -1871,28 +2382,6 @@
       mystery: 'https://i.pinimg.com/736x/ea/f1/f6/eaf1f607c213b040a710c5ffac943bd9.jpg'
     };
 
-    document.querySelectorAll('.envelope-pack-image').forEach((img) => {
-      const url = (packEnvelopeImages[img.dataset.packImage] || '').trim();
-      const fallback = img.nextElementSibling;
-
-      if (url) {
-        img.onerror = () => {
-          img.style.display = 'none';
-          if (fallback) fallback.style.display = 'inline';
-        };
-        img.onload = () => {
-          img.style.display = 'block';
-          if (fallback) fallback.style.display = 'none';
-        };
-        img.src = url;
-      } else if (fallback) {
-        fallback.style.display = 'inline';
-      }
-    });
-
-    /* ====================================================================
-       1. CARD COUNT PER PACK (CHANGE ANY NUMBER LATER HERE!)
-       ==================================================================== */
     const PACK_CARD_COUNTS = {
       pond_pc: 15,
       pond_random: 15,
@@ -1903,9 +2392,6 @@
       mystery: 15
     };
 
-    /* ====================================================================
-       2. PHOTOCARD IMAGE LINKS PER PACK (ADD URLS IN ORDER #1, #2, ...)
-       ==================================================================== */
     const packImages = {
       pond_pc: [
         'https://i.pinimg.com/736x/76/b5/ed/76b5ed9894c727b43eb3cd1fbce0de69.jpg'
@@ -1921,6 +2407,31 @@
       pondphuwin_random: [],
       mystery: []
     };
+
+    function getPuffyWingSvg(size = 20) {
+      return (
+        `<svg class="puffy-wing-icon" width="${size}" height="${size}" viewBox="0 0 64 64" fill="none" aria-hidden="true">` +
+        `<defs><radialGradient id="wingPuffGrad" cx="35%" cy="30%" r="70%">` +
+        `<stop offset="0%" stop-color="#FFFFFF"/>` +
+        `<stop offset="68%" stop-color="#F7F5F8"/>` +
+        `<stop offset="100%" stop-color="#D8D2DE"/>` +
+        `</radialGradient></defs>` +
+        `<path d="M16 44C12 44 10 39 14 35C18 31 24 29 29 25C35 20 41 13 48 12C53 11 56 16 53 21C51 24 55 25 55 29C55 33 50 35 51 39C52 43 47 46 42 45C37 44 33 48 26 50C19 52 14 48 16 44Z" fill="url(#wingPuffGrad)" stroke="#3A2E39" stroke-width="2.6" stroke-linejoin="round"/>` +
+        `<path d="M22 43C25 40 28 38 31 37" stroke="#3A2E39" stroke-width="2.2" stroke-linecap="round"/>` +
+        `</svg>`
+      );
+    }
+
+    /* ====================================================================
+       2B. OVERLAPPING COLLECTION SET TAGS (NO EXTRA INFLATED CARDS)
+       ==================================================================== */
+    const COLLECTION_SET_TAGS = {
+      'Heart Shot': ['pond_pc_1', 'phuwin_pc_1', 'pondphuwin_pc_1'],
+      'All Eyes Here': ['pond_pc_2', 'phuwin_pc_2', 'pondphuwin_pc_2'],
+      'Hard Shot': ['pond_pc_3', 'phuwin_pc_3', 'pondphuwin_pc_3']
+    };
+
+    let activeCollectionTag = 'all';
 
     /* ====================================================================
        3. PACK DEFINITIONS & AUTOMATIC DATABASE BUILDER
@@ -1942,33 +2453,138 @@
       const imgList = packImages[p.key] || [];
 
       for (let i = 1; i <= countForPack; i++) {
+        const cardId = `${p.key}_${i}`;
         const rawUrl = imgList[i - 1] ? imgList[i - 1].trim() : '';
         const cardImg = rawUrl !== ''
           ? rawUrl
           : `https://placehold.co/165x255/${p.color}/3A2E39?text=${encodeURIComponent(p.name + ' #' + i)}`;
 
+        const tags = Object.entries(COLLECTION_SET_TAGS)
+          .filter(([, ids]) => ids.includes(cardId))
+          .map(([tagName]) => tagName);
+
         cardsDatabase.push({
-          id: `${p.key}_${i}`,
+          id: cardId,
           name: `${p.name} #${i}`,
           packName: p.name,
           pack: p.key,
-          image: cardImg
+          image: cardImg,
+          tags
         });
       }
     });
 
-    function syncFilterPillLabels() {
-      const allBtn = document.querySelector('.filter-pill[data-filter="all"]');
-      if (allBtn) {
-        allBtn.textContent = `All (${cardsDatabase.length})`;
-      }
+    function initPackEnvelopeImages() {
+      document.querySelectorAll('.envelope-pack-image').forEach((img) => {
+        const url = (packEnvelopeImages[img.dataset.packImage] || '').trim();
+        const fallback = img.nextElementSibling;
+
+        if (url) {
+          img.onerror = () => {
+            img.style.display = 'none';
+            if (fallback) fallback.style.display = 'inline';
+          };
+          img.onload = () => {
+            img.style.display = 'block';
+            if (fallback) fallback.style.display = 'none';
+          };
+          img.src = url;
+        } else if (fallback) {
+          fallback.style.display = 'inline';
+        }
+      });
+    }
+
+    function renderBoutiqueCollectionTags() {
+      const bar = document.getElementById('boutiqueCollectionTags');
+      if (!bar) return;
+      bar.innerHTML = '<span class="collection-tag-label">Collection Sets:</span>';
+
+      const allTagBtn = document.createElement('button');
+      allTagBtn.type = 'button';
+      allTagBtn.className = `filter-pill ${activeCollectionTag === 'all' ? 'active' : ''}`;
+      allTagBtn.textContent = 'All Sets';
+      allTagBtn.addEventListener('click', () => {
+        activeCollectionTag = 'all';
+        renderBoutiqueCollectionTags();
+        renderBinderFilterPills();
+        renderBinder();
+      });
+      bar.appendChild(allTagBtn);
+
+      Object.keys(COLLECTION_SET_TAGS).forEach((tagName) => {
+        const ids = COLLECTION_SET_TAGS[tagName];
+        const owned = ids.filter((id) => unlockedCardIds.includes(id)).length;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `filter-pill ${activeCollectionTag === tagName ? 'active' : ''}`;
+        btn.textContent = `${tagName} (${owned}/${ids.length})`;
+        btn.addEventListener('click', () => {
+          activeCollectionTag = activeCollectionTag === tagName ? 'all' : tagName;
+          activeBinderFilter = 'all';
+          currentAlbumPage = 1;
+          renderBoutiqueCollectionTags();
+          renderBinderFilterPills();
+          renderBinder();
+          switchWorkspaceTab('album');
+        });
+        bar.appendChild(btn);
+      });
+    }
+
+    function renderBinderFilterPills() {
+      const container = document.getElementById('binderFilters');
+      if (!container) return;
+      container.innerHTML = '';
+
+      const allBtn = document.createElement('button');
+      allBtn.type = 'button';
+      allBtn.className = `filter-pill ${activeBinderFilter === 'all' && activeCollectionTag === 'all' ? 'active' : ''}`;
+      allBtn.dataset.filter = 'all';
+      allBtn.textContent = `All (${cardsDatabase.length})`;
+      allBtn.addEventListener('click', () => {
+        activeBinderFilter = 'all';
+        activeCollectionTag = 'all';
+        currentAlbumPage = 1;
+        renderBoutiqueCollectionTags();
+        renderBinderFilterPills();
+        renderBinder();
+      });
+      container.appendChild(allBtn);
 
       packs.forEach((p) => {
-        const pill = document.querySelector(`.filter-pill[data-filter="${p.key}"]`);
         const totalInPack = cardsDatabase.filter((c) => c.pack === p.key).length;
-        if (pill) {
-          pill.textContent = `${p.name} (${totalInPack})`;
-        }
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `filter-pill ${activeBinderFilter === p.key ? 'active' : ''}`;
+        btn.dataset.filter = p.key;
+        btn.textContent = `${p.name} (${totalInPack})`;
+        btn.addEventListener('click', () => {
+          activeBinderFilter = p.key;
+          activeCollectionTag = 'all';
+          currentAlbumPage = 1;
+          renderBoutiqueCollectionTags();
+          renderBinderFilterPills();
+          renderBinder();
+        });
+        container.appendChild(btn);
+      });
+
+      Object.keys(COLLECTION_SET_TAGS).forEach((tagName) => {
+        const ids = COLLECTION_SET_TAGS[tagName];
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `filter-pill ${activeCollectionTag === tagName ? 'active' : ''}`;
+        btn.textContent = `${tagName} (${ids.length})`;
+        btn.addEventListener('click', () => {
+          activeCollectionTag = activeCollectionTag === tagName ? 'all' : tagName;
+          activeBinderFilter = 'all';
+          currentAlbumPage = 1;
+          renderBoutiqueCollectionTags();
+          renderBinderFilterPills();
+          renderBinder();
+        });
+        container.appendChild(btn);
       });
     }
 
@@ -2179,6 +2795,7 @@
     let unlockedCardIds = [];
     let studyHistory = {};
     let placedStickers = [];
+    let chaseCardId = null;
 
     let activeBinderFilter = 'all';
     let activeStatusFilter = 'all';
@@ -2203,6 +2820,7 @@
         unlockedCardIds = usersDb[currentUser].unlockedCardIds || [];
         studyHistory = usersDb[currentUser].studyHistory || {};
         placedStickers = usersDb[currentUser].placedStickers || [];
+        chaseCardId = usersDb[currentUser].chaseCardId || null;
       } else {
         currentUser = null;
         emailElem.textContent = 'Guest Mode';
@@ -2212,6 +2830,7 @@
         signupBtn.style.display = 'inline-block';
 
         coins = parseInt(storageGet('ppw_guest_coins'), 10) || 0;
+        chaseCardId = storageGet('ppw_guest_chase_card') || null;
         try {
           unlockedCardIds = JSON.parse(storageGet('ppw_guest_cards')) || [];
           studyHistory = JSON.parse(storageGet('ppw_guest_study_history')) || {};
@@ -2223,7 +2842,14 @@
         }
       }
 
+      if (chaseCardId && !cardsDatabase.some((c) => c.id === chaseCardId)) {
+        chaseCardId = null;
+      }
+
       updateCoinDisplay(false);
+      updateChasePinUI();
+      renderBoutiqueCollectionTags();
+      renderBinderFilterPills();
       renderBinder();
       renderStudyTracker();
       renderStickers();
@@ -2236,13 +2862,70 @@
         usersDb[currentUser].unlockedCardIds = unlockedCardIds;
         usersDb[currentUser].studyHistory = studyHistory;
         usersDb[currentUser].placedStickers = placedStickers;
+        usersDb[currentUser].chaseCardId = chaseCardId;
         storageSet('ppw_users_db', JSON.stringify(usersDb));
       } else {
         storageSet('ppw_guest_coins', String(coins));
         storageSet('ppw_guest_cards', JSON.stringify(unlockedCardIds));
         storageSet('ppw_guest_study_history', JSON.stringify(studyHistory));
         storageSet('ppw_guest_stickers', JSON.stringify(placedStickers));
+        if (chaseCardId) {
+          storageSet('ppw_guest_chase_card', chaseCardId);
+        } else {
+          storageRemove('ppw_guest_chase_card');
+        }
       }
+    }
+
+    /* ====================================================================
+       WISHLIST / CHASE PIN LOGIC (PUFFY WHITE ANGEL WING)
+       ==================================================================== */
+    function toggleChasePin(cardId) {
+      const card = cardsDatabase.find((c) => c.id === cardId);
+      if (!card) return;
+
+      if (unlockedCardIds.includes(cardId)) {
+        showToast(`You already collected ${card.name}!`);
+        return;
+      }
+
+      if (chaseCardId === cardId) {
+        chaseCardId = null;
+        showToast(`Unpinned ${card.name} from Chase Pin.`);
+      } else {
+        chaseCardId = cardId;
+        showToast(`Chasing ${card.name}! Stay focused!`);
+      }
+
+      saveUserData();
+      updateChasePinUI();
+      renderBinder();
+      if (currentPreviewPackKey) {
+        renderPreviewModalCards(currentPreviewPackKey);
+      }
+    }
+
+    function updateChasePinUI() {
+      const badge = document.getElementById('chasePinBadge');
+      const label = document.getElementById('chasePinLabel');
+      const wingSlot = document.getElementById('chasePinWingSlot');
+      if (!badge || !label || !wingSlot) return;
+
+      if (!chaseCardId) {
+        badge.classList.remove('active');
+        return;
+      }
+
+      const card = cardsDatabase.find((c) => c.id === chaseCardId);
+      if (!card || unlockedCardIds.includes(chaseCardId)) {
+        chaseCardId = null;
+        badge.classList.remove('active');
+        return;
+      }
+
+      wingSlot.innerHTML = getPuffyWingSvg(22);
+      label.textContent = `Chasing: ${card.name}`;
+      badge.classList.add('active');
     }
 
     function exportSaveJson() {
@@ -2252,7 +2935,8 @@
         coins,
         unlockedCardIds,
         studyHistory,
-        placedStickers
+        placedStickers,
+        chaseCardId
       };
       const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
@@ -2281,8 +2965,14 @@
           if (Array.isArray(parsed.placedStickers)) {
             placedStickers = parsed.placedStickers;
           }
+          if (typeof parsed.chaseCardId === 'string' && cardsDatabase.some((c) => c.id === parsed.chaseCardId)) {
+            chaseCardId = parsed.chaseCardId;
+          } else {
+            chaseCardId = null;
+          }
           saveUserData();
           updateCoinDisplay(false);
+          updateChasePinUI();
           renderBinder();
           renderStudyTracker();
           renderStickers();
@@ -2327,7 +3017,8 @@
           coins: coins,
           unlockedCardIds: [...unlockedCardIds],
           studyHistory: { ...studyHistory },
-          placedStickers: [...placedStickers]
+          placedStickers: [...placedStickers],
+          chaseCardId
         };
         storageSet('ppw_users_db', JSON.stringify(usersDb));
         currentUser = email;
@@ -2371,7 +3062,8 @@
 
       document.getElementById('todayDateLabel').textContent = `Today • ${formattedTodayDate}`;
       document.getElementById('todayStudyDisplay').textContent = formattedToday;
-      document.getElementById('journalTodayBig').textContent = formattedToday;
+      const journalTodayBig = document.getElementById('journalTodayBig');
+      if (journalTodayBig) journalTodayBig.textContent = formattedToday;
 
       const days = [];
       let maxSeconds = 1800;
@@ -2393,10 +3085,16 @@
         });
       }
 
-      document.getElementById('weeklyTotalBadge').textContent = formatStudyDuration(weeklyTotalSeconds);
-      document.getElementById('journalMilestoneBig').textContent = `${unlockedCardIds.length} / ${cardsDatabase.length}`;
+      const weeklyTotalBadge = document.getElementById('weeklyTotalBadge');
+      if (weeklyTotalBadge) weeklyTotalBadge.textContent = formatStudyDuration(weeklyTotalSeconds);
+
+      const journalMilestoneBig = document.getElementById('journalMilestoneBig');
+      if (journalMilestoneBig) {
+        journalMilestoneBig.textContent = `${unlockedCardIds.length} / ${cardsDatabase.length}`;
+      }
 
       const grid = document.getElementById('weekBarsGrid');
+      if (!grid) return;
       grid.innerHTML = '';
 
       days.forEach((item) => {
@@ -2429,8 +3127,23 @@
     let previousElapsedIntervals = 0;
     let previousTrackedElapsed = 0;
 
+    function formatTime(sec) {
+      const safeSec = Math.max(0, sec);
+      const m = Math.floor(safeSec / 60).toString().padStart(2, '0');
+      const s = (safeSec % 60).toString().padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function updateCoinDisplay(save = true) {
+      const coinEl = document.getElementById('coinCount');
+      if (coinEl) coinEl.textContent = String(coins);
+      if (save) saveUserData();
+    }
+
     function updateTimerVisuals() {
-      document.getElementById('timer').textContent = formatTime(secondsLeft);
+      const timerEl = document.getElementById('timer');
+      if (timerEl) timerEl.textContent = formatTime(secondsLeft);
+
       const ratio = totalTimerSeconds > 0 ? secondsLeft / totalTimerSeconds : 1;
       const offset = RING_CIRCUMFERENCE * (1 - ratio);
       const ringEl = document.getElementById('timerRingProgress');
@@ -2457,18 +3170,6 @@
       }
     }
 
-    function updateCoinDisplay(save = true) {
-      document.getElementById('coinCount').textContent = coins;
-      if (save) saveUserData();
-    }
-
-    function formatTime(sec) {
-      const safeSec = Math.max(0, sec);
-      const m = Math.floor(safeSec / 60).toString().padStart(2, '0');
-      const s = (safeSec % 60).toString().padStart(2, '0');
-      return `${m}:${s}`;
-    }
-
     function setActivePresetBtn(btnElement) {
       document.querySelectorAll('.preset-chip').forEach((b) => b.classList.remove('active'));
       if (btnElement) btnElement.classList.add('active');
@@ -2492,7 +3193,6 @@
       updateTimerVisuals();
 
       const elapsed = totalTimerSeconds - secondsLeft;
-
       const deltaSeconds = elapsed - previousTrackedElapsed;
       if (deltaSeconds > 0) {
         const todayKey = getLocalDateKey(new Date());
@@ -2502,7 +3202,6 @@
       }
 
       const currentIntervals = Math.floor(elapsed / 300);
-
       if (currentIntervals > previousElapsedIntervals) {
         const intervalsEarned = currentIntervals - previousElapsedIntervals;
         coins += intervalsEarned * 10;
@@ -2541,12 +3240,6 @@
       }
     }
 
-    document.addEventListener('visibilitychange', () => {
-      if (!document.hidden && isRunning) {
-        syncTimerProgress();
-      }
-    });
-
     function resetTimer() {
       clearInterval(timerInterval);
       isRunning = false;
@@ -2556,6 +3249,81 @@
       previousTrackedElapsed = 0;
       document.getElementById('startBtn').textContent = 'Start';
       updateTimerVisuals();
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && isRunning) {
+        syncTimerProgress();
+      }
+    });
+
+    /* ====================================================================
+       CARD PREVIEW MODAL (CLEAR / BLURRED + PUFFY WING CHASE PIN)
+       ==================================================================== */
+    let currentPreviewPackKey = null;
+    let previewBlurMode = false;
+
+    function openPreviewModal(packKey) {
+      const packObj = packs.find((p) => p.key === packKey);
+      currentPreviewPackKey = packKey;
+      previewBlurMode = false;
+
+      document.getElementById('previewModalTitle').textContent = `${packObj ? packObj.name : 'Pack'} Preview`;
+      document.getElementById('previewClearBtn').classList.add('active');
+      document.getElementById('previewBlurBtn').classList.remove('active');
+
+      renderPreviewModalCards(packKey);
+      document.getElementById('previewModal').style.display = 'flex';
+    }
+
+    function closePreviewModal() {
+      document.getElementById('previewModal').style.display = 'none';
+      currentPreviewPackKey = null;
+    }
+
+    function renderPreviewModalCards(packKey) {
+      const grid = document.getElementById('previewCardsGrid');
+      if (!grid) return;
+      grid.innerHTML = '';
+
+      const packCards = cardsDatabase.filter((c) => c.pack === packKey);
+      packCards.forEach((card) => {
+        const isUnlocked = unlockedCardIds.includes(card.id);
+        const isPinned = chaseCardId === card.id;
+
+        const item = document.createElement('div');
+        item.className = 'preview-card-item';
+
+        const frame = document.createElement('div');
+        frame.className = `preview-card-frame ${previewBlurMode && !isUnlocked ? 'is-blurred' : ''}`;
+        frame.innerHTML = `
+          <img src="${card.image}" alt="${card.name}" onerror="this.src='${cardFallbackSvg(card.name)}'">
+          <span class="preview-status-pill ${isUnlocked ? 'owned' : ''}">${isUnlocked ? 'Collected' : 'Locked'}</span>
+        `;
+
+        const foot = document.createElement('div');
+        foot.className = 'preview-card-foot';
+
+        const nameSpan = document.createElement('span');
+        nameSpan.className = 'preview-card-name';
+        nameSpan.textContent = card.name;
+        foot.appendChild(nameSpan);
+
+        if (!isUnlocked) {
+          const pinBtn = document.createElement('button');
+          pinBtn.type = 'button';
+          pinBtn.className = `wing-pin-btn ${isPinned ? 'is-pinned' : ''}`;
+          pinBtn.title = isPinned ? 'Unpin Chase Card' : 'Pin as Chase Card';
+          pinBtn.setAttribute('aria-label', isPinned ? 'Unpin Chase Card' : 'Pin as Chase Card');
+          pinBtn.innerHTML = `${getPuffyWingSvg(15)}<span>${isPinned ? 'Pinned' : 'Pin'}</span>`;
+          pinBtn.addEventListener('click', () => toggleChasePin(card.id));
+          foot.appendChild(pinBtn);
+        }
+
+        item.appendChild(frame);
+        item.appendChild(foot);
+        grid.appendChild(item);
+      });
     }
 
     /* ====================================================================
@@ -2598,18 +3366,24 @@
 
       const randomIndex = Math.floor(Math.random() * availablePool.length);
       const pulledCard = availablePool[randomIndex];
+      const wasChaseCard = chaseCardId && pulledCard.id === chaseCardId;
 
       coins -= 50;
       updateCoinDisplay();
 
       unlockedCardIds.push(pulledCard.id);
+      if (wasChaseCard) {
+        chaseCardId = null;
+      }
+
       saveUserData();
+      updateChasePinUI();
       renderBinder();
       renderStudyTracker();
       updateBoutiqueCounts();
 
       setTimeout(() => {
-        showPullModal(pulledCard);
+        showPullModal(pulledCard, wasChaseCard);
       }, 240);
     }
 
@@ -2625,11 +3399,20 @@
       );
     }
 
-    function showPullModal(card) {
+    function showPullModal(card, isChaseUnlock = false) {
+      const heading = document.getElementById('pullModalHeading');
+      if (heading) {
+        heading.innerHTML = isChaseUnlock
+          ? `${getPuffyWingSvg(24)} Chase Card Unlocked!`
+          : 'Photocard Unlocked!';
+      }
+
       const slot = document.getElementById('modalCardSlot');
       slot.className = 'photocard iconic-reveal-card';
       slot.innerHTML = `<img src="${card.image}" alt="${card.name}" onerror="this.src='${cardFallbackSvg(card.name)}'">`;
-      document.getElementById('modalCardName').textContent = card.name;
+      document.getElementById('modalCardName').textContent = isChaseUnlock
+        ? `${card.name} — You did it!`
+        : card.name;
       document.getElementById('pullModal').style.display = 'flex';
     }
 
@@ -2661,12 +3444,13 @@
 
       const filteredCards = cardsDatabase.filter((c) => {
         if (activeBinderFilter !== 'all' && c.pack !== activeBinderFilter) return false;
+        if (activeCollectionTag !== 'all' && !(c.tags || []).includes(activeCollectionTag)) return false;
         const isUnlocked = unlockedCardIds.includes(c.id);
         if (activeStatusFilter === 'collected' && !isUnlocked) return false;
         if (activeStatusFilter === 'locked' && isUnlocked) return false;
         if (normalizedQuery) {
           const cleanQuery = normalizedQuery.replace(/^#/, '');
-          const hay = `${c.name.toLowerCase()} ${c.packName.toLowerCase()} ${c.id.toLowerCase()}`;
+          const hay = `${c.name.toLowerCase()} ${c.packName.toLowerCase()} ${(c.tags || []).join(' ').toLowerCase()} ${c.id.toLowerCase()}`;
           if (!hay.includes(cleanQuery) && !c.name.toLowerCase().includes(normalizedQuery)) {
             return false;
           }
@@ -2711,12 +3495,26 @@
 
       visibleCards.forEach((card) => {
         const isUnlocked = unlockedCardIds.includes(card.id);
+        const isPinned = chaseCardId === card.id;
         const pocket = document.createElement('div');
         pocket.className = 'pocket-sleeve';
 
-        const sleeveDots = document.createElement('div');
-        sleeveDots.className = 'pocket-sleeve-dots';
-        sleeveDots.innerHTML = '<span></span><span></span>';
+        const sleeveHead = document.createElement('div');
+        sleeveHead.className = 'pocket-sleeve-head';
+        sleeveHead.innerHTML = `<div class="pocket-sleeve-dots"><span></span><span></span></div>`;
+
+        if (!isUnlocked) {
+          const pinBtn = document.createElement('button');
+          pinBtn.type = 'button';
+          pinBtn.className = `wing-pin-btn ${isPinned ? 'is-pinned' : ''}`;
+          pinBtn.title = isPinned ? 'Unpin Chase Card' : 'Pin as Chase Card';
+          pinBtn.innerHTML = `${getPuffyWingSvg(15)} <span>${isPinned ? 'Chasing' : 'Pin'}</span>`;
+          pinBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            toggleChasePin(card.id);
+          });
+          sleeveHead.appendChild(pinBtn);
+        }
 
         const cardElem = document.createElement('div');
         cardElem.className = `photocard ${isUnlocked ? 'unlocked' : 'locked'}`;
@@ -2744,7 +3542,7 @@
           <span class="pocket-tag">${isUnlocked ? 'Collected' : 'Blurred'}</span>
         `;
 
-        pocket.appendChild(sleeveDots);
+        pocket.appendChild(sleeveHead);
         pocket.appendChild(cardElem);
         pocket.appendChild(caption);
         grid.appendChild(pocket);
@@ -2887,7 +3685,7 @@
        DOM INITIALIZATION & EVENT LISTENERS
        ==================================================================== */
     document.addEventListener('DOMContentLoaded', () => {
-      syncFilterPillLabels();
+      initPackEnvelopeImages();
       initCoinIcon();
       initStickerPalette();
       initUserSession();
@@ -2899,6 +3697,10 @@
 
       document.querySelectorAll('.folder-tab[data-tab]').forEach((tabBtn) => {
         tabBtn.addEventListener('click', () => switchWorkspaceTab(tabBtn.dataset.tab));
+      });
+
+      document.getElementById('chasePinUnpinBtn').addEventListener('click', () => {
+        if (chaseCardId) toggleChasePin(chaseCardId);
       });
 
       document.getElementById('signupBtn').addEventListener('click', () => openAuthModal('signup'));
@@ -2934,16 +3736,6 @@
       document.getElementById('startBtn').addEventListener('click', toggleTimer);
       document.getElementById('resetBtn').addEventListener('click', resetTimer);
       document.getElementById('quickPullBtn').addEventListener('click', () => buyPack('random'));
-
-      document.querySelectorAll('.filter-pill[data-filter]').forEach((pill) => {
-        pill.addEventListener('click', () => {
-          document.querySelectorAll('.filter-pill[data-filter]').forEach((p) => p.classList.remove('active'));
-          pill.classList.add('active');
-          activeBinderFilter = pill.dataset.filter;
-          currentAlbumPage = 1;
-          renderBinder();
-        });
-      });
 
       const statusFilterBtn = document.getElementById('statusFilterBtn');
       statusFilterBtn.addEventListener('click', () => {
@@ -2996,6 +3788,35 @@
 
       document.querySelectorAll('[data-pack]').forEach((btn) => {
         btn.addEventListener('click', () => buyPack(btn.dataset.pack));
+      });
+
+      document.querySelectorAll('[data-preview-pack]').forEach((btn) => {
+        btn.addEventListener('click', () => openPreviewModal(btn.dataset.previewPack));
+      });
+
+      document.querySelectorAll('[data-preview-pack]').forEach((btn) => {
+        if (!btn.closest('#specialSetsGrid')) {
+          btn.addEventListener('click', () => openPreviewModal(btn.dataset.previewPack));
+        }
+      });
+
+      document.getElementById('closePreviewModalBtn').addEventListener('click', closePreviewModal);
+      document.getElementById('previewModal').addEventListener('click', (e) => {
+        if (e.target.id === 'previewModal') closePreviewModal();
+      });
+
+      document.getElementById('previewClearBtn').addEventListener('click', () => {
+        previewBlurMode = false;
+        document.getElementById('previewClearBtn').classList.add('active');
+        document.getElementById('previewBlurBtn').classList.remove('active');
+        if (currentPreviewPackKey) renderPreviewModalCards(currentPreviewPackKey);
+      });
+
+      document.getElementById('previewBlurBtn').addEventListener('click', () => {
+        previewBlurMode = true;
+        document.getElementById('previewBlurBtn').classList.add('active');
+        document.getElementById('previewClearBtn').classList.remove('active');
+        if (currentPreviewPackKey) renderPreviewModalCards(currentPreviewPackKey);
       });
 
       document.getElementById('closePullModalBtn').addEventListener('click', closePullModal);
