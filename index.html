@@ -1036,129 +1036,6 @@
       align-items: center;
       justify-content: center;
     }
-    /* ================= CARD PREVIEW MODAL (CLEAN, UNCROWDED) ================= */
-    .preview-modal-content {
-      max-width: 760px;
-      width: 100%;
-      max-height: 88vh;
-      padding: 22px 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      text-align: left;
-      overflow-x: hidden;
-    }
-
-    .preview-modal-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 12px;
-      border-bottom: 1.5px dashed rgba(58, 46, 57, 0.25);
-    }
-
-    .preview-mode-group {
-      display: inline-flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-
-    .preview-cards-scroll {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 14px;
-      overflow-y: auto;
-      overflow-x: hidden;
-      padding: 6px 4px 12px;
-      max-height: 60vh;
-    }
-
-    @media (max-width: 720px) {
-      .preview-cards-scroll {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 10px;
-      }
-    }
-
-    @media (max-width: 520px) {
-      .preview-cards-scroll {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    .preview-card-item {
-      background: #fff;
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 14px;
-      padding: 8px;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      min-width: 0;
-      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.1);
-    }
-
-    .preview-card-frame {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 55 / 85;
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1.2px solid var(--y2k-ink);
-      background: var(--y2k-sky-light);
-    }
-
-    .preview-card-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: filter 0.25s ease, transform 0.25s ease;
-    }
-
-    .preview-card-frame.is-blurred img {
-      filter: blur(11px) brightness(0.92);
-      transform: scale(1.1);
-    }
-
-    .preview-status-pill {
-      position: absolute;
-      bottom: 6px;
-      left: 6px;
-      font-family: var(--font-grace);
-      font-size: 0.78rem;
-      line-height: 1.1;
-      padding: 2px 7px;
-      border-radius: 999px;
-      border: 1.1px solid var(--y2k-ink);
-      background: var(--y2k-lemon-soft);
-      color: var(--y2k-ink);
-      white-space: nowrap;
-    }
-
-    .preview-status-pill.owned {
-      background: #d5f3e5;
-    }
-
-    .preview-card-foot {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-      font-size: 0.92rem;
-      min-width: 0;
-    }
-
-    .preview-card-name {
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      min-width: 0;
-    }
-
     .envelope-pack-fallback {
       font-size: 2.6rem;
       line-height: 1;
@@ -1193,6 +1070,7 @@
       animation: packTearShake 0.45s ease-in-out;
     }
 
+    
     /* ================= CARD PREVIEW MODAL ================= */
     .modal-content.preview-modal-content {
       max-width: 780px;
@@ -1226,26 +1104,41 @@
 
     .preview-cards-scroll {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-auto-rows: max-content;
+      align-items: start;
+      gap: 14px;
       overflow-y: auto;
       overflow-x: hidden;
-      padding: 12px 6px 16px;
+      padding: 8px 4px 14px;
       max-height: 60vh;
       width: 100%;
+    }
+
+    @media (max-width: 720px) {
+      .preview-cards-scroll {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .preview-cards-scroll {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
     }
 
     .preview-card-item {
       box-sizing: border-box;
       width: 100%;
-      overflow: hidden;
       background: #fff;
       border: 1.5px solid var(--y2k-ink);
-      border-radius: 15px;
-      padding: 9px;
+      border-radius: 14px;
+      padding: 8px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 7px;
+      min-width: 0;
       box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.12);
     }
 
@@ -1253,6 +1146,7 @@
       position: relative;
       width: 100%;
       aspect-ratio: 55 / 85;
+      flex-shrink: 0;
       border-radius: 10px;
       overflow: hidden;
       border: 1.2px solid var(--y2k-ink);
@@ -1284,10 +1178,7 @@
       border: 1.2px solid var(--y2k-ink);
       background: var(--y2k-lemon-soft);
       color: var(--y2k-ink);
-      max-width: calc(100% - 12px);
       white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
     }
 
     .preview-status-pill.owned {
@@ -1299,8 +1190,9 @@
       flex-direction: column;
       align-items: stretch;
       gap: 6px;
-      font-size: 0.96rem;
+      font-size: 0.94rem;
       width: 100%;
+      flex-shrink: 0;
     }
 
     .preview-card-name {
@@ -1316,102 +1208,6 @@
       justify-content: center;
       padding: 4px 8px;
       box-sizing: border-box;
-    }
-
-    .preview-modal-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding-bottom: 10px;
-      border-bottom: 1.5px dashed rgba(58, 46, 57, 0.25);
-    }
-
-    .preview-mode-group {
-      display: inline-flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-
-    .preview-cards-scroll {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 14px;
-      overflow-y: auto;
-      padding: 6px 4px 10px;
-      max-height: 58vh;
-    }
-
-    @media (max-width: 680px) {
-      .preview-cards-scroll {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    .preview-card-item {
-      background: #fff;
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 15px;
-      padding: 9px;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.12);
-    }
-
-    .preview-card-frame {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 55 / 85;
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1.2px solid var(--y2k-ink);
-      background: var(--y2k-sky-light);
-    }
-
-    .preview-card-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: filter 0.25s ease, transform 0.25s ease;
-    }
-
-    .preview-card-frame.is-blurred img {
-      filter: blur(11px) brightness(0.9);
-      transform: scale(1.12);
-    }
-
-    .preview-status-pill {
-      position: absolute;
-      top: 6px;
-      left: 6px;
-      font-family: var(--font-grace);
-      font-size: 0.85rem;
-      padding: 1px 8px;
-      border-radius: 999px;
-      border: 1.2px solid var(--y2k-ink);
-      background: var(--y2k-lemon-soft);
-      color: var(--y2k-ink);
-    }
-
-    .preview-status-pill.owned {
-      background: #d5f3e5;
-    }
-
-    .preview-card-foot {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 4px;
-      font-size: 0.96rem;
-    }
-
-    .preview-card-name {
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
     }
 
     /* ================= TAB 3: FULL-WIDTH STUDY JOURNAL ================= */
@@ -2190,10 +1986,10 @@
           <!-- Full-Width Rectangular Mystery Pack Box -->
           <div class="foil-envelope mystery-rect-card" id="env-mystery">
             <div class="envelope-rect-frame">
-              <img class="envelope-pack-image" data-pack-image="mystery" alt="Mystery Pack artwork" />
+              <img class="envelope-pack-image" data-pack-image="mystery" alt="Mystery Box artwork" />
               <span class="envelope-pack-fallback">🎲</span>
             </div>
-            <div class="envelope-title">Mystery Pack</div>
+            <div class="envelope-title">Mystery Box</div>
             <div class="envelope-remaining" id="rem-mystery">0 / 0 left</div>
             <div class="envelope-actions-row" style="width:auto;">
               <button type="button" class="btn-pill btn-pink" data-pack="mystery">Tear Open (50 Coins)</button>
@@ -2394,18 +2190,58 @@
 
     const packImages = {
       pond_pc: [
-        'https://i.pinimg.com/736x/76/b5/ed/76b5ed9894c727b43eb3cd1fbce0de69.jpg', 'https://i.postimg.cc/5tcfDy1z/Pond-1.jpg', 'https://i.postimg.cc/jjVRB2KN/Pond-2.jpg', 'https://i.postimg.cc/VNyz2v1n/Pond-3.jpg', 'https://i.postimg.cc/ZqkJXnZr/Pond-4.jpg', 'https://i.postimg.cc/xdr9B8Yv/Pond-5.jpg'
+        'https://i.pinimg.com/736x/76/b5/ed/76b5ed9894c727b43eb3cd1fbce0de69.jpg',
+        'https://i.postimg.cc/5tcfDy1z/Pond-1.jpg',
+        'https://i.postimg.cc/jjVRB2KN/Pond-2.jpg',
+        'https://i.postimg.cc/VNyz2v1n/Pond-3.jpg',
+        'https://i.postimg.cc/ZqkJXnZr/Pond-4.jpg',
+        'https://i.postimg.cc/xdr9B8Yv/Pond-5.jpg',
+        'https://i.postimg.cc/RZQq4wFM/Pond-All-Eyes-Here-Photocard.jpg',
+        'https://i.postimg.cc/3xCFyL1B/pond-selfie-heart-shot.jpg'
       ],
-      pond_random: [],
+      pond_random: [
+        'https://i.postimg.cc/MpbXq1TZ/Pond-All-eyes-here-random-card-set-photocard-scan-GMMTV.jpg',
+        'https://i.postimg.cc/XNGKKNx5/Heart-Shot-Collectible-Random-Card-Pond.jpg'
+      ],
       phuwin_pc: [
-        'https://i.pinimg.com/736x/95/6a/14/956a1477354bb9358f9ad658df1b88f9.jpg'
+        'https://i.pinimg.com/736x/95/6a/14/956a1477354bb9358f9ad658df1b88f9.jpg',
+        'https://i.postimg.cc/nL8nNrZC/Phuwin-1.jpg',
+        'https://i.postimg.cc/25pCgym3/Phuwin-2.jpg',
+        'https://i.postimg.cc/5tcfDy1X/Phuwin-3.jpg',
+        'https://i.postimg.cc/HLGTFnH7/Phuwin-4.jpg',
+        'https://i.postimg.cc/vmRGCTMV/Phuwin-5.jpg',
+        'https://i.postimg.cc/g2qrm3Jp/Phuwin-All-Eyes-Here-Photocard.jpg',
+        'https://i.postimg.cc/htb1JCss/phuwin-selfie-heart-shot.jpg'
       ],
       phuwin_random: [],
       pondphuwin_pc: [
-        'https://i.pinimg.com/736x/83/e4/1a/83e41a828cd0faf8b1f0a4ae40d8b619.jpg'
+        'https://i.pinimg.com/736x/83/e4/1a/83e41a828cd0faf8b1f0a4ae40d8b619.jpg',
+        'https://i.postimg.cc/X7zjcxz1/01.jpg',
+        'https://i.postimg.cc/JzH1TJf9/02.jpg',
+        'https://i.postimg.cc/QdKX61Lr/03.jpg',
+        'https://i.postimg.cc/0yK8tDgP/04.jpg',
+        'https://i.postimg.cc/htQSCTFg/05.jpg',
+        'https://i.postimg.cc/Z5vTfpkJ/06.jpg',
+        'https://i.postimg.cc/0yK8tDg5/07.jpg',
+        'https://i.postimg.cc/GmTcMG0T/08.jpg',
+        'https://i.postimg.cc/pL520zNh/09.jpg',
+        'https://i.postimg.cc/QdKX61LB/10.jpg',
+        'https://i.postimg.cc/8C8TxcDp/11.jpg',
+        'https://i.postimg.cc/7LvqjhDh/12-space-noodle.jpg',
+        'https://i.postimg.cc/3xCWY2R8/Pondphuwin-All-Eyes-Here-Secret-Photocard.jpg',
+        'https://i.postimg.cc/T3qJyk0j/Heart-Shot-Secret-Card-Pond-Phuwin.jpg'
       ],
       pondphuwin_random: [],
-      mystery: []
+      mystery: [
+        'https://i.postimg.cc/zBfyd38M/(1).jpg',
+        'https://i.postimg.cc/DZzSCm7F/Phuwin-(2).jpg',
+        'https://i.postimg.cc/xCdXsq9Q/Phuwin-(3).jpg',
+        'https://i.postimg.cc/zBfyd3qq/Pond-(1).jpg',
+        'https://i.postimg.cc/JnhsTtRM/Pond-(2).jpg',
+        'https://i.postimg.cc/C1KRvdwK/Pond-(3).jpg',
+        'https://i.postimg.cc/DZzSCm70/Pond-Phuwin-(1).jpg',
+        'https://i.postimg.cc/C1KRvdwd/Pond-Phuwin-(2).jpg'
+      ]
     };
 
     function getPuffyWingSvg(size = 20) {
@@ -2426,9 +2262,22 @@
        2B. OVERLAPPING COLLECTION SET TAGS (NO EXTRA INFLATED CARDS)
        ==================================================================== */
     const COLLECTION_SET_TAGS = {
-      'Candy Wink': ['pond_pc_1', 'phuwin_pc_1', 'pondphuwin_pc_1'],
-      'All Eyes Here': ['pond_pc_2', 'phuwin_pc_2', 'pondphuwin_pc_2'],
-      'Heart Shot': ['pond_pc_3', 'phuwin_pc_3', 'pondphuwin_pc_3']
+      'Space Soul-dyssey': [
+        'pondphuwin_pc_2', 'pondphuwin_pc_3', 'pondphuwin_pc_4', 'pondphuwin_pc_5',
+        'pondphuwin_pc_6', 'pondphuwin_pc_7', 'pondphuwin_pc_8', 'pondphuwin_pc_9',
+        'pondphuwin_pc_10', 'pondphuwin_pc_11', 'pondphuwin_pc_12', 'pondphuwin_pc_13',
+        'phuwin_pc_2', 'phuwin_pc_3', 'phuwin_pc_4', 'phuwin_pc_5', 'phuwin_pc_6'
+      ],
+      'Mystery Box': [
+        'mystery_1', 'mystery_2', 'mystery_3', 'mystery_4',
+        'mystery_5', 'mystery_6', 'mystery_7', 'mystery_8'
+      ],
+      'All Eyes Here': [
+        'phuwin_pc_7', 'pond_pc_7', 'pond_random_1', 'pondphuwin_pc_14'
+      ],
+      'Heart Shot': [
+        'pondphuwin_pc_15', 'phuwin_pc_8', 'pond_pc_8', 'pond_random_2'
+      ]
     };
 
     let activeCollectionTag = 'all';
@@ -2443,7 +2292,7 @@
       { key: 'phuwin_random', name: 'Phuwin Random', color: 'DCEAF6' },
       { key: 'pondphuwin_pc', name: 'PondPhuwin PC', color: 'B6C8DC' },
       { key: 'pondphuwin_random', name: 'PondPhuwin Random', color: 'E2DAF2' },
-      { key: 'mystery', name: 'Mystery Pack', color: 'F3C6D3' }
+      { key: 'mystery', name: 'Mystery Box', color: 'F3C6D3' }
     ];
 
     const cardsDatabase = [];
