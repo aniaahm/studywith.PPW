@@ -2297,6 +2297,9 @@
       popup_fukuoka: 4,
       too_cute_to_spook: 3,
       mystery: 8,
+      space_soul_dyssey: 17,
+      all_eyes_here: 4,
+      heart_shot: 4,
     };
 
     const packImages = {
@@ -2318,13 +2321,16 @@
       popup_fukuoka: ['https://i.postimg.cc/Hx4fL0Kn/Phuwin.jpg', 'https://i.postimg.cc/1tZkP7Ww/Pond.jpg', 'https://i.postimg.cc/63LDQVS3/Pondphuwin.jpg', 'https://i.postimg.cc/tTtLgdfg/pondphuwin-(4).jpg'],
       too_cute_to_spook: ['https://i.postimg.cc/PxWkwnLQ/Phuwin.jpg', 'https://i.postimg.cc/j5Hr7YWX/Pond.jpg', 'https://i.postimg.cc/DZrKX3W5/Pondphuwin.jpg'],
       mystery: ['https://i.postimg.cc/zBfyd38M/(1).jpg', 'https://i.postimg.cc/DZzSCm7F/Phuwin-(2).jpg', 'https://i.postimg.cc/xCdXsq9Q/Phuwin-(3).jpg', 'https://i.postimg.cc/zBfyd3qq/Pond-(1).jpg', 'https://i.postimg.cc/JnhsTtRM/Pond-(2).jpg', 'https://i.postimg.cc/C1KRvdwK/Pond-(3).jpg', 'https://i.postimg.cc/DZzSCm70/Pond-Phuwin-(1).jpg', 'https://i.postimg.cc/C1KRvdwd/Pond-Phuwin-(2).jpg'],
+      space_soul_dyssey: ['https://i.postimg.cc/X7zjcxz1/01.jpg', 'https://i.postimg.cc/JzH1TJf9/02.jpg', 'https://i.postimg.cc/QdKX61Lr/03.jpg', 'https://i.postimg.cc/0yK8tDgP/04.jpg', 'https://i.postimg.cc/htQSCTFg/05.jpg', 'https://i.postimg.cc/Z5vTfpkJ/06.jpg', 'https://i.postimg.cc/0yK8tDg5/07.jpg', 'https://i.postimg.cc/GmTcMG0T/08.jpg', 'https://i.postimg.cc/pL520zNh/09.jpg', 'https://i.postimg.cc/QdKX61LB/10.jpg', 'https://i.postimg.cc/8C8TxcDp/11.jpg', 'https://i.postimg.cc/7LvqjhDh/12-space-noodle.jpg', 'https://i.postimg.cc/nL8nNrZC/Phuwin-1.jpg', 'https://i.postimg.cc/25pCgym3/Phuwin-2.jpg', 'https://i.postimg.cc/5tcfDy1X/Phuwin-3.jpg', 'https://i.postimg.cc/HLGTFnH7/Phuwin-4.jpg', 'https://i.postimg.cc/vmRGCTMV/Phuwin-5.jpg'],
+      all_eyes_here: ['https://i.postimg.cc/g2qrm3Jp/Phuwin-All-Eyes-Here-Photocard.jpg', 'https://i.postimg.cc/RZQq4wFM/Pond-All-Eyes-Here-Photocard.jpg', 'https://i.postimg.cc/MpbXq1TZ/Pond-All-eyes-here-random-card-set-photocard-scan-GMMTV.jpg', 'https://i.postimg.cc/3xCWY2R8/Pondphuwin-All-Eyes-Here-Secret-Photocard.jpg'],
+      heart_shot: ['https://i.postimg.cc/T3qJyk0j/Heart-Shot-Secret-Card-Pond-Phuwin.jpg', 'https://i.postimg.cc/htb1JCss/phuwin-selfie-heart-shot.jpg', 'https://i.postimg.cc/3xCFyL1B/pond-selfie-heart-shot.jpg', 'https://i.postimg.cc/XNGKKNx5/Heart-Shot-Collectible-Random-Card-Pond.jpg'],
     };
 
     const COLLECTION_SET_TAGS = {
-      'Space Soul-dyssey': ['riser_con_1', 'riser_con_2', 'lol_26_1', 'lol_26_8'],
+      'Space Soul-dyssey': Array.from({ length: 17 }, (_, i) => `space_soul_dyssey_${i + 1}`),
       'Mystery Box': ['mystery_1', 'mystery_2', 'mystery_3', 'mystery_4', 'mystery_5', 'mystery_6', 'mystery_7', 'mystery_8'],
-      'All Eyes Here': ['starolympics_1', 'starolympics_3', 'lol_26_5'],
-      'Heart Shot': ['moshi_moshi_9', 'songkrans_7', 'rendezvous_33']
+      'All Eyes Here': Array.from({ length: 4 }, (_, i) => `all_eyes_here_${i + 1}`),
+      'Heart Shot': Array.from({ length: 4 }, (_, i) => `heart_shot_${i + 1}`)
     };
 
     const packs = [
@@ -2346,6 +2352,9 @@
       { key: 'popup_fukuoka', name: 'POP UP Fukuoka', color: 'F7EBAD' },
       { key: 'too_cute_to_spook', name: 'Too Cute To Spook', color: '9EC2B0' },
       { key: 'mystery', name: 'Mystery Box', color: 'DCEAF6' },
+      { key: 'space_soul_dyssey', name: 'Space Soul-dyssey', color: 'B6C8DC' },
+      { key: 'all_eyes_here', name: 'All Eyes Here', color: 'E5A8BC' },
+      { key: 'heart_shot', name: 'Heart Shot', color: 'F7EBAD' },
     ];
 
     function getPuffyWingSvg(size = 20) {
@@ -2369,11 +2378,24 @@
        3. PACK DEFINITIONS & AUTOMATIC DATABASE BUILDER
        ==================================================================== */
     const CARD_MEMBERS = {
-  // Example:
-  // 'riser_con_1': 'pond',
-  // 'riser_con_2': 'both',
-  // 'riser_con_3': 'phuwin',
-};
+      // Space Soul-dyssey: first 12 are PondPhuwin duo; last 5 are Phuwin solo.
+      ...Object.fromEntries(Array.from({ length: 12 }, (_, i) => [`space_soul_dyssey_${i + 1}`, 'both'])),
+      ...Object.fromEntries(Array.from({ length: 5 }, (_, i) => [`space_soul_dyssey_${i + 13}`, 'phuwin'])),
+      // All Eyes Here: Phuwin, Pond, Pond, then the duo secret card.
+      all_eyes_here_1: 'phuwin', all_eyes_here_2: 'pond', all_eyes_here_3: 'pond', all_eyes_here_4: 'both',
+      // Heart Shot: duo secret, Phuwin selfie, Pond selfie, Pond random card.
+      heart_shot_1: 'both', heart_shot_2: 'phuwin', heart_shot_3: 'pond', heart_shot_4: 'pond',
+      // Mystery Box: first image has no identifying filename; keep it unclassified until checked.
+      mystery_1: 'unclassified', mystery_2: 'phuwin', mystery_3: 'phuwin',
+      mystery_4: 'pond', mystery_5: 'pond', mystery_6: 'pond', mystery_7: 'both', mystery_8: 'both',
+      // Songkrans labels supplied by user: P = Pond, PW = Phuwin.
+      songkrans_1: 'pond', songkrans_2: 'pond', songkrans_3: 'phuwin', songkrans_4: 'phuwin',
+      songkrans_5: 'pond', songkrans_6: 'pond', songkrans_7: 'phuwin', songkrans_8: 'phuwin',
+      // Generic Rendezvous filenames do not identify the member reliably.
+      ...Object.fromEntries(Array.from({ length: 8 }, (_, i) => [`rendezvous_${i + 1}`, 'unclassified'])),
+      kazz_4: 'pond',
+    };
+
     const cardsDatabase = [];
 
     packs.forEach((p) => {
@@ -2397,7 +2419,7 @@
           packName: p.name,
           pack: p.key,
           image: cardImg,
-          member: CARD_MEMBERS[cardId] || 'both',
+          member: CARD_MEMBERS[cardId] || (/phuwin/i.test(rawUrl) && /pond/i.test(rawUrl) ? 'both' : (/phuwin/i.test(rawUrl) ? 'phuwin' : (/pond/i.test(rawUrl) ? 'pond' : 'unclassified'))),
           tags
         });
       }
@@ -2485,10 +2507,10 @@
       container.appendChild(allBtn);
 
       [
-  { key: 'pond', label: 'POND PC' },
-  { key: 'phuwin', label: 'PHUWIN PC' },
-  { key: 'both', label: 'PONDPHUWIN PC' }
-].forEach((member) => {
+        { key: 'pond', label: 'POND PC' },
+        { key: 'phuwin', label: 'PHUWIN PC' },
+        { key: 'both', label: 'PONDPHUWIN PC' }
+      ].forEach((member) => {
         const memberCards = cardsDatabase.filter((c) => c.member === member.key);
         const btn = document.createElement('button');
         btn.type = 'button';
@@ -3391,7 +3413,8 @@
 
       const filteredCards = cardsDatabase.filter((c) => {
         if (activeBinderFilter !== 'all' && c.pack !== activeBinderFilter) return false;
-if (activeMemberFilter !== 'all' && c.member !== activeMemberFilter) return false;        if (activeCollectionTag !== 'all' && !(c.tags || []).includes(activeCollectionTag)) return false;
+        if (activeMemberFilter !== 'all' && c.member !== activeMemberFilter) return false;
+        if (activeCollectionTag !== 'all' && !(c.tags || []).includes(activeCollectionTag)) return false;
         const isUnlocked = unlockedCardIds.includes(c.id);
         if (activeStatusFilter === 'collected' && !isUnlocked) return false;
         if (activeStatusFilter === 'locked' && isUnlocked) return false;
