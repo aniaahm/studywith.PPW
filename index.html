@@ -906,6 +906,22 @@
     }
 
     /* ================= TAB 2: PACK BOUTIQUE ================= */
+
+    .envelope-pack-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+    .photocard img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
     .boutique-header {
       text-align: center;
       margin-bottom: 24px;
@@ -1711,6 +1727,37 @@
     .toast-banner.show {
       transform: translateX(-50%) translateY(0);
     }
+
+    /* Y2K chat-bubble pack stickers: text-first, no cover art */
+    .boutique-three-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .foil-envelope, .foil-envelope.mystery-rect-card {
+      --bubble-bg: #dcecf8; position: relative; width: 100%; min-height: 188px;
+      align-items: stretch; text-align: left; gap: 11px; padding: 18px 18px 17px;
+      border: 1.5px solid #9bbbd4; border-radius: 23px 23px 23px 8px;
+      background: var(--bubble-bg); box-shadow: 0 5px 12px rgba(47,75,101,.13);
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .foil-envelope::after { content: ''; position:absolute; left: 17px; bottom:-9px; width:16px; height:16px;
+      background: var(--bubble-bg); border-left:1.5px solid #9bbbd4; border-bottom:1.5px solid #9bbbd4;
+      transform: skewY(-35deg) rotate(-8deg); border-bottom-left-radius:3px; }
+    .foil-envelope:hover { transform: translateY(-3px); box-shadow: 0 8px 16px rgba(47,75,101,.17); }
+    .foil-envelope .envelope-square-frame, .foil-envelope .envelope-rect-frame,
+    .foil-envelope .envelope-pack-image, .foil-envelope .envelope-pack-fallback { display:none !important; }
+    .envelope-title { font-family: var(--font-serif); font-size: 1.65rem; font-weight:400; line-height:1.08; }
+    .envelope-remaining { align-self:flex-start; background:rgba(255,255,255,.66); border:1px solid #9bbbd4; padding:4px 11px; font-family:var(--font-grace); }
+    .envelope-actions-row { justify-content:flex-start; margin-top:auto; }
+    .envelope-actions-row .btn-pill { flex:0 1 auto; }
+    .btn-peek { background:#fff; border-color:#9bbbd4; font-family:var(--font-serif); font-size:1rem; }
+    .foil-envelope:nth-child(3n+2) { --bubble-bg:#e8e3f4; border-color:#b9afd0; }
+    .foil-envelope:nth-child(3n+2)::after { border-color:#b9afd0; }
+    .foil-envelope:nth-child(3n) { --bubble-bg:#f7e7ed; border-color:#d7b2c0; }
+    .foil-envelope:nth-child(3n)::after { border-color:#d7b2c0; }
+    @media (max-width:720px) { .boutique-three-cols { grid-template-columns:1fr; } }
+
+    /* Small custom wing cursor, with standard fallbacks */
+    html, body, body * { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M16 44C12 44 10 39 14 35C18 31 24 29 29 25C35 20 41 13 48 12C53 11 56 16 53 21C51 24 55 25 55 29C55 33 50 35 51 39C52 43 47 46 42 45C37 44 33 48 26 50C19 52 14 48 16 44Z' fill='%23fff' stroke='%233a2e39' stroke-width='3'/%3E%3Cpath d='M22 43C25 40 28 38 31 37' stroke='%233a2e39' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") 16 16, auto; }
+    button, a, [role="button"] { cursor: pointer; }
+
   </style>
 </head>
 <body>
@@ -1773,7 +1820,6 @@
       <span class="y2k-window-label">STUDY_TIMER.EXE</span>
       <div class="sound-toggle-group" role="group" aria-label="Focus Soundscape">
         <button type="button" class="sound-chip active" data-sound="off">🔇 Off</button>
-        <button type="button" class="sound-chip" data-sound="rain">🌧️ Rain</button>
         <button type="button" class="sound-chip" data-sound="chime">🎐 Chime</button>
       </div>
     </div>
@@ -1886,115 +1932,158 @@
       <div class="tab-panel" id="panel-boutique">
         <div class="boutique-header">
           <h2 class="boutique-title">PondPhuwin Foil Pack Boutique</h2>
-          <p class="boutique-sub">Each booster pack costs 50 Coins • Peek inside any pack to pin a Chase Card</p>
+          <p class="boutique-sub">Each pack is 50 Coins • Preview the cards inside before collecting</p>
           <div class="collection-tag-bar" id="boutiqueCollectionTags">
             <span class="collection-tag-label">Collection Sets:</span>
           </div>
         </div>
 
         <div class="boutique-rows-stack">
-          <!-- 3 Columns: Pond | Phuwin | PondPhuwin (All Square Boxes) -->
           <div class="boutique-three-cols">
-            <!-- Column 1: Pond -->
-            <div class="boutique-column">
-              <div class="foil-envelope" id="env-pond_pc">
-                <div class="envelope-square-frame">
-                  <img class="envelope-pack-image" data-pack-image="pond_pc" alt="Pond PC artwork" />
-                  <span class="envelope-pack-fallback">🌸</span>
-                </div>
-                <div class="envelope-title">Pond PC</div>
-                <div class="envelope-remaining" id="rem-pond_pc">0 / 0 left</div>
-                <div class="envelope-actions-row">
-                  <button type="button" class="btn-pill btn-pink" data-pack="pond_pc">Tear Open (50)</button>
-                  <button type="button" class="btn-pill btn-peek" data-preview-pack="pond_pc">Preview</button>
-                </div>
-              </div>
-
-              <div class="foil-envelope" id="env-pond_random">
-                <div class="envelope-square-frame">
-                  <img class="envelope-pack-image" data-pack-image="pond_random" alt="Pond Random artwork" />
-                  <span class="envelope-pack-fallback">📸</span>
-                </div>
-                <div class="envelope-title">Pond Random</div>
-                <div class="envelope-remaining" id="rem-pond_random">0 / 0 left</div>
-                <div class="envelope-actions-row">
-                  <button type="button" class="btn-pill btn-soft" data-pack="pond_random">Tear Open (50)</button>
-                  <button type="button" class="btn-pill btn-peek" data-preview-pack="pond_random">Preview</button>
-                </div>
-              </div>
-            </div>
-
-            <!-- Column 2: Phuwin -->
-            <div class="boutique-column">
-              <div class="foil-envelope" id="env-phuwin_pc">
-                <div class="envelope-square-frame">
-                  <img class="envelope-pack-image" data-pack-image="phuwin_pc" alt="Phuwin PC artwork" />
-                  <span class="envelope-pack-fallback">🌿</span>
-                </div>
-                <div class="envelope-title">Phuwin PC</div>
-                <div class="envelope-remaining" id="rem-phuwin_pc">0 / 0 left</div>
-                <div class="envelope-actions-row">
-                  <button type="button" class="btn-pill btn-green" data-pack="phuwin_pc">Tear Open (50)</button>
-                  <button type="button" class="btn-pill btn-peek" data-preview-pack="phuwin_pc">Preview</button>
-                </div>
-              </div>
-
-              <div class="foil-envelope" id="env-phuwin_random">
-                <div class="envelope-square-frame">
-                  <img class="envelope-pack-image" data-pack-image="phuwin_random" alt="Phuwin Random artwork" />
-                  <span class="envelope-pack-fallback">✨</span>
-                </div>
-                <div class="envelope-title">Phuwin Random</div>
-                <div class="envelope-remaining" id="rem-phuwin_random">0 / 0 left</div>
-                <div class="envelope-actions-row">
-                  <button type="button" class="btn-pill btn-soft" data-pack="phuwin_random">Tear Open (50)</button>
-                  <button type="button" class="btn-pill btn-peek" data-preview-pack="phuwin_random">Preview</button>
-                </div>
-              </div>
-            </div>
-
-            <!-- Column 3: PondPhuwin -->
-            <div class="boutique-column">
-              <div class="foil-envelope" id="env-pondphuwin_pc">
-                <div class="envelope-square-frame">
-                  <img class="envelope-pack-image" data-pack-image="pondphuwin_pc" alt="PondPhuwin PC artwork" />
-                  <span class="envelope-pack-fallback">🤎</span>
-                </div>
-                <div class="envelope-title">PondPhuwin PC</div>
-                <div class="envelope-remaining" id="rem-pondphuwin_pc">0 / 0 left</div>
-                <div class="envelope-actions-row">
-                  <button type="button" class="btn-pill btn-brown" data-pack="pondphuwin_pc">Tear Open (50)</button>
-                  <button type="button" class="btn-pill btn-peek" data-preview-pack="pondphuwin_pc">Preview</button>
-                </div>
-              </div>
-
-              <div class="foil-envelope" id="env-pondphuwin_random">
-                <div class="envelope-square-frame">
-                  <img class="envelope-pack-image" data-pack-image="pondphuwin_random" alt="PondPhuwin Random artwork" />
-                  <span class="envelope-pack-fallback">🎀</span>
-                </div>
-                <div class="envelope-title">PondPhuwin Random</div>
-                <div class="envelope-remaining" id="rem-pondphuwin_random">0 / 0 left</div>
-                <div class="envelope-actions-row">
-                  <button type="button" class="btn-pill btn-brown" data-pack="pondphuwin_random">Tear Open (50)</button>
-                  <button type="button" class="btn-pill btn-peek" data-preview-pack="pondphuwin_random">Preview</button>
-                </div>
-              </div>
+          <div class="foil-envelope" id="env-riser_con">
+<div class="envelope-title">Riser Con</div>
+            <div class="envelope-remaining" id="rem-riser_con">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="riser_con">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="riser_con">Preview</button>
             </div>
           </div>
-
-          <!-- Full-Width Rectangular Mystery Pack Box -->
-          <div class="foil-envelope mystery-rect-card" id="env-mystery">
-            <div class="envelope-rect-frame">
-              <img class="envelope-pack-image" data-pack-image="mystery" alt="Mystery Box artwork" />
-              <span class="envelope-pack-fallback">🎲</span>
+          <div class="foil-envelope" id="env-starolympics">
+<div class="envelope-title">Starolympics</div>
+            <div class="envelope-remaining" id="rem-starolympics">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="starolympics">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="starolympics">Preview</button>
             </div>
-            <div class="envelope-title">Mystery Box</div>
+          </div>
+          <div class="foil-envelope" id="env-lol_26">
+<div class="envelope-title">LOL 26</div>
+            <div class="envelope-remaining" id="rem-lol_26">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="lol_26">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="lol_26">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-moshi_moshi">
+<div class="envelope-title">Moshi Moshi</div>
+            <div class="envelope-remaining" id="rem-moshi_moshi">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="moshi_moshi">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="moshi_moshi">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-happy_fam_bond">
+<div class="envelope-title">Happy Fam Bond</div>
+            <div class="envelope-remaining" id="rem-happy_fam_bond">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="happy_fam_bond">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="happy_fam_bond">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-selfie_random">
+<div class="envelope-title">Selfie Random</div>
+            <div class="envelope-remaining" id="rem-selfie_random">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="selfie_random">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="selfie_random">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-kazz">
+<div class="envelope-title">Kazz</div>
+            <div class="envelope-remaining" id="rem-kazz">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="kazz">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="kazz">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-songkrans">
+<div class="envelope-title">Songkrans</div>
+            <div class="envelope-remaining" id="rem-songkrans">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="songkrans">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="songkrans">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-rendezvous">
+<div class="envelope-title">Rendezvous</div>
+            <div class="envelope-remaining" id="rem-rendezvous">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="rendezvous">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="rendezvous">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-popup_hongkong">
+<div class="envelope-title">POP UP Hongkong</div>
+            <div class="envelope-remaining" id="rem-popup_hongkong">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="popup_hongkong">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="popup_hongkong">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-back_to_school">
+<div class="envelope-title">Back to school</div>
+            <div class="envelope-remaining" id="rem-back_to_school">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="back_to_school">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="back_to_school">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-fanfest_japan">
+<div class="envelope-title">Fanfest Japan</div>
+            <div class="envelope-remaining" id="rem-fanfest_japan">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="fanfest_japan">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="fanfest_japan">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-popup_osaka">
+<div class="envelope-title">POP UP Osaka</div>
+            <div class="envelope-remaining" id="rem-popup_osaka">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="popup_osaka">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="popup_osaka">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-popup_tokyo">
+<div class="envelope-title">POP UP Tokyo</div>
+            <div class="envelope-remaining" id="rem-popup_tokyo">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="popup_tokyo">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="popup_tokyo">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-popup_nagoya">
+<div class="envelope-title">POP UP Nagoya</div>
+            <div class="envelope-remaining" id="rem-popup_nagoya">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="popup_nagoya">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="popup_nagoya">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-popup_fukuoka">
+<div class="envelope-title">POP UP Fukuoka</div>
+            <div class="envelope-remaining" id="rem-popup_fukuoka">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="popup_fukuoka">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="popup_fukuoka">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope" id="env-too_cute_to_spook">
+<div class="envelope-title">Too Cute To Spook</div>
+            <div class="envelope-remaining" id="rem-too_cute_to_spook">0 / 0 left</div>
+            <div class="envelope-actions-row">
+              <button type="button" class="btn-pill btn-soft" data-pack="too_cute_to_spook">Tear Open (50)</button>
+              <button type="button" class="btn-pill btn-peek" data-preview-pack="too_cute_to_spook">Preview</button>
+            </div>
+          </div>
+          <div class="foil-envelope mystery-rect-card" id="env-mystery">
+<div class="envelope-title">Mystery Box</div>
             <div class="envelope-remaining" id="rem-mystery">0 / 0 left</div>
             <div class="envelope-actions-row" style="width:auto;">
               <button type="button" class="btn-pill btn-pink" data-pack="mystery">Tear Open (50 Coins)</button>
               <button type="button" class="btn-pill btn-peek" data-preview-pack="mystery">Preview Cards</button>
             </div>
+          </div>
           </div>
         </div>
       </div>
@@ -2169,80 +2258,95 @@
     const COIN_ICON_URL = '';
 
     const packEnvelopeImages = {
-      pond_pc: 'https://i.pinimg.com/736x/c0/c4/09/c0c40918ac227386fa2364babffc23a2.jpg',
-      pond_random: 'https://i.pinimg.com/736x/48/79/ad/4879add874c61e73ac57559d2021455a.jpg',
-      phuwin_pc: 'https://i.pinimg.com/736x/be/d5/88/bed588defc56e90fb046344f02b33bb6.jpg',
-      phuwin_random: 'https://i.pinimg.com/736x/44/c1/1c/44c11c572bb0d3134d4b455d76942ce3.jpg',
-      pondphuwin_pc: 'https://i.pinimg.com/736x/f1/6b/29/f16b294659beaef77b4e99c24831aa5c.jpg',
-      pondphuwin_random: 'https://i.pinimg.com/736x/62/11/53/621153a7f0c1297cabd0295308569eea.jpg',
-      mystery: 'https://i.pinimg.com/736x/ea/f1/f6/eaf1f607c213b040a710c5ffac943bd9.jpg'
+      riser_con: 'https://i.postimg.cc/FzBnBT8Y/Pond-Riser-The-First-Rise-Photocard.jpg',
+      starolympics: 'https://i.postimg.cc/nhkw8Vyc/Pond.jpg',
+      lol_26: 'https://i.postimg.cc/TY2tVvyC/Pondphuwin.jpg',
+      moshi_moshi: 'https://i.postimg.cc/RZd9PBGs/Pondphuwin.jpg',
+      happy_fam_bond: 'https://i.postimg.cc/sXQrDZzb/Pond.jpg',
+      selfie_random: 'https://i.postimg.cc/3JCHRhMr/Pond-Selfie-Random-Card.jpg',
+      kazz: 'https://i.postimg.cc/d1TbKPRx/Pond.jpg',
+      songkrans: 'https://i.postimg.cc/L8bQ4QsM/PW1-The-Mall-Songkran.jpg',
+      rendezvous: 'https://i.postimg.cc/TY2tVvyC/Pondphuwin.jpg',
+      popup_hongkong: 'https://i.postimg.cc/ncMvVF9x/Pond.jpg',
+      back_to_school: 'https://i.postimg.cc/sggDCxM5/Pond-Back-To-School-Collectible-Random-Card.jpg',
+      fanfest_japan: 'https://i.postimg.cc/ydc7ySGc/Pondphuwin.jpg',
+      popup_osaka: 'https://i.postimg.cc/Pr2TyHS2/Pondphuwin.jpg',
+      popup_tokyo: 'https://i.postimg.cc/155ZfTyF/Pondphuwin.jpg',
+      popup_nagoya: 'https://i.postimg.cc/6pFsbpn8/Pond-Phuwin-Pop-up-Nagoya-Card-Holder.jpg',
+      popup_fukuoka: 'https://i.postimg.cc/63LDQVS3/Pondphuwin.jpg',
+      too_cute_to_spook: 'https://i.postimg.cc/DZrKX3W5/Pondphuwin.jpg',
+      mystery: 'https://i.postimg.cc/DZzSCm70/Pond-Phuwin-(1).jpg',
     };
 
     const PACK_CARD_COUNTS = {
-      pond_pc: 15,
-      pond_random: 15,
-      phuwin_pc: 15,
-      phuwin_random: 15,
-      pondphuwin_pc: 15,
-      pondphuwin_random: 15,
-      mystery: 15
+      riser_con: 6,
+      starolympics: 8,
+      lol_26: 11,
+      moshi_moshi: 10,
+      happy_fam_bond: 2,
+      selfie_random: 4,
+      kazz: 4,
+      songkrans: 8,
+      rendezvous: 55,
+      popup_hongkong: 4,
+      back_to_school: 4,
+      fanfest_japan: 6,
+      popup_osaka: 3,
+      popup_tokyo: 3,
+      popup_nagoya: 3,
+      popup_fukuoka: 4,
+      too_cute_to_spook: 3,
+      mystery: 8,
     };
 
     const packImages = {
-      pond_pc: [
-        'https://i.pinimg.com/736x/76/b5/ed/76b5ed9894c727b43eb3cd1fbce0de69.jpg',
-        'https://i.postimg.cc/5tcfDy1z/Pond-1.jpg',
-        'https://i.postimg.cc/jjVRB2KN/Pond-2.jpg',
-        'https://i.postimg.cc/VNyz2v1n/Pond-3.jpg',
-        'https://i.postimg.cc/ZqkJXnZr/Pond-4.jpg',
-        'https://i.postimg.cc/xdr9B8Yv/Pond-5.jpg',
-        'https://i.postimg.cc/RZQq4wFM/Pond-All-Eyes-Here-Photocard.jpg',
-        'https://i.postimg.cc/3xCFyL1B/pond-selfie-heart-shot.jpg'
-      ],
-      pond_random: [
-        'https://i.postimg.cc/MpbXq1TZ/Pond-All-eyes-here-random-card-set-photocard-scan-GMMTV.jpg',
-        'https://i.postimg.cc/XNGKKNx5/Heart-Shot-Collectible-Random-Card-Pond.jpg'
-      ],
-      phuwin_pc: [
-        'https://i.pinimg.com/736x/95/6a/14/956a1477354bb9358f9ad658df1b88f9.jpg',
-        'https://i.postimg.cc/nL8nNrZC/Phuwin-1.jpg',
-        'https://i.postimg.cc/25pCgym3/Phuwin-2.jpg',
-        'https://i.postimg.cc/5tcfDy1X/Phuwin-3.jpg',
-        'https://i.postimg.cc/HLGTFnH7/Phuwin-4.jpg',
-        'https://i.postimg.cc/vmRGCTMV/Phuwin-5.jpg',
-        'https://i.postimg.cc/g2qrm3Jp/Phuwin-All-Eyes-Here-Photocard.jpg',
-        'https://i.postimg.cc/htb1JCss/phuwin-selfie-heart-shot.jpg'
-      ],
-      phuwin_random: [],
-      pondphuwin_pc: [
-        'https://i.pinimg.com/736x/83/e4/1a/83e41a828cd0faf8b1f0a4ae40d8b619.jpg',
-        'https://i.postimg.cc/X7zjcxz1/01.jpg',
-        'https://i.postimg.cc/JzH1TJf9/02.jpg',
-        'https://i.postimg.cc/QdKX61Lr/03.jpg',
-        'https://i.postimg.cc/0yK8tDgP/04.jpg',
-        'https://i.postimg.cc/htQSCTFg/05.jpg',
-        'https://i.postimg.cc/Z5vTfpkJ/06.jpg',
-        'https://i.postimg.cc/0yK8tDg5/07.jpg',
-        'https://i.postimg.cc/GmTcMG0T/08.jpg',
-        'https://i.postimg.cc/pL520zNh/09.jpg',
-        'https://i.postimg.cc/QdKX61LB/10.jpg',
-        'https://i.postimg.cc/8C8TxcDp/11.jpg',
-        'https://i.postimg.cc/7LvqjhDh/12-space-noodle.jpg',
-        'https://i.postimg.cc/3xCWY2R8/Pondphuwin-All-Eyes-Here-Secret-Photocard.jpg',
-        'https://i.postimg.cc/T3qJyk0j/Heart-Shot-Secret-Card-Pond-Phuwin.jpg'
-      ],
-      pondphuwin_random: [],
-      mystery: [
-        'https://i.postimg.cc/zBfyd38M/(1).jpg',
-        'https://i.postimg.cc/DZzSCm7F/Phuwin-(2).jpg',
-        'https://i.postimg.cc/xCdXsq9Q/Phuwin-(3).jpg',
-        'https://i.postimg.cc/zBfyd3qq/Pond-(1).jpg',
-        'https://i.postimg.cc/JnhsTtRM/Pond-(2).jpg',
-        'https://i.postimg.cc/C1KRvdwK/Pond-(3).jpg',
-        'https://i.postimg.cc/DZzSCm70/Pond-Phuwin-(1).jpg',
-        'https://i.postimg.cc/C1KRvdwd/Pond-Phuwin-(2).jpg'
-      ]
+      riser_con: ['https://i.postimg.cc/FzRBpMWj/Phuwin-Riser-The-First-Rise-Photocard.jpg', 'https://i.postimg.cc/FzRBpMWc/Phuwin-Riser-The-First-Rise-Photocard-(1).jpg', 'https://i.postimg.cc/MHTF5CP0/Phuwin-Secret-Card-Riser-The-First-Rise-Photocard.jpg', 'https://i.postimg.cc/90Mnb68d/Pond-riser-concert-the-first-rise-random-card-set-JASP-ER-photocard-scan.jpg', 'https://i.postimg.cc/FzBnBT8Y/Pond-Riser-The-First-Rise-Photocard.jpg', 'https://i.postimg.cc/R0ddYPnS/Riser-concert-the-first-rise-official-t-shirt-postcard-scan-phuwin.jpg'],
+      starolympics: ['https://i.postimg.cc/8zHn8k2p/Phuwin.jpg', 'https://i.postimg.cc/x1RFrjwn/Phuwin-1.jpg', 'https://i.postimg.cc/nhkw8Vyc/Pond.jpg', 'https://i.postimg.cc/Jzqdw7f7/Pond-1.jpg', 'https://i.postimg.cc/nhjMgMjr/GMMTV-Starlympics2025-Card-Phuwin.jpg', 'https://i.postimg.cc/htzh6hzj/GMMTV-Starlympics2025-Card-Phuwin-(1).jpg', 'https://i.postimg.cc/qvhgSghz/GMMTV-Starlympics2025-Card-Pond.jpg', 'https://i.postimg.cc/DwJmHmJm/GMMTV-Starlympics2025-Card-Pond-(1).jpg'],
+      lol_26: ['https://i.postimg.cc/3rFL0xw1/PC-LOL-FANFEST-PHUWIN-ZOOM.jpg', 'https://i.postimg.cc/qBxm6v7Z/Phuwin-Love-out-loud-fan-fest-2026-lol-fan-fest-collectible-random-card-set-GMMTV.jpg', 'https://i.postimg.cc/c1BDtLJm/Phuwin-Love-out-loud-fan-fest-2026-lol-fan-fest-collectible-random-card-set-GMMTV-(1).jpg', 'https://i.postimg.cc/2j7HLS5K/Phuwin-Love-out-loud-fan-fest-2026-lol-fan-fest-collectible-random-card-set-GMMTV-(2).jpg', 'https://i.postimg.cc/3rFL0xwq/Pond-LOL-Fan-Fest-2026-Collectible-Random-Card.jpg', 'https://i.postimg.cc/Y2zXLCSV/Pond-Love-out-loud-fan-fest-2026-lol-fan-fest-collectible-random-card-set-GMMTV.jpg', 'https://i.postimg.cc/7PnBJZLj/Pond-Love-Out-Loud-Heart-Race-Photocard.jpg', 'https://i.postimg.cc/TY2tVvyC/Pondphuwin.jpg', 'https://i.postimg.cc/ZYxfv5q1/Pondphuwin-2.jpg', 'https://i.postimg.cc/y6yf38NM/Pondphuwin-3.jpg', 'https://i.postimg.cc/PrfSWnLK/Pondphuwin-Love-out-loud-LOL-fan-fest-2026-official-photobook-photocard-scan-gmmtv.jpg'],
+      moshi_moshi: ['https://i.postimg.cc/NjDYNcb7/Phuwin-1.jpg', 'https://i.postimg.cc/kgs9jmwc/Phuwin-2.jpg', 'https://i.postimg.cc/SxdqZhV6/Phuwin-3.jpg', 'https://i.postimg.cc/zG75drpw/Phuwin-Tangsakyuen.jpg', 'https://i.postimg.cc/RZd9PBGd/Pond-1.jpg', 'https://i.postimg.cc/4xPZ8gwB/Pond-2.jpg', 'https://i.postimg.cc/y8jBfHnn/Pond-3.jpg', 'https://i.postimg.cc/8z4DySwy/Pond-Naravit.jpg', 'https://i.postimg.cc/RZd9PBGs/Pondphuwin.jpg', 'https://i.postimg.cc/pLCx0Hk1/pondphuwin-Moshi-Moshix-Pond-Phuwin.jpg'],
+      happy_fam_bond: ['https://i.postimg.cc/Ss2hNz45/Phuwin.jpg', 'https://i.postimg.cc/sXQrDZzb/Pond.jpg'],
+      selfie_random: ['https://i.postimg.cc/xTySCQr1/Phuwin.jpg', 'https://i.postimg.cc/KvryzbXv/Phuwin-Selfie-Random-Card.jpg', 'https://i.postimg.cc/J4cWn8wr/Pond.jpg', 'https://i.postimg.cc/3JCHRhMr/Pond-Selfie-Random-Card.jpg'],
+      kazz: ['https://i.postimg.cc/ZRyGhtPs/Phuwin.jpg', 'https://i.postimg.cc/C1f3VTC6/Phuwinn.jpg', 'https://i.postimg.cc/d1TbKPRx/Pond.jpg', 'https://i.postimg.cc/d1TbKPRX/%F0%9D%90%9A-%F0%9D%92%91%F0%9D%92%90%F0%9D%92%8F%F0%9D%92%85%F0%9D%92%8F%F0%9D%92%82%F0%9D%92%93%F0%9D%92%82%F0%9D%92%97%F0%9D%92%8A%F0%9D%92%95-%F0%9D%90%9A.jpg'],
+      songkrans: ['https://i.postimg.cc/y8bp6p8n/P1-The-Mall-Songkran.jpg', 'https://i.postimg.cc/bwBVYVwg/P2-The-Mall-Songkran.jpg', 'https://i.postimg.cc/kgpYMYgT/Phuwin-Songkran-Random-Card.jpg', 'https://i.postimg.cc/YCsD2DCn/Phuwin-Songkran-Random-Card-(1).jpg', 'https://i.postimg.cc/cLbk1kJG/Pond-Songkran-Random-Card.jpg', 'https://i.postimg.cc/XYz1N1YP/Pond-Songkran-Random-Card-(1).jpg', 'https://i.postimg.cc/L8bQ4QsM/PW1-The-Mall-Songkran.jpg', 'https://i.postimg.cc/CxQrMrKg/PW2-The-Mall-Songkran.jpg'],
+      rendezvous: ['https://i.postimg.cc/kGLQWW3V/736a02f88bdff72647996cc0a01209a2.jpg', 'https://i.postimg.cc/Y0T6QQKv/download-(25).jpg', 'https://i.postimg.cc/QCvQccGK/download-(27).jpg', 'https://i.postimg.cc/br4x11cn/download-(28).jpg', 'https://i.postimg.cc/sxbY55dh/download-(29).jpg', 'https://i.postimg.cc/3NzX225p/download-(30).jpg', 'https://i.postimg.cc/hvNLVVWV/Gemini-Generated-Image-2eccd8fe7fddba0c.jpg', 'https://i.postimg.cc/2ygQnnR3/image.jpg', 'https://i.postimg.cc/SQPf0bXB/phuwin.jpg', 'https://i.postimg.cc/gc7H9bwt/phuwin-(1).jpg', 'https://i.postimg.cc/kMHvrPVh/phuwin-(2).jpg', 'https://i.postimg.cc/jq14VYWF/phuwin-(3).jpg', 'https://i.postimg.cc/fWPf4Q3F/Phuwin-(5).jpg', 'https://i.postimg.cc/BZzBWf8h/Phuwin-(scans).jpg', 'https://i.postimg.cc/hvNLVVWT/Phuwin-(scans)-(1).jpg', 'https://i.postimg.cc/yx2m004F/Phuwin-(scans)-(2).jpg', 'https://i.postimg.cc/Xqtf99Sf/Phuwin-(scans)-(3).jpg', 'https://i.postimg.cc/mZnyxWcX/Phuwin-(scans)-(4).jpg', 'https://i.postimg.cc/Xqtf99Sc/Phuwin-(scans)-(5).jpg', 'https://i.postimg.cc/h4Y1FRJ6/Phuwin-Tangsakyuen.jpg', 'https://i.postimg.cc/440QCRKr/Phuwin-Tangsakyuen-(1).jpg', 'https://i.postimg.cc/SQPf0b2p/Phuwintang.jpg', 'https://i.postimg.cc/7PRnvrGq/Pond-(scans).jpg', 'https://i.postimg.cc/KcWDXhkS/Pond-(scans)-(1).jpg', 'https://i.postimg.cc/gc7H9bXb/Pond-(scans)-(2).jpg', 'https://i.postimg.cc/fWPf4QtN/Pond-(scans)-(3).jpg', 'https://i.postimg.cc/Y2PzcBG7/Pond-(scans)-(4).jpg', 'https://i.postimg.cc/9XkY3HRV/Pond-(scans)-(5).jpg', 'https://i.postimg.cc/7PRnvrGY/pond-naravit.jpg', 'https://i.postimg.cc/HWN9G1cp/Pond-naravit-(1).jpg', 'https://i.postimg.cc/dQfjMcks/Pond-naravit-(2).jpg', 'https://i.postimg.cc/mZnyxWzZ/Pond-Naravit-(3).jpg', 'https://i.postimg.cc/jdJQt3Px/Pond-Phuwin-(10).jpg', 'https://i.postimg.cc/Hs74dvXk/Pond-Phuwin-(11).jpg', 'https://i.postimg.cc/dtTmwNr0/Pond-Phuwin-(12).jpg', 'https://i.postimg.cc/sDZ9sH7M/Pond-Phuwin-(13).jpg', 'https://i.postimg.cc/YqmfMDYL/Pond-Phuwin-(15).jpg', 'https://i.postimg.cc/xTbynpMJ/Pond-Phuwin-(16).jpg', 'https://i.postimg.cc/fT0jDqm0/Pond-Phuwin-(18).jpg', 'https://i.postimg.cc/9FqtCgZZ/Pond-Phuwin-(19).jpg', 'https://i.postimg.cc/65GLtbnr/Pond-Phuwin-(21).jpg', 'https://i.postimg.cc/KvgrxpB7/Pond-Phuwin-(22).jpg', 'https://i.postimg.cc/BZzBWfLv/Pond-Phuwin-(4).jpg', 'https://i.postimg.cc/0540g1MQ/Pond-Phuwin-(5).jpg', 'https://i.postimg.cc/66Pfsx2q/Pond-Phuwin-(6).jpg', 'https://i.postimg.cc/ZYQxkzBC/Pond-Phuwin-(7).jpg', 'https://i.postimg.cc/zDQFmYb3/Pond-Phuwin-(8).jpg', 'https://i.postimg.cc/VLbBmZnY/Pond-Phuwin-(9).jpg', 'https://i.postimg.cc/9FqtCgZ1/Pond-Phuwin-Wallpaper.jpg', 'https://i.postimg.cc/QxWkhY1H/pondphuwin-(14).jpg', 'https://i.postimg.cc/3JDCYfmv/pondphuwin-(17).jpg', 'https://i.postimg.cc/GhsJdgGk/pondphuwin-(20).jpg', 'https://i.postimg.cc/28BFr9hG/P%F0%9D%95%A0%F0%9D%95%9F%F0%9D%95%95-P%F0%9D%95%99%F0%9D%95%A6%F0%9D%95%A8%F0%9D%95%9A%F0%9D%95%9F.jpg', 'https://i.postimg.cc/xTbynpMR/%F0%9D%91%83%F0%9D%91%9C%F0%9D%91%9B%F0%9D%91%91-%F0%9D%91%83%F0%9D%91%95%F0%9D%91%A2%F0%9D%91%A4%F0%9D%91%96%F0%9D%91%9B.jpg', 'https://i.postimg.cc/KvgrxpBJ/%F0%9D%91%83%F0%9D%91%9C%F0%9D%91%9B%F0%9D%91%91-%F0%9D%91%83%F0%9D%91%95%F0%9D%91%A2%F0%9D%91%A4%F0%9D%91%96%F0%9D%91%9B-(1).jpg'],
+      popup_hongkong: ['https://i.postimg.cc/Fs1jFrkm/Phuwin.jpg', 'https://i.postimg.cc/154pRmVs/Phuwin-1.jpg', 'https://i.postimg.cc/ncMvVF9x/Pond.jpg', 'https://i.postimg.cc/fTkxWzSM/pond-1.jpg'],
+      back_to_school: ['https://i.postimg.cc/BnnQfbjx/Phuwin-Back-To-School-Collectible-Random-Card.jpg', 'https://i.postimg.cc/BnnQfbj5/Phuwin-Back-To-School-Collectible-Random-Card-(1).jpg', 'https://i.postimg.cc/sggDCxM5/Pond-Back-To-School-Collectible-Random-Card.jpg', 'https://i.postimg.cc/Dwwy30Sr/Pond-Back-To-School-Collectible-Random-Card-(1).jpg'],
+      fanfest_japan: ['https://i.postimg.cc/gJ8GH676/Phuwin.jpg', 'https://i.postimg.cc/bJkq925D/Phuwin-Pop-up-in-Japan-Collectible-Random-Card.jpg', 'https://i.postimg.cc/j5PR4J1L/Pond-Fan-Fest-2026-Live-In-Japan-Photocard.jpg', 'https://i.postimg.cc/k4K7vtHR/Pond-Pop-up-in-Japan-Collectible-Random-Card.jpg', 'https://i.postimg.cc/ydc7ySGc/Pondphuwin.jpg', 'https://i.postimg.cc/xCM93bZH/Pondphuwin-2.jpg'],
+      popup_osaka: ['https://i.postimg.cc/KvJxfb0q/Phuwin.jpg', 'https://i.postimg.cc/FsDNpvTT/Pond.jpg', 'https://i.postimg.cc/Pr2TyHS2/Pondphuwin.jpg'],
+      popup_tokyo: ['https://i.postimg.cc/dttKLXJT/Phuwin.jpg', 'https://i.postimg.cc/TYYXpSTD/Pond.jpg', 'https://i.postimg.cc/155ZfTyF/Pondphuwin.jpg'],
+      popup_nagoya: ['https://i.postimg.cc/9Qs3gQZz/Phuwin.jpg', 'https://i.postimg.cc/RZ2rpZKh/Pond.jpg', 'https://i.postimg.cc/6pFsbpn8/Pond-Phuwin-Pop-up-Nagoya-Card-Holder.jpg'],
+      popup_fukuoka: ['https://i.postimg.cc/Hx4fL0Kn/Phuwin.jpg', 'https://i.postimg.cc/1tZkP7Ww/Pond.jpg', 'https://i.postimg.cc/63LDQVS3/Pondphuwin.jpg', 'https://i.postimg.cc/tTtLgdfg/pondphuwin-(4).jpg'],
+      too_cute_to_spook: ['https://i.postimg.cc/PxWkwnLQ/Phuwin.jpg', 'https://i.postimg.cc/j5Hr7YWX/Pond.jpg', 'https://i.postimg.cc/DZrKX3W5/Pondphuwin.jpg'],
+      mystery: ['https://i.postimg.cc/zBfyd38M/(1).jpg', 'https://i.postimg.cc/DZzSCm7F/Phuwin-(2).jpg', 'https://i.postimg.cc/xCdXsq9Q/Phuwin-(3).jpg', 'https://i.postimg.cc/zBfyd3qq/Pond-(1).jpg', 'https://i.postimg.cc/JnhsTtRM/Pond-(2).jpg', 'https://i.postimg.cc/C1KRvdwK/Pond-(3).jpg', 'https://i.postimg.cc/DZzSCm70/Pond-Phuwin-(1).jpg', 'https://i.postimg.cc/C1KRvdwd/Pond-Phuwin-(2).jpg'],
     };
+
+    const COLLECTION_SET_TAGS = {
+      'Space Soul-dyssey': ['riser_con_1', 'riser_con_2', 'lol_26_1', 'lol_26_8'],
+      'Mystery Box': ['mystery_1', 'mystery_2', 'mystery_3', 'mystery_4', 'mystery_5', 'mystery_6', 'mystery_7', 'mystery_8'],
+      'All Eyes Here': ['starolympics_1', 'starolympics_3', 'lol_26_5'],
+      'Heart Shot': ['moshi_moshi_9', 'songkrans_7', 'rendezvous_33']
+    };
+
+    const packs = [
+      { key: 'riser_con', name: 'Riser Con', color: 'E5A8BC' },
+      { key: 'starolympics', name: 'Starolympics', color: 'F7EBAD' },
+      { key: 'lol_26', name: 'LOL 26', color: '9EC2B0' },
+      { key: 'moshi_moshi', name: 'Moshi Moshi', color: 'DCEAF6' },
+      { key: 'happy_fam_bond', name: 'Happy Fam Bond', color: 'B6C8DC' },
+      { key: 'selfie_random', name: 'Selfie Random', color: 'E2DAF2' },
+      { key: 'kazz', name: 'Kazz', color: 'F3C6D3' },
+      { key: 'songkrans', name: 'Songkrans', color: 'E5A8BC' },
+      { key: 'rendezvous', name: 'Rendezvous', color: 'F7EBAD' },
+      { key: 'popup_hongkong', name: 'POP UP Hongkong', color: '9EC2B0' },
+      { key: 'back_to_school', name: 'Back to school', color: 'DCEAF6' },
+      { key: 'fanfest_japan', name: 'Fanfest Japan', color: 'B6C8DC' },
+      { key: 'popup_osaka', name: 'POP UP Osaka', color: 'E2DAF2' },
+      { key: 'popup_tokyo', name: 'POP UP Tokyo', color: 'F3C6D3' },
+      { key: 'popup_nagoya', name: 'POP UP Nagoya', color: 'E5A8BC' },
+      { key: 'popup_fukuoka', name: 'POP UP Fukuoka', color: 'F7EBAD' },
+      { key: 'too_cute_to_spook', name: 'Too Cute To Spook', color: '9EC2B0' },
+      { key: 'mystery', name: 'Mystery Box', color: 'DCEAF6' },
+    ];
 
     function getPuffyWingSvg(size = 20) {
       return (
@@ -2258,43 +2362,18 @@
       );
     }
 
-    /* ====================================================================
-       2B. OVERLAPPING COLLECTION SET TAGS (NO EXTRA INFLATED CARDS)
-       ==================================================================== */
-    const COLLECTION_SET_TAGS = {
-      'Space Soul-dyssey': [
-        'pondphuwin_pc_2', 'pondphuwin_pc_3', 'pondphuwin_pc_4', 'pondphuwin_pc_5',
-        'pondphuwin_pc_6', 'pondphuwin_pc_7', 'pondphuwin_pc_8', 'pondphuwin_pc_9',
-        'pondphuwin_pc_10', 'pondphuwin_pc_11', 'pondphuwin_pc_12', 'pondphuwin_pc_13',
-        'phuwin_pc_2', 'phuwin_pc_3', 'phuwin_pc_4', 'phuwin_pc_5', 'phuwin_pc_6'
-      ],
-      'Mystery Box': [
-        'mystery_1', 'mystery_2', 'mystery_3', 'mystery_4',
-        'mystery_5', 'mystery_6', 'mystery_7', 'mystery_8'
-      ],
-      'All Eyes Here': [
-        'phuwin_pc_7', 'pond_pc_7', 'pond_random_1', 'pondphuwin_pc_14'
-      ],
-      'Heart Shot': [
-        'pondphuwin_pc_15', 'phuwin_pc_8', 'pond_pc_8', 'pond_random_2'
-      ]
-    };
-
     let activeCollectionTag = 'all';
+    let activeMemberFilter = 'all';
 
     /* ====================================================================
        3. PACK DEFINITIONS & AUTOMATIC DATABASE BUILDER
        ==================================================================== */
-    const packs = [
-      { key: 'pond_pc', name: 'Pond PC', color: 'E5A8BC' },
-      { key: 'pond_random', name: 'Pond Random', color: 'F7EBAD' },
-      { key: 'phuwin_pc', name: 'Phuwin PC', color: '9EC2B0' },
-      { key: 'phuwin_random', name: 'Phuwin Random', color: 'DCEAF6' },
-      { key: 'pondphuwin_pc', name: 'PondPhuwin PC', color: 'B6C8DC' },
-      { key: 'pondphuwin_random', name: 'PondPhuwin Random', color: 'E2DAF2' },
-      { key: 'mystery', name: 'Mystery Box', color: 'F3C6D3' }
-    ];
-
+    const CARD_MEMBERS = {
+  // Example:
+  // 'riser_con_1': 'pond',
+  // 'riser_con_2': 'both',
+  // 'riser_con_3': 'phuwin',
+};
     const cardsDatabase = [];
 
     packs.forEach((p) => {
@@ -2318,6 +2397,7 @@
           packName: p.name,
           pack: p.key,
           image: cardImg,
+          member: CARD_MEMBERS[cardId] || 'both',
           tags
         });
       }
@@ -2355,6 +2435,7 @@
       allTagBtn.textContent = 'All Sets';
       allTagBtn.addEventListener('click', () => {
         activeCollectionTag = 'all';
+        activeMemberFilter = 'all';
         renderBoutiqueCollectionTags();
         renderBinderFilterPills();
         renderBinder();
@@ -2371,6 +2452,7 @@
         btn.addEventListener('click', () => {
           activeCollectionTag = activeCollectionTag === tagName ? 'all' : tagName;
           activeBinderFilter = 'all';
+          activeMemberFilter = 'all';
           currentAlbumPage = 1;
           renderBoutiqueCollectionTags();
           renderBinderFilterPills();
@@ -2394,12 +2476,31 @@
       allBtn.addEventListener('click', () => {
         activeBinderFilter = 'all';
         activeCollectionTag = 'all';
+        activeMemberFilter = 'all';
         currentAlbumPage = 1;
         renderBoutiqueCollectionTags();
         renderBinderFilterPills();
         renderBinder();
       });
       container.appendChild(allBtn);
+
+      [
+  { key: 'pond', label: 'POND PC' },
+  { key: 'phuwin', label: 'PHUWIN PC' },
+  { key: 'both', label: 'PONDPHUWIN PC' }
+].forEach((member) => {
+        const memberCards = cardsDatabase.filter((c) => c.member === member.key);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `filter-pill ${activeMemberFilter === member.key ? 'active' : ''}`;
+        btn.textContent = `${member.label} (${memberCards.length})`;
+        btn.addEventListener('click', () => {
+          activeMemberFilter = activeMemberFilter === member.key ? 'all' : member.key;
+          activeBinderFilter = 'all'; activeCollectionTag = 'all'; currentAlbumPage = 1;
+          renderBoutiqueCollectionTags(); renderBinderFilterPills(); renderBinder();
+        });
+        container.appendChild(btn);
+      });
 
       packs.forEach((p) => {
         const totalInPack = cardsDatabase.filter((c) => c.pack === p.key).length;
@@ -2411,6 +2512,7 @@
         btn.addEventListener('click', () => {
           activeBinderFilter = p.key;
           activeCollectionTag = 'all';
+          activeMemberFilter = 'all';
           currentAlbumPage = 1;
           renderBoutiqueCollectionTags();
           renderBinderFilterPills();
@@ -2428,6 +2530,7 @@
         btn.addEventListener('click', () => {
           activeCollectionTag = activeCollectionTag === tagName ? 'all' : tagName;
           activeBinderFilter = 'all';
+          activeMemberFilter = 'all';
           currentAlbumPage = 1;
           renderBoutiqueCollectionTags();
           renderBinderFilterPills();
@@ -2585,11 +2688,6 @@
         ambientTimer = setInterval(() => {
           if (isRunning || !document.hidden) playSoftChime();
         }, 7500);
-      } else if (activeSoundMode === 'rain') {
-        playRainDrop();
-        ambientTimer = setInterval(() => {
-          if (isRunning || !document.hidden) playRainDrop();
-        }, 260);
       }
     }
 
@@ -2604,7 +2702,7 @@
       } else {
         ensureAudioContext();
         syncAmbientSound();
-        showToast(mode === 'rain' ? 'Soft rain enabled.' : 'Gentle chime enabled.');
+        showToast('Gentle chime enabled.');
       }
     }
 
@@ -3293,7 +3391,7 @@
 
       const filteredCards = cardsDatabase.filter((c) => {
         if (activeBinderFilter !== 'all' && c.pack !== activeBinderFilter) return false;
-        if (activeCollectionTag !== 'all' && !(c.tags || []).includes(activeCollectionTag)) return false;
+if (activeMemberFilter !== 'all' && c.member !== activeMemberFilter) return false;        if (activeCollectionTag !== 'all' && !(c.tags || []).includes(activeCollectionTag)) return false;
         const isUnlocked = unlockedCardIds.includes(c.id);
         if (activeStatusFilter === 'collected' && !isUnlocked) return false;
         if (activeStatusFilter === 'locked' && isUnlocked) return false;
@@ -3641,12 +3739,6 @@
 
       document.querySelectorAll('[data-preview-pack]').forEach((btn) => {
         btn.addEventListener('click', () => openPreviewModal(btn.dataset.previewPack));
-      });
-
-      document.querySelectorAll('[data-preview-pack]').forEach((btn) => {
-        if (!btn.closest('#specialSetsGrid')) {
-          btn.addEventListener('click', () => openPreviewModal(btn.dataset.previewPack));
-        }
       });
 
       document.getElementById('closePreviewModalBtn').addEventListener('click', closePreviewModal);
