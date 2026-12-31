@@ -1757,7 +1757,22 @@
     /* Small custom wing cursor, with standard fallbacks */
     html, body, body * { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M16 44C12 44 10 39 14 35C18 31 24 29 29 25C35 20 41 13 48 12C53 11 56 16 53 21C51 24 55 25 55 29C55 33 50 35 51 39C52 43 47 46 42 45C37 44 33 48 26 50C19 52 14 48 16 44Z' fill='%23fff' stroke='%233a2e39' stroke-width='3'/%3E%3Cpath d='M22 43C25 40 28 38 31 37' stroke='%233a2e39' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") 16 16, auto; }
     button, a, [role="button"] { cursor: pointer; }
-
+.playlist-header { text-align: center; margin-bottom: 18px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.playlist-chip { background: var(--y2k-pink-soft); border: 1.5px solid var(--y2k-ink); border-radius: 999px; padding: 4px 14px; font-family: var(--font-grace); font-size: 1.08rem; }
+.playlist-tribute-note { max-width: 740px; background: var(--y2k-lemon-soft); border: 1.5px dashed var(--y2k-ink); border-radius: 16px; padding: 10px 16px; font-family: var(--font-grace); font-size: 1.15rem; }
+.playlist-player-card { background: linear-gradient(135deg, var(--y2k-sky-light) 0%, var(--y2k-cream) 55%, var(--y2k-pink-soft) 100%); border: 1.5px solid var(--y2k-ink); border-radius: 22px; padding: 16px; margin-bottom: 18px; }
+.playlist-embed-wrap { width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; border: 1.5px solid var(--y2k-ink); background: #1b151b; }
+.playlist-embed-wrap iframe { width: 100%; height: 100%; border: 0; }
+.playlist-player-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; }
+.playlist-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.playlist-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 820px) { .playlist-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .playlist-grid { grid-template-columns: 1fr; } }
+.playlist-track-card { background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 16px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+.playlist-track-card.is-active { background: var(--y2k-pink-soft); box-shadow: 3px 3px 0 var(--y2k-ink); }
+.playlist-thumb-btn { width: 100%; aspect-ratio: 16 / 9; border-radius: 11px; overflow: hidden; border: 1.2px solid var(--y2k-ink); padding: 0; }
+.playlist-thumb-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.playlist-track-meta { display: flex; justify-content: space-between; align-items: center; font-size: 1.05rem; }
   </style>
 </head>
 <body>
@@ -1880,6 +1895,7 @@
       <button type="button" class="folder-tab active" data-tab="album">Collector Album</button>
       <button type="button" class="folder-tab" data-tab="boutique">Pack Boutique</button>
       <button type="button" class="folder-tab" data-tab="journal">Study Journal</button>
+      <button type="button" class="folder-tab" data-tab="playlist">Pondphuwin Playlist</button>
     </nav>
 
     <div class="workspace-board">
@@ -2139,7 +2155,28 @@
               <div class="journal-stat-big" id="journalMilestoneBig">0 / 0</div>
             </div>
           </div>
+                <!-- TAB 4: FULL-WIDTH PLAYLIST -->
 
+         <div class="tab-panel" id="panel-playlist">
+         <div class="playlist-header">
+        <h2 class="boutique-title">Pondphuwin Playlist</h2>
+    <div class="playlist-chip">Sparked by @studilyli # PPW edition with her blessing</div>
+    <p class="playlist-tribute-note">Made with big love for @studilyli (on tiktok) ! The original spark was all her idea—huge thank you to my friend for letting me build a PondPhuwin edition for our PPW fans!</p>
+  </div>
+  <div class="playlist-player-card">
+    <div class="playlist-embed-wrap"><iframe id="playlistIframe" title="Pondphuwin MV Player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+    <div class="playlist-player-bar">
+      <div class="playlist-now-playing" id="playlistNowPlaying">MV #1 / 33</div>
+      <div class="playlist-controls">
+        <input type="search" id="playlistSearchInput" class="album-search-input" placeholder="Filter MV #..." />
+        <button type="button" class="btn-pill btn-soft" id="playlistPrevBtn">◀ Prev</button>
+        <button type="button" class="btn-pill btn-pink" id="playlistNextBtn">Next ▶</button>
+        <a class="btn-pill btn-green" id="playlistExternalLink" href="#" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Open on YouTube</a>
+      </div>
+    </div>
+  </div>
+  <div class="playlist-grid" id="playlistGrid"></div>
+</div>
           <div class="journal-chart-card">
             <div>
               <h2 style="font-family: var(--font-serif); font-size: 1.95rem; font-weight: 400;">Past 7 Days Focus Log</h2>
