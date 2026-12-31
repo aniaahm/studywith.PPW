@@ -3,16 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>PondPhuwin Study &amp; Collector Binder</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='100%25' height='100%25'%3E%3Cdefs%3E%3ClinearGradient id='permpoonTurquoise' x1='0%25' y1='0%25' x2='0%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2338D4E0' /%3E%3Cstop offset='100%25' stop-color='%232CC5D2' /%3E%3C/linearGradient%3E%3ClinearGradient id='permpoonYellow' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23FEF08A' /%3E%3Cstop offset='100%25' stop-color='%23FDE047' /%3E%3C/linearGradient%3E%3Cfilter id='permpoonShadow' x='-10%25' y='-10%25' width='120%25' height='120%25'%3E%3CfeDropShadow dx='0' dy='1.5' stdDeviation='0.9' flood-color='%230F172A' flood-opacity='0.15' /%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23permpoonShadow)'%3E%3Cpath d='M 11 36 L 11 13 Q 11 8 16 8 L 48 8 Q 53 8 53 13 L 53 36' fill='none' stroke='url(%23permpoonYellow)' stroke-width='5.5' stroke-linejoin='round' stroke-linecap='round' /%3E%3Ccircle cx='20' cy='18' r='7' fill='url(%23permpoonTurquoise)' /%3E%3Ccircle cx='20' cy='18' r='3.9' fill='%23F97316' /%3E%3Ccircle cx='44' cy='18' r='7' fill='url(%23permpoonTurquoise)' /%3E%3Ccircle cx='44' cy='18' r='3.9' fill='%23F97316' /%3E%3Crect x='13' y='16.5' width='38' height='34' rx='16' fill='url(%23permpoonTurquoise)' /%3E%3Crect x='7.5' y='27.5' width='6.5' height='13.5' rx='3.2' fill='url(%23permpoonYellow)' stroke='%23EAB308' stroke-width='0.8' /%3E%3Crect x='50' y='27.5' width='6.5' height='13.5' rx='3.2' fill='url(%23permpoonYellow)' stroke='%23EAB308' stroke-width='0.8' /%3E%3Cellipse cx='32' cy='38.5' rx='9' ry='7.5' fill='%23D5F3F7' /%3E%3Cellipse cx='32' cy='35' rx='2' ry='1.4' fill='%233B6E75' /%3E%3Cline x1='32' y1='35.8' x2='32' y2='40.5' stroke='%233B6E75' stroke-width='1.8' stroke-linecap='round' /%3E%3Cellipse cx='21.5' cy='32.5' rx='2.1' ry='1.8' fill='%230F172A' /%3E%3Cpath d='M 23.2 32.5 L 23.2 27 Q 25.2 27.8 25.6 29.4' fill='none' stroke='%230F172A' stroke-width='1.5' stroke-linecap='round' /%3E%3Cellipse cx='42.5' cy='32.5' rx='2.1' ry='1.8' fill='%230F172A' /%3E%3Cpath d='M 44.2 32.5 L 44.2 27 Q 46.2 27.8 46.6 29.4' fill='none' stroke='%230F172A' stroke-width='1.5' stroke-linecap='round' /%3E%3Cpath d='M 44.5 42 C 43.5 40.8, 41.7 41.4, 42.1 43 C 42.5 44.3, 44.5 45.6, 44.5 45.6 C 44.5 45.6, 46.5 44.3, 46.9 43 C 47.3 41.4, 45.5 40.8, 44.5 42 Z' fill='%23F9A8D4' /%3E%3C/g%3E%3C/svg%3E">
-  <!-- Google Fonts: Instrument Serif & Covered By Your Grace only -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Instrument+Serif:ital@0;1&display=swap"
-    rel="stylesheet"
-  />
-
+  <link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
   <style>
     :root {
       --y2k-sky: #dceaf6;
@@ -23,23 +18,17 @@
       --y2k-pink-soft: #fae8ee;
       --y2k-pink-banner: #f3c6d3;
       --y2k-lemon: #f7ebad;
-      --y2k-lemon-deep: #dfd086;
+      --y2k-lemon-ring: #e5cf6c;
       --y2k-lemon-soft: #fcf8e6;
       --y2k-lilac: #e2daf2;
       --y2k-cream: #faf7f5;
       --y2k-ink: #3a2e39;
       --y2k-ink-muted: #766674;
-      --y2k-border: #3a2e39;
-
       --font-serif: 'Instrument Serif', Georgia, serif;
       --font-grace: 'Covered By Your Grace', cursive;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: var(--font-serif);
@@ -54,13 +43,10 @@
         radial-gradient(rgba(255, 255, 255, 0.78) 2px, transparent 2.3px),
         linear-gradient(180deg, var(--y2k-pink-banner) 0%, var(--y2k-pink-soft) 44%, var(--y2k-sky-light) 44.2%, var(--y2k-sky) 100%);
       background-size: 24px 24px, 100% 100%;
-      background-position: 0 0, 0 0;
     }
 
-    button,
-    input {
-      font-family: inherit;
-    }
+    button, input { font-family: inherit; }
+    .shell { max-width: 1040px; width: 100%; margin: 0 auto; }
 
     .y2k-top-ribbon {
       margin: 0 -20px;
@@ -71,1779 +57,263 @@
       align-items: center;
       justify-content: center;
       gap: 14px;
-      box-shadow: 0 2px 6px rgba(58, 46, 57, 0.08);
     }
+    .y2k-ribbon-text { font-family: var(--font-grace); font-size: 1.2rem; }
+    .y2k-wing-svg { width: 34px; height: 20px; }
 
-    .y2k-ribbon-text {
-      font-family: var(--font-grace);
-      font-size: 1.2rem;
-      letter-spacing: 0.5px;
-      color: var(--y2k-ink);
-    }
-
-    .y2k-wing-svg {
-      width: 34px;
-      height: 20px;
-      flex-shrink: 0;
-      filter: drop-shadow(1px 1px 0 rgba(58, 46, 57, 0.18));
-    }
-
-    /* Puffy White Angel Wing Icon (Wishlist / Chase Pin) */
-    .puffy-wing-icon {
-      display: inline-block;
-      width: 22px;
-      height: 22px;
-      flex-shrink: 0;
-      vertical-align: middle;
-      filter: drop-shadow(0 1.5px 2px rgba(58, 46, 57, 0.25));
-      transition: transform 0.18s ease, filter 0.18s ease;
-    }
-
-    .shell {
-      max-width: 1040px;
-      width: 100%;
-      margin: 0 auto;
-    }
-
-    /* ================= 1. SCRAPBOOK TOP UTILITY STRIP ================= */
     .utility-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      background: var(--y2k-cream);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 22px;
-      padding: 16px 24px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+      background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 22px; padding: 16px 24px;
       box-shadow: 3px 3px 0 rgba(58, 46, 57, 0.14);
-      position: relative;
     }
+    .brand-title-row { display: flex; align-items: center; gap: 10px; }
+    .brand-title { font-size: clamp(1.85rem, 3.3vw, 2.5rem); font-weight: 400; line-height: 1.05; }
+    .y2k-star-badge { width: 26px; height: 26px; }
+    .brand-tagline { font-family: var(--font-grace); font-size: 1.18rem; color: var(--y2k-ink-muted); }
+    .utility-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 
-    .brand-block {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
+    .coin-pill, .account-chip {
+      display: inline-flex; align-items: center; gap: 8px; border: 1.5px solid var(--y2k-ink);
+      padding: 6px 15px; border-radius: 999px; font-size: 1.1rem;
     }
-
-    .brand-title-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .brand-title {
-      font-family: var(--font-serif);
-      font-size: clamp(1.85rem, 3.3vw, 2.5rem);
-      font-weight: 400;
-      line-height: 1.05;
-      color: var(--y2k-ink);
-    }
-
-    .y2k-star-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 26px;
-      height: 26px;
-      flex-shrink: 0;
-      filter: drop-shadow(1px 1px 0 rgba(58, 46, 57, 0.18));
-    }
-
-    .brand-tagline {
-      font-family: var(--font-grace);
-      font-size: 1.18rem;
-      color: var(--y2k-ink-muted);
-    }
-
-    .utility-actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .coin-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--y2k-lemon-soft);
-      border: 1.5px solid var(--y2k-ink);
-      color: var(--y2k-ink);
-      padding: 6px 15px;
-      border-radius: 999px;
-      font-size: 1.15rem;
-      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.14);
-    }
-
-    .coin-icon-img {
-      width: 20px;
-      height: 20px;
-      object-fit: contain;
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
-
-    .coin-word {
-      font-family: var(--font-grace);
-      font-size: 1.05rem;
-      color: var(--y2k-ink);
-    }
-
-    .account-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--y2k-sky-light);
-      border: 1.5px solid var(--y2k-ink);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 1.05rem;
-      color: var(--y2k-ink);
-    }
+    .coin-pill { background: var(--y2k-lemon-soft); }
+    .account-chip { background: var(--y2k-sky-light); }
+    .coin-icon-img { width: 20px; height: 20px; border-radius: 50%; }
+    .coin-word { font-family: var(--font-grace); }
 
     .btn-pill {
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 999px;
-      padding: 7px 16px;
-      font-size: 1.05rem;
-      cursor: pointer;
-      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.14);
-      transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.18s ease;
+      border: 1.5px solid var(--y2k-ink); border-radius: 999px; padding: 7px 16px; font-size: 1.05rem;
+      cursor: pointer; box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.14);
     }
+    .btn-brown { background: var(--y2k-lilac); color: var(--y2k-ink); }
+    .btn-green { background: var(--y2k-lemon); color: var(--y2k-ink); }
+    .btn-pink { background: linear-gradient(180deg, #f3c6d3 0%, var(--y2k-pink) 100%); color: var(--y2k-ink); }
+    .btn-soft { background: var(--y2k-cream); color: var(--y2k-ink); }
 
-    .btn-pill:hover:not(:disabled) {
-      transform: translate(-1px, -1px);
-      box-shadow: 3px 3px 0 rgba(58, 46, 57, 0.18);
-    }
-
-    .btn-pill:active:not(:disabled) {
-      transform: translate(1px, 1px);
-      box-shadow: 1px 1px 0 rgba(58, 46, 57, 0.14);
-    }
-
-    .btn-pill:disabled {
-      opacity: 0.5;
-      cursor: not-allowed;
-    }
-
-    .btn-brown {
-      background: var(--y2k-lilac);
-      color: var(--y2k-ink);
-    }
-
-    .btn-green {
-      background: var(--y2k-lemon);
-      color: var(--y2k-ink);
-    }
-
-    .btn-pink {
-      background: linear-gradient(180deg, #f3c6d3 0%, var(--y2k-pink) 100%);
-      color: var(--y2k-ink);
-    }
-
-    .btn-soft {
-      background: var(--y2k-cream);
-      color: var(--y2k-ink);
-    }
-
-    /* ================= 2. HERO FOCUS STAGE ================= */
     .focus-hero {
-      position: relative;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      gap: 20px;
+      position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center;
+      text-align: center; gap: 20px;
       background: linear-gradient(165deg, rgba(250, 247, 245, 0.92) 0%, rgba(250, 232, 238, 0.88) 55%, rgba(237, 244, 250, 0.9) 100%);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 28px;
-      padding: 20px 28px 30px;
+      border: 1.5px solid var(--y2k-ink); border-radius: 28px; padding: 20px 28px 30px;
       box-shadow: 4px 4px 0 rgba(58, 46, 57, 0.14);
     }
-
     .focus-bg-blur-photo {
-      position: absolute;
-      inset: -24px;
-      width: calc(100% + 48px);
-      height: calc(100% + 48px);
-      object-fit: cover;
-      filter: blur(18px) saturate(0.9);
-      opacity: 0.42;
-      pointer-events: none;
-      z-index: 0;
+      position: absolute; inset: -24px; width: calc(100% + 48px); height: calc(100% + 48px);
+      object-fit: cover; filter: blur(18px) saturate(0.9); opacity: 0.42; pointer-events: none; z-index: 0;
     }
-
-    .focus-hero > *:not(.focus-bg-blur-photo) {
-      position: relative;
-      z-index: 1;
-    }
+    .focus-hero > *:not(.focus-bg-blur-photo) { position: relative; z-index: 1; }
 
     .y2k-window-bar {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-      padding-bottom: 10px;
-      border-bottom: 1.5px dashed rgba(58, 46, 57, 0.22);
+      width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      flex-wrap: wrap; padding-bottom: 10px; border-bottom: 1.5px dashed rgba(58, 46, 57, 0.22);
     }
-
-    .y2k-dots-group {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      background: var(--y2k-cream);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 999px;
-      padding: 4px 10px;
-    }
-
-    .y2k-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      border: 1.2px solid var(--y2k-ink);
-    }
-
+    .y2k-dots-group { display: inline-flex; gap: 7px; background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 999px; padding: 4px 10px; }
+    .y2k-dot { width: 10px; height: 10px; border-radius: 50%; border: 1.2px solid var(--y2k-ink); }
     .y2k-dot.pink { background: var(--y2k-pink); }
     .y2k-dot.lemon { background: var(--y2k-lemon); }
     .y2k-dot.sky { background: var(--y2k-sky-deep); }
+    .y2k-window-label { font-family: var(--font-grace); font-size: 1.05rem; color: var(--y2k-ink-muted); }
+    .sound-toggle-group { display: inline-flex; gap: 6px; }
+    .sound-chip { background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 999px; padding: 2px 11px; font-family: var(--font-grace); cursor: pointer; }
+    .sound-chip.active { background: var(--y2k-lemon-soft); }
 
-    .y2k-window-label {
-      font-family: var(--font-grace);
-      font-size: 1.05rem;
-      color: var(--y2k-ink-muted);
-      letter-spacing: 0.4px;
-    }
+    .preset-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    .preset-chip { background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 999px; padding: 5px 15px; font-size: 1.08rem; cursor: pointer; }
+    .preset-chip.active { background: var(--y2k-lemon); }
 
-    .sound-toggle-group {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .sound-chip {
-      background: var(--y2k-cream);
-      color: var(--y2k-ink);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 999px;
-      padding: 2px 11px;
-      font-family: var(--font-grace);
-      font-size: 0.98rem;
-      cursor: pointer;
-      transition: background 0.15s ease;
-    }
-
-    .sound-chip.active,
-    .sound-chip:hover {
-      background: var(--y2k-lemon-soft);
-    }
-
-    .preset-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .preset-chip {
-      background: var(--y2k-cream);
-      color: var(--y2k-ink);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 999px;
-      padding: 5px 15px;
-      font-size: 1.08rem;
-      cursor: pointer;
-      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.12);
-      transition: all 0.15s ease;
-    }
-
-    .preset-chip.active,
-    .preset-chip:hover {
-      background: var(--y2k-lemon);
-      color: var(--y2k-ink);
-      transform: translate(-1px, -1px);
-    }
-
-    .custom-inline-box {
-      display: none;
-      align-items: center;
-      gap: 6px;
-      background: var(--y2k-cream);
-      border: 1.5px solid var(--y2k-ink);
-      padding: 3px 10px;
-      border-radius: 999px;
-    }
-
-    .custom-inline-box.open {
-      display: inline-flex;
-    }
-
-    .custom-inline-input {
-      width: 54px;
-      border: none;
-      font-size: 1.05rem;
-      color: var(--y2k-ink);
-      text-align: center;
-      background: transparent;
-    }
-
-    .custom-inline-input:focus {
-      outline: none;
-    }
-
-    /* Chasing Wishlist Pin Badge inside Hero Stage */
     .chase-pin-badge {
-      display: none;
-      align-items: center;
-      gap: 8px;
-      background: linear-gradient(135deg, #ffffff 0%, var(--y2k-pink-soft) 100%);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 999px;
-      padding: 5px 14px 5px 10px;
-      box-shadow: 2.5px 2.5px 0 rgba(58, 46, 57, 0.14);
-      font-size: 1.05rem;
-      color: var(--y2k-ink);
-      animation: fadeSlideDown 0.28s ease;
+      display: none; align-items: center; gap: 8px; background: var(--y2k-pink-soft);
+      border: 1.5px solid var(--y2k-ink); border-radius: 999px; padding: 5px 14px;
     }
+    .chase-pin-badge.active { display: inline-flex; }
+    .chase-pin-unpin { background: var(--y2k-cream); border: 1.2px solid var(--y2k-ink); width: 20px; height: 20px; border-radius: 50%; cursor: pointer; }
 
-    .chase-pin-badge.active {
-      display: inline-flex;
-    }
-
-    @keyframes fadeSlideDown {
-      from { opacity: 0; transform: translateY(-6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .chase-pin-label {
-      font-family: var(--font-grace);
-      font-size: 1.12rem;
-      color: var(--y2k-ink);
-    }
-
-    .chase-pin-unpin {
-      background: var(--y2k-cream);
-      border: 1.2px solid var(--y2k-ink);
-      color: var(--y2k-ink);
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      font-size: 0.78rem;
-      line-height: 1;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      margin-left: 2px;
-      transition: background 0.15s ease;
-    }
-
-    .chase-pin-unpin:hover {
-      background: var(--y2k-pink-banner);
-    }
-
-    .timer-ring-wrap {
-      position: relative;
-      width: clamp(250px, 34vw, 320px);
-      height: clamp(250px, 34vw, 320px);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      border-radius: 50%;
-      transition: box-shadow 0.4s ease, transform 0.3s ease;
-    }
-
-    .timer-ring-wrap.is-running {
-      box-shadow: 0 0 0 10px rgba(243, 198, 211, 0.35), 0 10px 24px rgba(58, 46, 57, 0.14);
-    }
-
-    .ring-speech-tag {
-      position: absolute;
-      top: 10px;
-      right: -12px;
-      background: var(--y2k-cream);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 999px;
-      padding: 3px 12px;
-      font-family: var(--font-grace);
-      font-size: 1.05rem;
-      color: var(--y2k-ink);
-      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.14);
-      transform: rotate(6deg);
-      z-index: 4;
-      pointer-events: none;
-    }
-
-    .timer-ring-svg {
-      width: 100%;
-      height: 100%;
-      transform: rotate(-90deg);
-      overflow: visible;
-    }
-
-    .timer-ring-bg {
-      fill: rgba(250, 247, 245, 0.94);
-      stroke: var(--y2k-sky-deep);
-      stroke-width: 9;
-      filter: drop-shadow(2px 2px 0 rgba(58, 46, 57, 0.14));
-    }
-
+    .timer-ring-wrap { position: relative; width: clamp(250px, 34vw, 320px); height: clamp(250px, 34vw, 320px); display: flex; align-items: center; justify-content: center; }
+    .ring-speech-tag { position: absolute; top: 10px; right: -12px; background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 999px; padding: 3px 12px; font-family: var(--font-grace); transform: rotate(6deg); }
+    .timer-ring-svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+    .timer-ring-bg { fill: rgba(250, 247, 245, 0.94); stroke: var(--y2k-sky-deep); stroke-width: 9; }
     .timer-ring-progress {
       fill: none;
-      stroke: var(--y2k-pink-hot);
+      stroke: var(--y2k-lemon-ring);
       stroke-width: 9;
       stroke-linecap: round;
-      transition: stroke-dashoffset 0.35s ease, stroke 0.3s ease;
-    }
-
-    .timer-center-readout {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      pointer-events: none;
-    }
-
-    .timer-ring-text {
-      font-family: var(--font-serif);
-      font-size: clamp(3.6rem, 6vw, 4.75rem);
-      line-height: 1;
-      color: var(--y2k-ink);
-      font-variant-numeric: tabular-nums;
-      letter-spacing: 1px;
-    }
-
-    .timer-status-sub {
-      font-family: var(--font-grace);
-      font-size: 1.25rem;
-      color: var(--y2k-ink-muted);
-    }
-
-    .timer-action-btns {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 14px;
-    }
-
-    .btn-hero-start {
-      padding: 10px 34px;
-      font-size: 1.2rem;
-    }
-
-    .btn-hero-reset {
-      padding: 10px 22px;
-      font-size: 1.15rem;
-    }
-
-    .hero-bottom-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 14px;
-      padding-top: 16px;
-      border-top: 1.5px dashed rgba(58, 46, 57, 0.22);
-      width: 100%;
-      max-width: 680px;
-    }
-
-    .today-mini-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: var(--y2k-lemon-soft);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 999px;
-      padding: 5px 16px;
-      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.12);
-    }
-
-    .today-mini-label {
-      font-family: var(--font-grace);
-      font-size: 1rem;
-      color: var(--y2k-ink-muted);
-    }
-
-    .today-mini-val {
-      font-family: var(--font-serif);
-      font-size: 1.45rem;
-      color: var(--y2k-ink);
-      line-height: 1;
-    }
-
-    .focus-caption {
-      font-family: var(--font-grace);
-      font-size: 1.2rem;
-      color: var(--y2k-ink-muted);
-    }
-
-    /* ================= 3. FOLDER-STYLE WORKSPACE TABS ================= */
-    .folder-tabs-bar {
-      display: flex;
-      align-items: flex-end;
-      gap: 10px;
-      padding: 0 18px;
-      margin-bottom: -2px;
-      position: relative;
-      z-index: 5;
-      flex-wrap: wrap;
-    }
-
-    .folder-tab {
-      background: var(--y2k-sky-light);
-      color: var(--y2k-ink-muted);
-      border: 1.5px solid var(--y2k-ink);
-      border-bottom: none;
-      border-radius: 18px 18px 0 0;
-      padding: 9px 22px;
-      font-family: var(--font-serif);
-      font-size: 1.5rem;
-      cursor: pointer;
-      transition: background 0.2s, color 0.2s, transform 0.15s;
-    }
-
-    .folder-tab:hover {
-      background: var(--y2k-lemon-soft);
-      color: var(--y2k-ink);
-    }
-
-    .folder-tab.active {
-      background: var(--y2k-cream);
-      color: var(--y2k-ink);
-      border-top: 4px solid var(--y2k-pink);
-      padding-bottom: 12px;
-    }
-
-    .workspace-board {
-      background: var(--y2k-cream);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 26px;
-      padding: 26px 28px;
-      box-shadow: 4px 4px 0 rgba(58, 46, 57, 0.14);
-      position: relative;
-    }
-
-    .tab-panel {
-      display: none;
-    }
-
-    .tab-panel.active {
-      display: block;
-    }
-
-    /* ================= TAB 1: RING-BOUND COLLECTOR ALBUM SPREAD ================= */
-    .album-toolbar {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      padding-bottom: 18px;
-      margin-bottom: 22px;
-      border-bottom: 1.5px dashed rgba(58, 46, 57, 0.22);
-    }
-
-    .album-toolbar-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .album-search-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .album-search-input {
-      flex: 1;
-      min-width: 190px;
-      max-width: 290px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      border: 1.5px solid var(--y2k-ink);
-      background: #fff;
-      color: var(--y2k-ink);
-      font-size: 1.02rem;
-    }
-
-    .album-search-input:focus {
-      outline: none;
-      background: var(--y2k-lemon-soft);
-    }
-
-    .filter-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .filter-pill {
-      background: var(--y2k-cream);
-      color: var(--y2k-ink);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 999px;
-      padding: 5px 14px;
-      font-size: 1.02rem;
-      cursor: pointer;
-      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.12);
-      transition: all 0.15s;
-    }
-
-    .filter-pill.active,
-    .filter-pill:hover {
-      background: var(--y2k-pink-banner);
-      color: var(--y2k-ink);
-    }
-
-    .album-pagination {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.08rem;
-      color: var(--y2k-ink);
-    }
-
-    .ring-binder-spread {
-      position: relative;
-      background: linear-gradient(135deg, var(--y2k-lemon-soft) 0%, var(--y2k-cream) 50%, var(--y2k-sky-light) 100%);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 22px;
-      padding: 24px;
-      box-shadow: inset 0 0 0 3px var(--y2k-cream);
-    }
-
-    .binder-rings-strip {
-      display: flex;
-      justify-content: space-around;
-      align-items: center;
-      margin-bottom: 18px;
-      padding: 4px 0;
-    }
-
-    .binder-ring {
-      width: 34px;
-      height: 11px;
-      border-radius: 999px;
-      background: linear-gradient(180deg, var(--y2k-cream) 0%, var(--y2k-pink) 100%);
-      border: 1.5px solid var(--y2k-ink);
-      box-shadow: 1.5px 1.5px 0 rgba(58, 46, 57, 0.16);
-    }
-
-    .album-pockets-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    @media (max-width: 720px) {
-      .album-pockets-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 14px;
-      }
-
-      .workspace-board {
-        padding: 20px 16px;
-      }
-    }
-
-    .pocket-sleeve {
-      background: var(--y2k-cream);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 18px;
-      padding: 12px;
-      box-shadow: 2.5px 2.5px 0 rgba(58, 46, 57, 0.12);
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      position: relative;
-    }
-
-    .pocket-sleeve-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-    }
-
-    .pocket-sleeve-dots {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-    }
-
-    .pocket-sleeve-dots span {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      border: 1.2px solid var(--y2k-ink);
-    }
-
-    .pocket-sleeve-dots span:nth-child(1) { background: var(--y2k-pink); }
-    .pocket-sleeve-dots span:nth-child(2) { background: var(--y2k-lemon); }
-
-    .wing-pin-btn {
-      background: var(--y2k-cream);
-      border: 1.3px solid var(--y2k-ink);
-      border-radius: 999px;
-      padding: 2px 8px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-family: var(--font-grace);
-      font-size: 0.88rem;
-      color: var(--y2k-ink);
-      transition: all 0.15s ease;
-      box-shadow: 1.5px 1.5px 0 rgba(58, 46, 57, 0.12);
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .wing-pin-btn:hover {
-      background: var(--y2k-pink-soft);
-      transform: translateY(-1px);
-    }
-
-    .wing-pin-btn.is-pinned {
-      background: var(--y2k-pink-banner);
-      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.18);
-    }
-
-    .photocard {
-      width: 100%;
-      aspect-ratio: 55 / 85;
-      border-radius: 13px;
-      overflow: hidden;
-      position: relative;
-      background: var(--y2k-sky-light);
-      border: 1.5px solid var(--y2k-ink);
-      transition: transform 0.22s ease, box-shadow 0.22s ease;
-    }
-
-    .photocard.unlocked {
-      cursor: pointer;
-    }
-
-    .photocard.unlocked:hover {
-      transform: translateY(-3px) scale(1.015);
-      box-shadow: 3px 3px 0 rgba(58, 46, 57, 0.18);
-    }
-
-    .photocard img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .photocard.locked {
-      border: 1.5px dashed var(--y2k-pink-hot);
-      cursor: pointer;
-    }
-
-    .photocard.locked img.blurred-preview {
-      filter: blur(15px) brightness(0.86) saturate(0.9);
-      transform: scale(1.16);
-      pointer-events: none;
-    }
-
-    .locked-frosted-badge {
-      position: absolute;
-      inset: 0;
-      background: rgba(220, 234, 246, 0.26);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-      padding: 8px;
-    }
-
-    .locked-frosted-badge span.lock-icon {
-      font-size: 1.5rem;
-    }
-
-    .locked-frosted-badge span.lock-tag {
-      font-family: var(--font-grace);
-      font-size: 1rem;
-      color: var(--y2k-ink);
-      background: var(--y2k-lemon-soft);
-      border: 1.5px solid var(--y2k-ink);
-      padding: 1px 11px;
-      border-radius: 999px;
-      box-shadow: 1.5px 1.5px 0 rgba(58, 46, 57, 0.14);
-    }
-
-    .pocket-caption {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 6px;
-      font-size: 1.05rem;
-      color: var(--y2k-ink);
-      padding: 0 2px;
-    }
-
-    .pocket-tag {
-      font-family: var(--font-grace);
-      font-size: 1rem;
-      color: var(--y2k-ink-muted);
-      white-space: nowrap;
-    }
-
-    /* ================= TAB 2: PACK BOUTIQUE ================= */
-
-    .envelope-pack-image {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
-    }
-    .photocard img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
-    }
-
-    .boutique-header {
-      text-align: center;
-      margin-bottom: 24px;
-    }
-
-    .boutique-title {
-      font-family: var(--font-serif);
-      font-size: 2.25rem;
-      font-weight: 400;
-      color: var(--y2k-ink);
-    }
-
-    .boutique-sub {
-      font-family: var(--font-grace);
-      font-size: 1.25rem;
-      color: var(--y2k-ink-muted);
-    }
-
-    .collection-tag-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      margin-top: 12px;
-    }
-
-    .collection-tag-label {
-      font-family: var(--font-grace);
-      font-size: 1.05rem;
-      color: var(--y2k-ink-muted);
-    }
-
-    .boutique-rows-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 22px;
-    }
-
-    .boutique-three-cols {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-      align-items: start;
-    }
-
-    .boutique-column {
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-
-    @media (max-width: 720px) {
-      .boutique-three-cols {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .foil-envelope {
-      position: relative;
-      border-radius: 20px;
-      border: 1.5px solid var(--y2k-ink);
-      padding: 16px;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-      background: var(--y2k-cream);
-      box-shadow: 3px 3px 0 rgba(58, 46, 57, 0.14);
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .foil-envelope:hover {
-      transform: translate(-2px, -2px);
-      box-shadow: 4px 4px 0 rgba(58, 46, 57, 0.18);
-    }
-
-    .envelope-actions-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      width: 100%;
-      justify-content: center;
-    }
-
-    .envelope-actions-row .btn-pill {
-      flex: 1 1 auto;
-    }
-
-    .btn-peek {
-      padding: 6px 12px;
-      font-size: 0.96rem;
-      font-family: var(--font-grace);
-      background: var(--y2k-sky-light);
-      color: var(--y2k-ink);
-      white-space: nowrap;
-    }
-
-    .envelope-square-frame {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      border-radius: 15px;
-      border: 1.5px solid var(--y2k-ink);
-      overflow: hidden;
-      background: var(--y2k-sky-light);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .foil-envelope.mystery-rect-card {
-      width: 100%;
-      background: linear-gradient(135deg, var(--y2k-pink-soft) 0%, var(--y2k-cream) 52%, var(--y2k-lemon-soft) 100%);
-    }
-
-    .envelope-rect-frame {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 7;
-      min-height: 165px;
-      border-radius: 15px;
-      border: 1.5px solid var(--y2k-ink);
-      overflow: hidden;
-      background: var(--y2k-sky-light);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .envelope-pack-fallback {
-      font-size: 2.6rem;
-      line-height: 1;
-    }
-
-    .envelope-title {
-      font-family: var(--font-serif);
-      font-size: 1.5rem;
-      color: var(--y2k-ink);
-      line-height: 1.1;
-    }
-
-    .envelope-remaining {
-      font-family: var(--font-grace);
-      font-size: 1.1rem;
-      color: var(--y2k-ink);
-      background: var(--y2k-lemon-soft);
-      padding: 2px 12px;
-      border-radius: 999px;
-      border: 1.5px solid var(--y2k-ink);
-    }
-
-    @keyframes packTearShake {
-      0%, 100% { transform: rotate(0deg) scale(1); }
-      20% { transform: rotate(-3deg) scale(1.03); }
-      40% { transform: rotate(3deg) scale(1.04); }
-      60% { transform: rotate(-2deg) scale(1.03); }
-      80% { transform: rotate(2deg) scale(1.02); }
-    }
-
-    .foil-envelope.tearing {
-      animation: packTearShake 0.45s ease-in-out;
-    }
-
-    
-    /* ================= CARD PREVIEW MODAL ================= */
-    .modal-content.preview-modal-content {
-      max-width: 780px;
-      width: 94vw;
-      max-height: 88vh;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      text-align: left;
-      overflow: hidden;
-      padding: 22px 24px;
-    }
-
-    .preview-modal-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 12px;
-      border-bottom: 1.5px dashed rgba(58, 46, 57, 0.25);
-      flex-shrink: 0;
-    }
-
-    .preview-mode-group {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .preview-cards-scroll {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      grid-auto-rows: max-content;
-      align-items: start;
-      gap: 14px;
-      overflow-y: auto;
-      overflow-x: hidden;
-      padding: 8px 4px 14px;
-      max-height: 60vh;
-      width: 100%;
-    }
-
-    @media (max-width: 720px) {
-      .preview-cards-scroll {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 10px;
-      }
-    }
-
-    @media (max-width: 520px) {
-      .preview-cards-scroll {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    .preview-card-item {
-      box-sizing: border-box;
-      width: 100%;
-      background: #fff;
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 14px;
-      padding: 8px;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      min-width: 0;
-      box-shadow: 2px 2px 0 rgba(58, 46, 57, 0.12);
-    }
-
-    .preview-card-frame {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 55 / 85;
-      flex-shrink: 0;
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1.2px solid var(--y2k-ink);
-      background: var(--y2k-sky-light);
-    }
-
-    .preview-card-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: filter 0.25s ease, transform 0.25s ease;
-    }
-
-    .preview-card-frame.is-blurred img {
-      filter: blur(11px) brightness(0.9);
-      transform: scale(1.12);
-    }
-
-    .preview-status-pill {
-      position: absolute;
-      top: 6px;
-      left: 6px;
-      font-family: var(--font-grace);
-      font-size: 0.78rem;
-      line-height: 1.2;
-      padding: 2px 8px;
-      border-radius: 999px;
-      border: 1.2px solid var(--y2k-ink);
-      background: var(--y2k-lemon-soft);
-      color: var(--y2k-ink);
-      white-space: nowrap;
-    }
-
-    .preview-status-pill.owned {
-      background: #d5f3e5;
-    }
-
-    .preview-card-foot {
-      display: flex;
-      flex-direction: column;
-      align-items: stretch;
-      gap: 6px;
-      font-size: 0.94rem;
-      width: 100%;
-      flex-shrink: 0;
-    }
-
-    .preview-card-name {
-      text-align: center;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      color: var(--y2k-ink);
-    }
-
-    .preview-card-foot .wing-pin-btn {
-      width: 100%;
-      justify-content: center;
-      padding: 4px 8px;
-      box-sizing: border-box;
-    }
-
-    /* ================= TAB 3: FULL-WIDTH STUDY JOURNAL ================= */
-    .journal-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.6fr;
-      gap: 22px;
-      align-items: stretch;
-    }
-
-    @media (max-width: 760px) {
-      .journal-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .journal-stats-col {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .journal-stat-card {
-      background: var(--y2k-cream);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 18px;
-      padding: 18px 20px;
-      box-shadow: 2.5px 2.5px 0 rgba(58, 46, 57, 0.12);
-    }
-
-    .journal-stat-card.green-tint {
-      background: var(--y2k-lemon-soft);
-    }
-
-    .journal-stat-card.pink-tint {
-      background: var(--y2k-pink-soft);
-    }
-
-    .journal-stat-label {
-      font-family: var(--font-grace);
-      font-size: 1.15rem;
-      color: var(--y2k-ink-muted);
-    }
-
-    .journal-stat-big {
-      font-family: var(--font-serif);
-      font-size: 2.5rem;
-      color: var(--y2k-ink);
-      line-height: 1.1;
-      margin-top: 4px;
-    }
-
-    .journal-chart-card {
-      background: var(--y2k-cream);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 18px;
-      padding: 22px;
-      box-shadow: 3px 3px 0 rgba(58, 46, 57, 0.12);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    .week-bars-grid {
-      display: grid;
-      grid-template-columns: repeat(7, 1fr);
-      gap: 12px;
-      align-items: end;
-      background: var(--y2k-sky-light);
-      padding: 18px 14px 12px;
-      border-radius: 16px;
-      border: 1.5px solid var(--y2k-ink);
-    }
-
-    .journal-backup-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding-top: 12px;
-      border-top: 1.5px dashed rgba(58, 46, 57, 0.22);
-    }
-
-    .day-bar-col {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .day-bar-time {
-      font-size: 1rem;
-      color: var(--y2k-ink);
-      min-height: 18px;
-    }
-
-    .day-bar-track {
-      width: 100%;
-      max-width: 28px;
-      height: 112px;
-      background: var(--y2k-cream);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 12px;
-      display: flex;
-      align-items: flex-end;
-      overflow: hidden;
-      padding: 2px;
-    }
-
-    .day-bar-fill {
-      width: 100%;
-      background: linear-gradient(180deg, var(--y2k-lemon) 0%, var(--y2k-lemon-deep) 100%);
-      border-radius: 8px;
-      transition: height 0.35s ease;
-      min-height: 6px;
-    }
-
-    .day-bar-col.is-today .day-bar-fill {
-      background: linear-gradient(180deg, var(--y2k-pink-banner) 0%, var(--y2k-pink-hot) 100%);
-    }
-
-    .day-bar-label {
-      font-family: var(--font-grace);
-      font-size: 1.05rem;
-      color: var(--y2k-ink-muted);
-    }
-
-    .day-bar-col.is-today .day-bar-label {
-      background: var(--y2k-pink-banner);
-      color: var(--y2k-ink);
-      border: 1.5px solid var(--y2k-ink);
-      padding: 1px 9px;
-      border-radius: 999px;
-    }
-
-    /* ================= 4. BOTTOM FOOTER BAR ================= */
-    .bottom-footer {
-      background: var(--y2k-cream);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 22px;
-      padding: 20px 26px;
-      box-shadow: 3px 3px 0 rgba(58, 46, 57, 0.14);
-    }
-
-    .footer-progress-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 1.15rem;
-      color: var(--y2k-ink);
-      margin-bottom: 8px;
-    }
-
-    .footer-progress-track {
-      width: 100%;
-      height: 13px;
-      background: var(--y2k-sky-light);
-      border-radius: 999px;
-      overflow: hidden;
-      border: 1.5px solid var(--y2k-ink);
-      margin-bottom: 16px;
-    }
-
-    .footer-progress-fill {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(90deg, var(--y2k-pink) 0%, var(--y2k-lemon) 100%);
-      border-radius: 999px;
-      transition: width 0.35s ease;
-    }
-
-    .footer-links-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      padding-top: 14px;
-      border-top: 1.5px dashed rgba(58, 46, 57, 0.22);
-      font-size: 1.1rem;
-    }
-
-    .social-handles {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .social-handles a {
-      color: var(--y2k-ink);
-      text-decoration: none;
-    }
-
-    .social-handles a:hover {
-      color: var(--y2k-pink-hot);
-      text-decoration: underline;
-    }
-
-    /* ================= 5. FLOATING WIDGETS ================= */
-    .floating-left {
-      position: fixed;
-      bottom: 18px;
-      left: 18px;
-      z-index: 160;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 8px;
-    }
-
-    .floating-right {
-      position: fixed;
-      bottom: 18px;
-      right: 18px;
-      z-index: 160;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 8px;
-    }
-
-    .fab-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 8px 16px;
-      border-radius: 999px;
-      border: 1.5px solid var(--y2k-ink);
-      background: var(--y2k-cream);
-      color: var(--y2k-ink);
-      font-size: 1.08rem;
-      cursor: pointer;
-      box-shadow: 2.5px 2.5px 0 rgba(58, 46, 57, 0.16);
-      transition: transform 0.15s, background 0.2s;
-    }
-
-    .fab-pill:hover {
-      transform: translate(-1px, -2px);
-      background: var(--y2k-lemon-soft);
-    }
-
-    .fab-pill.stickers-btn {
-      background: var(--y2k-pink-banner);
-      color: var(--y2k-ink);
-    }
-
-    .fab-pill.stickers-btn:hover {
-      background: var(--y2k-pink);
-    }
-
-    .floating-card {
-      display: none;
-      width: min(320px, calc(100vw - 36px));
-      background: var(--y2k-cream);
-      border: 1.5px solid var(--y2k-ink);
-      border-top: 5px solid var(--y2k-pink);
-      border-radius: 20px;
-      padding: 18px;
-      box-shadow: 4px 4px 0 rgba(58, 46, 57, 0.18);
-      font-size: 1.05rem;
-      line-height: 1.45;
-    }
-
-    .floating-card.open {
-      display: block;
-    }
-
-    .floating-card-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 6px;
-    }
-
-    .floating-card-head h3 {
-      font-family: var(--font-serif);
-      font-size: 1.65rem;
-      font-weight: 400;
-      color: var(--y2k-ink);
-    }
-
-    .floating-card ol {
-      padding-left: 18px;
-      color: var(--y2k-ink);
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .sticker-grid {
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      gap: 6px;
-      margin: 10px 0;
-    }
-
-    .sticker-emoji-btn {
-      background: var(--y2k-cream);
-      border: 1.5px solid var(--y2k-ink);
-      border-radius: 10px;
-      padding: 6px 0;
-      font-size: 1.25rem;
-      cursor: pointer;
-      transition: transform 0.12s, background 0.15s;
-    }
-
-    .sticker-emoji-btn:hover {
-      background: var(--y2k-lemon-soft);
-      transform: scale(1.08);
-    }
-
-    .sticker-url-row {
-      display: flex;
-      gap: 6px;
-      margin-top: 8px;
-    }
-
-    .sticker-url-input {
-      flex: 1;
-      padding: 7px 10px;
-      border-radius: 9px;
-      border: 1.5px solid var(--y2k-ink);
-      font-size: 1rem;
-      background: var(--y2k-cream);
-      color: var(--y2k-ink);
-    }
-
-    #stickerStage {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 130;
-    }
-
-    .dropped-sticker {
-      position: absolute;
-      pointer-events: auto;
-      cursor: grab;
-      user-select: none;
-      touch-action: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .dropped-sticker:active {
-      cursor: grabbing;
-      transform: scale(1.08);
-    }
-
-    .dropped-sticker .sticker-emoji {
-      font-size: 2.2rem;
-      filter: drop-shadow(2px 2px 0 rgba(58, 46, 57, 0.22));
-    }
-
-    .dropped-sticker img {
-      width: 66px;
-      height: 66px;
-      object-fit: contain;
-      pointer-events: none;
-      filter: drop-shadow(2px 2px 0 rgba(58, 46, 57, 0.22));
-    }
-
-    .dropped-sticker .del-sticker {
-      position: absolute;
-      top: -6px;
-      right: -6px;
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      background: var(--y2k-ink);
-      color: #fff;
-      border: none;
-      font-size: 11px;
-      line-height: 1;
-      cursor: pointer;
-      opacity: 0;
-      transition: opacity 0.15s;
-    }
-
-    .dropped-sticker:hover .del-sticker {
-      opacity: 1;
-    }
-
-    /* ================= ICONIC REVEAL & MODALS ================= */
-    @keyframes iconicRevealFlip {
-      0% {
-        opacity: 0;
-        transform: scale(0.55) rotateY(165deg);
-        filter: blur(16px) brightness(1.35);
-      }
-      55% {
-        opacity: 1;
-        transform: scale(1.05) rotateY(-8deg);
-        filter: blur(2px) brightness(1.1);
-      }
-      80% {
-        transform: scale(0.98) rotateY(3deg);
-        filter: blur(0px) brightness(1.02);
-      }
-      100% {
-        opacity: 1;
-        transform: scale(1) rotateY(0deg);
-        filter: blur(0px) brightness(1);
-      }
-    }
-
-    @keyframes revealGlow {
-      0%, 100% {
-        box-shadow: 0 0 0 0 rgba(229, 168, 188, 0.55), 3px 3px 0 rgba(58, 46, 57, 0.18);
-      }
-      50% {
-        box-shadow: 0 0 18px 6px rgba(247, 235, 173, 0.65), 3px 3px 0 rgba(58, 46, 57, 0.18);
-      }
-    }
-
-    .iconic-reveal-card {
-      animation: iconicRevealFlip 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards, revealGlow 2.2s ease-in-out infinite 0.85s;
-    }
-
-    .modal {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(58, 46, 57, 0.52);
-      backdrop-filter: blur(3px);
-      justify-content: center;
-      align-items: center;
-      z-index: 220;
-      padding: 16px;
-    }
-
-    .modal-content {
-      background: var(--y2k-cream);
-      color: var(--y2k-ink);
-      padding: 26px;
-      border-radius: 24px;
-      border: 1.5px solid var(--y2k-ink);
-      border-top: 6px solid var(--y2k-pink);
-      text-align: center;
-      max-width: 370px;
-      width: 100%;
-      box-shadow: 5px 5px 0 rgba(58, 46, 57, 0.2);
-    }
-
-    .pulled-card-container {
-      width: 175px;
-      height: 270px;
-      margin: 14px auto;
-      perspective: 900px;
-    }
-
-    .view-card-container {
-      width: 235px;
-      height: 362px;
-      margin: 14px auto;
-    }
-
-    .auth-form {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-top: 14px;
-    }
-
-    .auth-input {
-      padding: 10px 12px;
-      border: 1.5px solid var(--y2k-ink);
-      background: #fff;
-      color: var(--y2k-ink);
-      border-radius: 10px;
-      font-size: 1.05rem;
-    }
-
-    .auth-input:focus {
-      outline: none;
-      border-color: var(--y2k-pink-hot);
-      background: var(--y2k-pink-soft);
-    }
-
-    .toast-banner {
-      position: fixed;
-      top: 18px;
-      left: 50%;
-      transform: translateX(-50%) translateY(-140%);
-      background: var(--y2k-lemon-soft);
-      color: var(--y2k-ink);
-      border: 1.5px solid var(--y2k-ink);
-      padding: 9px 20px;
-      border-radius: 999px;
-      font-size: 1.08rem;
-      box-shadow: 2.5px 2.5px 0 rgba(58, 46, 57, 0.16);
-      z-index: 300;
-      transition: transform 0.25s ease;
-      pointer-events: none;
-    }
-
-    .toast-banner.show {
-      transform: translateX(-50%) translateY(0);
-    }
-
-    /* Y2K chat-bubble pack stickers: text-first, no cover art */
-    .boutique-three-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-    .foil-envelope, .foil-envelope.mystery-rect-card {
-      --bubble-bg: #dcecf8; position: relative; width: 100%; min-height: 188px;
-      align-items: stretch; text-align: left; gap: 11px; padding: 18px 18px 17px;
-      border: 1.5px solid #9bbbd4; border-radius: 23px 23px 23px 8px;
-      background: var(--bubble-bg); box-shadow: 0 5px 12px rgba(47,75,101,.13);
-      transition: transform .18s ease, box-shadow .18s ease;
-    }
-    .foil-envelope::after { content: ''; position:absolute; left: 17px; bottom:-9px; width:16px; height:16px;
-      background: var(--bubble-bg); border-left:1.5px solid #9bbbd4; border-bottom:1.5px solid #9bbbd4;
-      transform: skewY(-35deg) rotate(-8deg); border-bottom-left-radius:3px; }
-    .foil-envelope:hover { transform: translateY(-3px); box-shadow: 0 8px 16px rgba(47,75,101,.17); }
-    .foil-envelope .envelope-square-frame, .foil-envelope .envelope-rect-frame,
-    .foil-envelope .envelope-pack-image, .foil-envelope .envelope-pack-fallback { display:none !important; }
-    .envelope-title { font-family: var(--font-serif); font-size: 1.65rem; font-weight:400; line-height:1.08; }
-    .envelope-remaining { align-self:flex-start; background:rgba(255,255,255,.66); border:1px solid #9bbbd4; padding:4px 11px; font-family:var(--font-grace); }
-    .envelope-actions-row { justify-content:flex-start; margin-top:auto; }
-    .envelope-actions-row .btn-pill { flex:0 1 auto; }
-    .btn-peek { background:#fff; border-color:#9bbbd4; font-family:var(--font-serif); font-size:1rem; }
-    .foil-envelope:nth-child(3n+2) { --bubble-bg:#e8e3f4; border-color:#b9afd0; }
-    .foil-envelope:nth-child(3n+2)::after { border-color:#b9afd0; }
-    .foil-envelope:nth-child(3n) { --bubble-bg:#f7e7ed; border-color:#d7b2c0; }
-    .foil-envelope:nth-child(3n)::after { border-color:#d7b2c0; }
-    @media (max-width:720px) { .boutique-three-cols { grid-template-columns:1fr; } }
-
-    /* Small custom wing cursor, with standard fallbacks */
-    html, body, body * { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M16 44C12 44 10 39 14 35C18 31 24 29 29 25C35 20 41 13 48 12C53 11 56 16 53 21C51 24 55 25 55 29C55 33 50 35 51 39C52 43 47 46 42 45C37 44 33 48 26 50C19 52 14 48 16 44Z' fill='%23fff' stroke='%233a2e39' stroke-width='3'/%3E%3Cpath d='M22 43C25 40 28 38 31 37' stroke='%233a2e39' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") 16 16, auto; }
-    button, a, [role="button"] { cursor: pointer; }
-
+      transition: stroke 0.25s ease, stroke-dashoffset 0.25s linear;
+    }
+    .timer-ring-progress.is-running { stroke: var(--y2k-pink-hot); }
+    .timer-center-readout { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; pointer-events: none; }
+    .timer-ring-text { font-size: clamp(3.6rem, 6vw, 4.75rem); line-height: 1; font-variant-numeric: tabular-nums; }
+    .timer-status-sub { font-family: var(--font-grace); font-size: 1.25rem; color: var(--y2k-ink-muted); }
+    .timer-action-btns { display: flex; gap: 14px; }
+    .hero-bottom-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; padding-top: 16px; border-top: 1.5px dashed rgba(58, 46, 57, 0.22); width: 100%; max-width: 680px; }
+    .today-mini-pill { display: inline-flex; align-items: center; gap: 10px; background: var(--y2k-lemon-soft); border: 1.5px solid var(--y2k-ink); border-radius: 999px; padding: 5px 16px; }
+
+    .folder-tabs-bar { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 18px; margin-bottom: -2px; position: relative; z-index: 5; }
+    .folder-tab { background: var(--y2k-sky-light); color: var(--y2k-ink-muted); border: 1.5px solid var(--y2k-ink); border-bottom: none; border-radius: 18px 18px 0 0; padding: 9px 22px; font-size: 1.5rem; cursor: pointer; }
+    .folder-tab.active { background: var(--y2k-cream); color: var(--y2k-ink); border-top: 4px solid var(--y2k-pink); padding-bottom: 12px; }
+    .workspace-board { background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 26px; padding: 26px 28px; box-shadow: 4px 4px 0 rgba(58, 46, 57, 0.14); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .album-toolbar { display: flex; flex-direction: column; gap: 14px; padding-bottom: 18px; margin-bottom: 22px; border-bottom: 1.5px dashed rgba(58, 46, 57, 0.22); }
+    .album-search-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+    .album-search-input { flex: 1; min-width: 190px; max-width: 290px; padding: 6px 14px; border-radius: 999px; border: 1.5px solid var(--y2k-ink); background: #fff; font-size: 1.02rem; }
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-pill { background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 999px; padding: 5px 14px; font-size: 1.02rem; cursor: pointer; }
+    .filter-pill.active { background: var(--y2k-pink-banner); }
+    .album-pagination { display: flex; align-items: center; gap: 10px; }
+
+    .ring-binder-spread { background: linear-gradient(135deg, var(--y2k-lemon-soft) 0%, var(--y2k-cream) 50%, var(--y2k-sky-light) 100%); border: 1.5px solid var(--y2k-ink); border-radius: 22px; padding: 24px; }
+    .binder-rings-strip { display: flex; justify-content: space-around; margin-bottom: 18px; }
+    .binder-ring { width: 34px; height: 11px; border-radius: 999px; background: var(--y2k-pink); border: 1.5px solid var(--y2k-ink); }
+    .album-pockets-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    @media (max-width: 720px) { .album-pockets-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+
+    .pocket-sleeve { background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 18px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+    .pocket-sleeve-head { display: flex; justify-content: space-between; align-items: center; }
+    .pocket-sleeve-dots { display: flex; gap: 5px; }
+    .pocket-sleeve-dots span { width: 9px; height: 9px; border-radius: 50%; border: 1.2px solid var(--y2k-ink); background: var(--y2k-pink); }
+    .wing-pin-btn { background: var(--y2k-cream); border: 1.3px solid var(--y2k-ink); border-radius: 999px; padding: 2px 8px; font-family: var(--font-grace); cursor: pointer; }
+    .photocard { width: 100%; aspect-ratio: 55 / 85; border-radius: 13px; overflow: hidden; position: relative; background: var(--y2k-sky-light); border: 1.5px solid var(--y2k-ink); }
+    .photocard img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+    .photocard.locked img.blurred-preview { filter: blur(15px) brightness(0.86); transform: scale(1.16); }
+    .locked-frosted-badge { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+    .lock-tag { font-family: var(--font-grace); background: var(--y2k-lemon-soft); border: 1.5px solid var(--y2k-ink); padding: 1px 11px; border-radius: 999px; }
+    .pocket-caption { display: flex; justify-content: space-between; font-size: 1.05rem; }
+
+    .boutique-header { text-align: center; margin-bottom: 24px; }
+    .boutique-title { font-size: 2.25rem; font-weight: 400; }
+    .boutique-sub { font-family: var(--font-grace); font-size: 1.25rem; color: var(--y2k-ink-muted); }
+    .collection-tag-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
+    .boutique-three-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    @media (max-width: 720px) { .boutique-three-cols { grid-template-columns: 1fr; } }
+    .foil-envelope { --bubble-bg: #dcecf8; display: flex; flex-direction: column; gap: 11px; padding: 18px; border: 1.5px solid #9bbbd4; border-radius: 23px 23px 23px 8px; background: var(--bubble-bg); }
+    .foil-envelope:nth-child(3n+2) { --bubble-bg: #e8e3f4; border-color: #b9afd0; }
+    .foil-envelope:nth-child(3n) { --bubble-bg: #f7e7ed; border-color: #d7b2c0; }
+    .envelope-title { font-size: 1.65rem; }
+    .envelope-remaining { align-self: flex-start; background: rgba(255, 255, 255, 0.7); border: 1px solid #9bbbd4; padding: 4px 11px; border-radius: 999px; font-family: var(--font-grace); }
+    .envelope-actions-row { display: flex; gap: 7px; margin-top: auto; }
+    .btn-peek { background: #fff; border-color: #9bbbd4; }
+
+    .playlist-header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; padding-bottom: 16px; margin-bottom: 20px; border-bottom: 1.5px dashed rgba(58, 46, 57, 0.22); }
+    .playlist-player-card { background: var(--y2k-sky-light); border: 1.5px solid var(--y2k-ink); border-radius: 22px; padding: 18px; margin-bottom: 22px; }
+    .playlist-embed-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; border: 1.5px solid var(--y2k-ink); background: #1a151b; }
+    .playlist-embed-frame iframe { width: 100%; height: 100%; border: 0; }
+    .embed-blocked-banner {
+      display: none; position: absolute; inset: 0; background: rgba(26, 21, 27, 0.92); color: #faf7f5;
+      flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px; text-align: center;
+    }
+    .embed-blocked-banner.show { display: flex; }
+    .playlist-controls-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; }
+    .playlist-now-playing { font-family: var(--font-grace); font-size: 1.25rem; }
+    .playlist-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    @media (max-width: 820px) { .playlist-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 540px) { .playlist-grid { grid-template-columns: 1fr; } }
+    .mv-card { background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 18px; padding: 11px; display: flex; flex-direction: column; gap: 10px; }
+    .mv-card.is-playing { background: var(--y2k-pink-soft); box-shadow: 3px 3px 0 var(--y2k-pink-hot); }
+    .mv-thumb-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; border: 1.5px solid var(--y2k-ink); cursor: pointer; }
+    .mv-thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .mv-index-pill { position: absolute; top: 8px; left: 8px; background: var(--y2k-lemon-soft); border: 1.2px solid var(--y2k-ink); border-radius: 999px; padding: 1px 9px; font-family: var(--font-grace); }
+    .mv-card-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; }
+    .mv-card-actions a { text-decoration: none; }
+
+    .journal-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 22px; }
+    @media (max-width: 760px) { .journal-grid { grid-template-columns: 1fr; } }
+    .journal-stats-col { display: flex; flex-direction: column; gap: 14px; }
+    .journal-stat-card { background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 18px; padding: 18px 20px; }
+    .journal-stat-card.green-tint { background: var(--y2k-lemon-soft); }
+    .journal-stat-card.pink-tint { background: var(--y2k-pink-soft); }
+    .journal-stat-big { font-size: 2.5rem; }
+    .journal-chart-card { background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+    .week-bars-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 12px; align-items: end; background: var(--y2k-sky-light); padding: 18px 14px 12px; border-radius: 16px; border: 1.5px solid var(--y2k-ink); }
+    .day-bar-col { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    .day-bar-track { width: 100%; max-width: 28px; height: 112px; background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 12px; display: flex; align-items: flex-end; padding: 2px; }
+    .day-bar-fill { width: 100%; background: var(--y2k-lemon); border-radius: 8px; min-height: 6px; }
+    .day-bar-col.is-today .day-bar-fill { background: var(--y2k-pink-hot); }
+    .day-bar-label { font-family: var(--font-grace); }
+
+    .bottom-footer { background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 22px; padding: 20px 26px; }
+    .footer-progress-head { display: flex; justify-content: space-between; margin-bottom: 8px; }
+    .footer-progress-track { width: 100%; height: 13px; background: var(--y2k-sky-light); border-radius: 999px; overflow: hidden; border: 1.5px solid var(--y2k-ink); margin-bottom: 16px; }
+    .footer-progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--y2k-pink) 0%, var(--y2k-lemon) 100%); }
+    .footer-links-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-top: 14px; border-top: 1.5px dashed rgba(58, 46, 57, 0.22); }
+    .social-handles { display: flex; flex-wrap: wrap; gap: 14px; }
+    .social-handles a { color: var(--y2k-ink); text-decoration: none; }
+    .credit-chip { background: var(--y2k-pink-soft); border: 1.5px solid var(--y2k-ink); border-radius: 999px; padding: 4px 14px; font-family: var(--font-grace); font-size: 1.08rem; cursor: pointer; }
+    .credit-love-note { display: none; margin-top: 12px; padding: 12px 16px; border-radius: 16px; border: 1.5px dashed var(--y2k-ink); background: var(--y2k-lemon-soft); font-family: var(--font-grace); font-size: 1.15rem; }
+    .credit-love-note.open { display: block; }
+
+    .floating-left { position: fixed; bottom: 18px; left: 18px; z-index: 160; display: flex; flex-direction: column; gap: 8px; }
+    .floating-right { position: fixed; bottom: 18px; right: 18px; z-index: 160; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+    .fab-pill { padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--y2k-ink); background: var(--y2k-cream); cursor: pointer; }
+    .fab-pill.stickers-btn { background: var(--y2k-pink-banner); }
+    .floating-card { display: none; width: min(320px, calc(100vw - 36px)); background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-top: 5px solid var(--y2k-pink); border-radius: 20px; padding: 18px; }
+    .floating-card.open { display: block; }
+    .sticker-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin: 10px 0; }
+    .sticker-emoji-btn { background: var(--y2k-cream); border: 1.5px solid var(--y2k-ink); border-radius: 10px; padding: 6px 0; font-size: 1.25rem; cursor: pointer; }
+    #stickerStage { position: fixed; inset: 0; pointer-events: none; z-index: 130; }
+    .dropped-sticker { position: absolute; pointer-events: auto; cursor: grab; user-select: none; }
+    .dropped-sticker .sticker-emoji { font-size: 2.2rem; }
+    .dropped-sticker .del-sticker { position: absolute; top: -6px; right: -6px; width: 18px; height: 18px; border-radius: 50%; background: var(--y2k-ink); color: #fff; border: none; cursor: pointer; }
+
+    .modal { display: none; position: fixed; inset: 0; background: rgba(58, 46, 57, 0.52); justify-content: center; align-items: center; z-index: 220; padding: 16px; }
+    .modal-content { background: var(--y2k-cream); padding: 26px; border-radius: 24px; border: 1.5px solid var(--y2k-ink); border-top: 6px solid var(--y2k-pink); text-align: center; max-width: 370px; width: 100%; }
+    .modal-content.preview-modal-content { max-width: 780px; width: 94vw; max-height: 88vh; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+    .preview-cards-scroll { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; overflow-y: auto; max-height: 60vh; }
+    .preview-card-item { background: #fff; border: 1.5px solid var(--y2k-ink); border-radius: 14px; padding: 8px; display: flex; flex-direction: column; gap: 7px; }
+    .preview-card-frame { position: relative; width: 100%; aspect-ratio: 55 / 85; border-radius: 10px; overflow: hidden; border: 1.2px solid var(--y2k-ink); }
+    .preview-card-frame img { width: 100%; height: 100%; object-fit: cover; }
+    .pulled-card-container { width: 175px; height: 270px; margin: 14px auto; }
+    .view-card-container { width: 235px; height: 362px; margin: 14px auto; }
+
+    .toast-banner { position: fixed; top: 18px; left: 50%; transform: translateX(-50%) translateY(-140%); background: var(--y2k-lemon-soft); border: 1.5px solid var(--y2k-ink); padding: 9px 20px; border-radius: 999px; z-index: 300; transition: transform 0.25s ease; }
+    .toast-banner.show { transform: translateX(-50%) translateY(0); }
   </style>
 </head>
 <body>
-
   <div class="toast-banner" id="toastBanner"></div>
-
-  <!-- Draggable Public Sticker Layer -->
   <div id="stickerStage"></div>
 
-  <!-- TOP PASTEL PINK SCRAPBOOK RIBBON BANNER -->
   <div class="y2k-top-ribbon" aria-hidden="true">
-    <svg class="y2k-wing-svg" viewBox="0 0 64 36" fill="none">
-      <path d="M58 26C46 28 32 23 22 14C15 8 7 8 4 13C2 17 7 21 14 21C9 23 7 26 10 29C14 32 22 29 27 27C23 30 23 33 27 34C33 35 45 31 58 26Z" fill="#FAF7F5" stroke="#3A2E39" stroke-width="2.2" stroke-linejoin="round"/>
-    </svg>
+    <svg class="y2k-wing-svg" viewBox="0 0 64 36" fill="none"><path d="M58 26C46 28 32 23 22 14C15 8 7 8 4 13C2 17 7 21 14 21C9 23 7 26 10 29C14 32 22 29 27 27C23 30 23 33 27 34C33 35 45 31 58 26Z" fill="#FAF7F5" stroke="#3A2E39" stroke-width="2.2"/></svg>
     <span class="y2k-ribbon-text">Study Deeply • Earn Coins • Collect PondPhuwin</span>
-    <svg class="y2k-wing-svg" style="transform: scaleX(-1);" viewBox="0 0 64 36" fill="none">
-      <path d="M58 26C46 28 32 23 22 14C15 8 7 8 4 13C2 17 7 21 14 21C9 23 7 26 10 29C14 32 22 29 27 27C23 30 23 33 27 34C33 35 45 31 58 26Z" fill="#FAF7F5" stroke="#3A2E39" stroke-width="2.2" stroke-linejoin="round"/>
-    </svg>
+    <svg class="y2k-wing-svg" style="transform: scaleX(-1);" viewBox="0 0 64 36" fill="none"><path d="M58 26C46 28 32 23 22 14C15 8 7 8 4 13C2 17 7 21 14 21C9 23 7 26 10 29C14 32 22 29 27 27C23 30 23 33 27 34C33 35 45 31 58 26Z" fill="#FAF7F5" stroke="#3A2E39" stroke-width="2.2"/></svg>
   </div>
 
-  <!-- 1. TOP UTILITY STRIP -->
   <header class="shell utility-strip">
-    <div class="brand-block">
+    <div>
       <div class="brand-title-row">
         <h1 class="brand-title">PondPhuwin Study &amp; Collector Binder</h1>
-        <svg class="y2k-star-badge" viewBox="0 0 40 40" aria-hidden="true">
-          <polygon points="20,2 25,14 38,14 28,22 32,35 20,27 8,35 12,22 2,14 15,14" fill="#F7EBAD" stroke="#3A2E39" stroke-width="2" stroke-linejoin="round"/>
-        </svg>
+        <svg class="y2k-star-badge" viewBox="0 0 40 40"><polygon points="20,2 25,14 38,14 28,22 32,35 20,27 8,35 12,22 2,14 15,14" fill="#F7EBAD" stroke="#3A2E39" stroke-width="2"/></svg>
       </div>
       <span class="brand-tagline">Focus deeply, earn Coins, and unblur your PondPhuwin album</span>
     </div>
-
     <div class="utility-actions">
-      <div class="coin-pill">
-        <img id="coinIconImg" class="coin-icon-img" alt="Coin" />
-        <span><span id="coinCount">0</span> <span class="coin-word">Coins</span></span>
-      </div>
-
+      <div class="coin-pill"><img id="coinIconImg" class="coin-icon-img" alt="Coin" /><span><span id="coinCount">0</span> <span class="coin-word">Coins</span></span></div>
       <span class="account-chip" id="userEmail">Guest Mode</span>
-      <button type="button" class="btn-pill btn-brown" id="loginBtn">Log In</button>
-      <button type="button" class="btn-pill btn-green" id="signupBtn">Sign Up</button>
     </div>
   </header>
 
-  <!-- 2. HERO FOCUS STAGE -->
-  <section class="shell focus-hero" aria-label="Study Timer Stage">
-    <img
-      class="focus-bg-blur-photo"
-      src="https://i.pinimg.com/736x/f0/b9/90/f0b9903bbce551a2738c4f83ddbf2b88.jpg"
-      alt=""
-      aria-hidden="true"
-    />
-
+  <section class="shell focus-hero">
+    <img class="focus-bg-blur-photo" src="https://i.pinimg.com/736x/f0/b9/90/f0b9903bbce551a2738c4f83ddbf2b88.jpg" alt="" aria-hidden="true" />
     <div class="y2k-window-bar">
-      <div class="y2k-dots-group" aria-hidden="true">
-        <span class="y2k-dot pink"></span>
-        <span class="y2k-dot lemon"></span>
-        <span class="y2k-dot sky"></span>
-      </div>
+      <div class="y2k-dots-group"><span class="y2k-dot pink"></span><span class="y2k-dot lemon"></span><span class="y2k-dot sky"></span></div>
       <span class="y2k-window-label">STUDY_TIMER.EXE</span>
-      <div class="sound-toggle-group" role="group" aria-label="Focus Soundscape">
+      <div class="sound-toggle-group">
         <button type="button" class="sound-chip active" data-sound="off">🔇 Off</button>
         <button type="button" class="sound-chip" data-sound="chime">🎐 Chime</button>
       </div>
     </div>
-
     <div class="preset-row">
       <button type="button" class="preset-chip active" data-minutes="25">25m Focus</button>
       <button type="button" class="preset-chip" data-minutes="30">30m</button>
       <button type="button" class="preset-chip" data-minutes="60">60m</button>
-      <button type="button" class="preset-chip" id="customPresetBtn">Custom</button>
-
-      <div class="custom-inline-box" id="customInlineBox">
-        <input type="number" id="customMinutesInput" class="custom-inline-input" min="1" max="180" value="45" />
-        <button type="button" class="btn-pill btn-green" id="applyCustomBtn" style="padding: 3px 11px; font-size: 0.95rem;">Set</button>
-      </div>
     </div>
-
-    <!-- WISHLIST / CHASE PIN BADGE (PUFFY WHITE ANGEL WING) -->
-    <div class="chase-pin-badge" id="chasePinBadge" role="status" aria-live="polite">
+    <div class="chase-pin-badge" id="chasePinBadge">
       <span id="chasePinWingSlot"></span>
-      <span class="chase-pin-label" id="chasePinLabel">Chasing: —</span>
-      <button type="button" class="chase-pin-unpin" id="chasePinUnpinBtn" title="Unpin Chase Card">×</button>
+      <span id="chasePinLabel">Chasing: —</span>
+      <button type="button" class="chase-pin-unpin" id="chasePinUnpinBtn">×</button>
     </div>
-
-    <div class="timer-ring-wrap" id="timerRingWrap">
+    <div class="timer-ring-wrap">
       <span class="ring-speech-tag">♪ Focus Time</span>
       <svg class="timer-ring-svg" viewBox="0 0 100 100">
         <circle class="timer-ring-bg" cx="50" cy="50" r="42"></circle>
@@ -1854,325 +324,111 @@
         <span class="timer-status-sub" id="timerStatusSub">Ready to focus</span>
       </div>
     </div>
-
     <div class="timer-action-btns">
-      <button type="button" class="btn-pill btn-pink btn-hero-start" id="startBtn">Start</button>
-      <button type="button" class="btn-pill btn-soft btn-hero-reset" id="resetBtn">Reset</button>
+      <button type="button" class="btn-pill btn-pink" id="startBtn">Start</button>
+      <button type="button" class="btn-pill btn-soft" id="resetBtn">Reset</button>
     </div>
-
     <div class="hero-bottom-bar">
-      <div class="today-mini-pill">
-        <span class="today-mini-label" id="todayDateLabel">Today's Focus</span>
-        <span class="today-mini-val" id="todayStudyDisplay">0m</span>
-      </div>
-
-      <span class="focus-caption">+10 Coins every 5 mins studied</span>
-
-      <button type="button" class="btn-pill btn-green" id="quickPullBtn" style="padding: 8px 16px;">
-        🎲 Pull 1 Pack (50 Coins)
-      </button>
+      <div class="today-mini-pill"><span>Today's Focus</span><strong id="todayStudyDisplay">0m</strong></div>
+      <span class="brand-tagline">+10 Coins every 5 mins studied</span>
+      <button type="button" class="btn-pill btn-green" id="quickPullBtn">🎲 Pull 1 Pack (50 Coins)</button>
     </div>
   </section>
 
-  <!-- 3. CENTER WORKSPACE WITH 3 FOLDER-STYLE TABS -->
   <main class="shell">
-    <nav class="folder-tabs-bar" aria-label="Workspace Sections">
+    <nav class="folder-tabs-bar">
       <button type="button" class="folder-tab active" data-tab="album">Collector Album</button>
       <button type="button" class="folder-tab" data-tab="boutique">Pack Boutique</button>
       <button type="button" class="folder-tab" data-tab="journal">Study Journal</button>
+      <button type="button" class="folder-tab" data-tab="playlist">Pondphuwin Playlist</button>
     </nav>
 
     <div class="workspace-board">
-
-      <!-- TAB 1: RING-BOUND COLLECTOR ALBUM SPREAD -->
       <div class="tab-panel active" id="panel-album">
         <div class="album-toolbar">
-          <div class="album-toolbar-top">
-            <div class="filter-pills" id="binderFilters">
-              <!-- Generated dynamically so Special Collections appear automatically -->
-            </div>
-          </div>
-
+          <div class="filter-pills" id="binderFilters"></div>
           <div class="album-search-row">
-            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
-              <input
-                type="search"
-                id="albumSearchInput"
-                class="album-search-input"
-                placeholder="Jump by card # or name (e.g. #3)..."
-                aria-label="Search or jump to card"
-              />
-              <button type="button" class="filter-pill" id="statusFilterBtn" data-status="all">Status: All</button>
-            </div>
-
+            <input type="search" id="albumSearchInput" class="album-search-input" placeholder="Jump by card # or name..." />
             <div class="album-pagination">
-              <button type="button" class="btn-pill btn-soft" id="prevPageBtn" style="padding: 5px 12px;">◀ Prev</button>
+              <button type="button" class="btn-pill btn-soft" id="prevPageBtn">◀ Prev</button>
               <span id="pageIndicator">Page 1 / 1</span>
-              <button type="button" class="btn-pill btn-soft" id="nextPageBtn" style="padding: 5px 12px;">Next ▶</button>
-              <button type="button" class="btn-pill btn-brown" id="toggleSpreadBtn" style="padding: 5px 12px;">Show All</button>
+              <button type="button" class="btn-pill btn-soft" id="nextPageBtn">Next ▶</button>
+              <button type="button" class="btn-pill btn-brown" id="toggleSpreadBtn">Show All</button>
             </div>
           </div>
         </div>
-
         <div class="ring-binder-spread">
-          <div class="binder-rings-strip" aria-hidden="true">
-            <span class="binder-ring"></span>
-            <span class="binder-ring"></span>
-            <span class="binder-ring"></span>
-            <span class="binder-ring"></span>
-            <span class="binder-ring"></span>
-            <span class="binder-ring"></span>
-          </div>
-
+          <div class="binder-rings-strip"><span class="binder-ring"></span><span class="binder-ring"></span><span class="binder-ring"></span><span class="binder-ring"></span><span class="binder-ring"></span><span class="binder-ring"></span></div>
           <div class="album-pockets-grid" id="binderGrid"></div>
         </div>
       </div>
 
-      <!-- TAB 2: PACK BOUTIQUE -->
       <div class="tab-panel" id="panel-boutique">
         <div class="boutique-header">
           <h2 class="boutique-title">PondPhuwin Foil Pack Boutique</h2>
           <p class="boutique-sub">Each pack is 50 Coins • Preview the cards inside before collecting</p>
-          <div class="collection-tag-bar" id="boutiqueCollectionTags">
-            <span class="collection-tag-label">Collection Sets:</span>
-          </div>
+          <div class="collection-tag-bar" id="boutiqueCollectionTags"></div>
         </div>
-
-        <div class="boutique-rows-stack">
-          <div class="boutique-three-cols">
-          <div class="foil-envelope" id="env-riser_con">
-<div class="envelope-title">Riser Con</div>
-            <div class="envelope-remaining" id="rem-riser_con">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="riser_con">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="riser_con">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-starolympics">
-<div class="envelope-title">Starolympics</div>
-            <div class="envelope-remaining" id="rem-starolympics">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="starolympics">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="starolympics">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-lol_26">
-<div class="envelope-title">LOL 26</div>
-            <div class="envelope-remaining" id="rem-lol_26">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="lol_26">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="lol_26">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-moshi_moshi">
-<div class="envelope-title">Moshi Moshi</div>
-            <div class="envelope-remaining" id="rem-moshi_moshi">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="moshi_moshi">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="moshi_moshi">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-happy_fam_bond">
-<div class="envelope-title">Happy Fam Bond</div>
-            <div class="envelope-remaining" id="rem-happy_fam_bond">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="happy_fam_bond">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="happy_fam_bond">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-selfie_random">
-<div class="envelope-title">Selfie Random</div>
-            <div class="envelope-remaining" id="rem-selfie_random">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="selfie_random">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="selfie_random">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-kazz">
-<div class="envelope-title">Kazz</div>
-            <div class="envelope-remaining" id="rem-kazz">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="kazz">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="kazz">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-songkrans">
-<div class="envelope-title">Songkrans</div>
-            <div class="envelope-remaining" id="rem-songkrans">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="songkrans">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="songkrans">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-rendezvous">
-<div class="envelope-title">Rendezvous</div>
-            <div class="envelope-remaining" id="rem-rendezvous">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="rendezvous">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="rendezvous">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-popup_hongkong">
-<div class="envelope-title">POP UP Hongkong</div>
-            <div class="envelope-remaining" id="rem-popup_hongkong">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="popup_hongkong">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="popup_hongkong">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-back_to_school">
-<div class="envelope-title">Back to school</div>
-            <div class="envelope-remaining" id="rem-back_to_school">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="back_to_school">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="back_to_school">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-fanfest_japan">
-<div class="envelope-title">Fanfest Japan</div>
-            <div class="envelope-remaining" id="rem-fanfest_japan">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="fanfest_japan">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="fanfest_japan">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-popup_osaka">
-<div class="envelope-title">POP UP Osaka</div>
-            <div class="envelope-remaining" id="rem-popup_osaka">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="popup_osaka">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="popup_osaka">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-popup_tokyo">
-<div class="envelope-title">POP UP Tokyo</div>
-            <div class="envelope-remaining" id="rem-popup_tokyo">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="popup_tokyo">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="popup_tokyo">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-popup_nagoya">
-<div class="envelope-title">POP UP Nagoya</div>
-            <div class="envelope-remaining" id="rem-popup_nagoya">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="popup_nagoya">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="popup_nagoya">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-popup_fukuoka">
-<div class="envelope-title">POP UP Fukuoka</div>
-            <div class="envelope-remaining" id="rem-popup_fukuoka">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="popup_fukuoka">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="popup_fukuoka">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-too_cute_to_spook">
-<div class="envelope-title">Too Cute To Spook</div>
-            <div class="envelope-remaining" id="rem-too_cute_to_spook">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="too_cute_to_spook">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="too_cute_to_spook">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-space_soul_dyssey">
-<div class="envelope-title">Space Soul-dyssey</div>
-            <div class="envelope-remaining" id="rem-space_soul_dyssey">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="space_soul_dyssey">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="space_soul_dyssey">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-all_eyes_here">
-<div class="envelope-title">All Eyes Here</div>
-            <div class="envelope-remaining" id="rem-all_eyes_here">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="all_eyes_here">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="all_eyes_here">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-heart_shot">
-<div class="envelope-title">Heart Shot</div>
-            <div class="envelope-remaining" id="rem-heart_shot">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="heart_shot">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="heart_shot">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope" id="env-candy_wink">
-<div class="envelope-title">Candy Wink</div>
-            <div class="envelope-remaining" id="rem-candy_wink">0 / 0 left</div>
-            <div class="envelope-actions-row">
-              <button type="button" class="btn-pill btn-soft" data-pack="candy_wink">Tear Open (50)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="candy_wink">Preview</button>
-            </div>
-          </div>
-          <div class="foil-envelope mystery-rect-card" id="env-mystery">
-<div class="envelope-title">Mystery Box</div>
-            <div class="envelope-remaining" id="rem-mystery">0 / 0 left</div>
-            <div class="envelope-actions-row" style="width:auto;">
-              <button type="button" class="btn-pill btn-pink" data-pack="mystery">Tear Open (50 Coins)</button>
-              <button type="button" class="btn-pill btn-peek" data-preview-pack="mystery">Preview Cards</button>
-            </div>
-          </div>
-          </div>
-        </div>
+        <div class="boutique-three-cols" id="boutiqueGrid"></div>
       </div>
 
-      <!-- TAB 3: FULL-WIDTH STUDY JOURNAL -->
       <div class="tab-panel" id="panel-journal">
         <div class="journal-grid">
           <div class="journal-stats-col">
-            <div class="journal-stat-card green-tint">
-              <div class="journal-stat-label">Today's Focus</div>
-              <div class="journal-stat-big" id="journalTodayBig">0m</div>
-            </div>
-
-            <div class="journal-stat-card pink-tint">
-              <div class="journal-stat-label">7-Day Study Total</div>
-              <div class="journal-stat-big" id="weeklyTotalBadge">0m</div>
-            </div>
-
-            <div class="journal-stat-card">
-              <div class="journal-stat-label">Binder Milestone</div>
-              <div class="journal-stat-big" id="journalMilestoneBig">0 / 0</div>
-            </div>
+            <div class="journal-stat-card green-tint"><div>Today's Focus</div><div class="journal-stat-big" id="journalTodayBig">0m</div></div>
+            <div class="journal-stat-card pink-tint"><div>7-Day Study Total</div><div class="journal-stat-big" id="weeklyTotalBadge">0m</div></div>
+            <div class="journal-stat-card"><div>Binder Milestone</div><div class="journal-stat-big" id="journalMilestoneBig">0 / 0</div></div>
           </div>
-
           <div class="journal-chart-card">
-            <div>
-              <h2 style="font-family: var(--font-serif); font-size: 1.95rem; font-weight: 400;">Past 7 Days Focus Log</h2>
-              <p style="font-family: var(--font-grace); font-size: 1.2rem; color: var(--y2k-ink-muted);">
-                Your daily study sessions are tracked automatically in your local timezone
-              </p>
-            </div>
+            <h2 style="font-size:1.95rem;font-weight:400;">Past 7 Days Focus Log</h2>
             <div class="week-bars-grid" id="weekBarsGrid"></div>
-            <div class="journal-backup-bar">
-              <span style="font-family: var(--font-grace); font-size: 1.05rem; color: var(--y2k-ink-muted);">Binder &amp; Study Save File</span>
-              <div style="display:flex; gap:8px; flex-wrap:wrap;">
-                <button type="button" class="btn-pill btn-soft" id="exportSaveBtn" style="padding: 4px 12px; font-size: 0.95rem;">Export JSON</button>
-                <button type="button" class="btn-pill btn-green" id="importSaveBtn" style="padding: 4px 12px; font-size: 0.95rem;">Import JSON</button>
-                <input type="file" id="importSaveFile" accept="application/json,.json" style="display:none;" />
-              </div>
-            </div>
           </div>
         </div>
       </div>
 
+      <div class="tab-panel" id="panel-playlist">
+        <div class="playlist-header">
+          <div>
+            <h2 class="boutique-title" style="text-align:left;">Pondphuwin Playlist</h2>
+            <p class="boutique-sub" style="text-align:left;">33 MVs &amp; OSTs • Click any thumbnail to play here or open on YouTube</p>
+          </div>
+          <span class="envelope-remaining" id="playlistCountBadge">33 tracks</span>
+        </div>
+        <div class="playlist-player-card">
+          <div class="playlist-embed-frame">
+            <iframe
+              id="mvPlayerIframe"
+              title="Pondphuwin MV Player"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+            <div class="embed-blocked-banner" id="embedBlockedBanner">
+              <div style="font-size:1.5rem;">This MV blocks embedded playback (Error 153)</div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+                <a class="btn-pill btn-green" id="embedFallbackLink" href="#" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+                <button type="button" class="btn-pill btn-pink" id="embedSkipBtn">Next MV ▶</button>
+              </div>
+            </div>
+          </div>
+          <div class="playlist-controls-row">
+            <span class="playlist-now-playing" id="mvNowPlaying">Now Playing: PondPhuwin MV #1</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <button type="button" class="btn-pill btn-soft" id="mvPrevBtn">◀ Prev MV</button>
+              <button type="button" class="btn-pill btn-pink" id="mvNextBtn">Next MV ▶</button>
+              <button type="button" class="btn-pill btn-soft" id="mvToggleFallbackBtn">Blocked? Show Link</button>
+              <a class="btn-pill btn-green" id="mvExternalLink" href="#" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="playlist-grid" id="playlistGrid"></div>
+      </div>
     </div>
   </main>
 
-  <!-- 4. BOTTOM FOOTER BAR -->
   <footer class="shell bottom-footer">
-    <div class="footer-progress-head">
-      <span id="binderProgress">Collected: 0 / 0 photocards</span>
-      <span id="binderPercent">0%</span>
-    </div>
-    <div class="footer-progress-track">
-      <div class="footer-progress-fill" id="binderProgressBar"></div>
-    </div>
-
+    <div class="footer-progress-head"><span id="binderProgress">Collected: 0 / 0 photocards</span><span id="binderPercent">0%</span></div>
+    <div class="footer-progress-track"><div class="footer-progress-fill" id="binderProgressBar"></div></div>
     <div class="footer-links-row">
       <div class="social-handles">
         <a href="https://www.instagram.com/pp.n0te" target="_blank" rel="noopener noreferrer">Instagram: @pp.n0te</a>
@@ -2181,1684 +437,436 @@
         <span>•</span>
         <a href="https://www.tiktok.com/@1lyan1a" target="_blank" rel="noopener noreferrer">TikTok: @1lyan1a</a>
       </div>
+      <button type="button" class="credit-chip" id="studilyliChip" aria-expanded="false">✨ Sparked by @studilyli # PPW edition with her blessing</button>
     </div>
+    <div class="credit-love-note" id="studilyliLoveNote">Made with big love for @studilyli (on tiktok) ! The original spark was all her idea—huge thank you to my friend for letting me build a PondPhuwin edition for our PPW fans!</div>
   </footer>
 
-  <!-- 5A. FLOATING HOW-TO-USE GUIDE -->
   <div class="floating-left">
     <div class="floating-card" id="guidePopover">
-      <div class="floating-card-head">
-        <h3>How to Use</h3>
-        <button type="button" id="closeGuideBtn" style="border:none; background:none; font-size:1.2rem; cursor:pointer; color:var(--y2k-ink);">✕</button>
-      </div>
-      <ol>
-        <li><strong>Start Studying:</strong> Pick a preset above the ring and click <em>Start</em>. The timer keeps running even if you switch tabs!</li>
-        <li><strong>Collect Coins:</strong> Earn <strong>10 Coins</strong> for every 5 minutes studied.</li>
-        <li><strong>Peek &amp; Chase:</strong> Open <em>Pack Boutique</em>, click <em>Peek / Preview Cards</em> on any pack, and tap the puffy white wing to pin a card right beside your timer!</li>
-        <li><strong>Decorate:</strong> Click <em>Stickers &amp; Emojis</em> on the right to drop draggable emojis or sticker PNG links anywhere.</li>
-      </ol>
+      <p style="font-family:var(--font-grace);">Study in 5-min blocks for +10 Coins, preview packs to pin a Chase Card, and switch to <strong>Pondphuwin Playlist</strong> for MVs.</p>
     </div>
-
     <button type="button" class="fab-pill" id="toggleGuideBtn">How to Use</button>
   </div>
 
-  <!-- 5B. FLOATING STICKERS & EMOJIS DRAWER -->
   <div class="floating-right">
     <div class="floating-card" id="stickersDrawer">
-      <div class="floating-card-head">
-        <h3>Stickers &amp; Emojis</h3>
-        <button type="button" id="closeStickersBtn" style="border:none; background:none; font-size:1.2rem; cursor:pointer; color:var(--y2k-ink);">✕</button>
-      </div>
-      <p style="font-family: var(--font-grace); font-size:1.05rem; color:var(--y2k-ink-muted);">Tap an emoji or paste a sticker PNG link to drop &amp; drag on your desk:</p>
-
       <div class="sticker-grid" id="stickerPalette"></div>
-
-      <div class="sticker-url-row">
-        <input type="url" id="stickerPngInput" class="sticker-url-input" placeholder="Paste sticker PNG URL..." />
-        <button type="button" class="btn-pill btn-green" id="addStickerPngBtn">Add PNG</button>
-      </div>
-
-      <div style="margin-top:10px; display:flex; justify-content:flex-end;">
-        <button type="button" class="btn-pill btn-soft" id="clearStickersBtn" style="font-size:0.95rem; padding:4px 12px;">Clear Stickers</button>
-      </div>
+      <button type="button" class="btn-pill btn-soft" id="clearStickersBtn" style="font-size:0.9rem;">Clear Stickers</button>
     </div>
-
-    <button type="button" class="fab-pill stickers-btn" id="toggleStickersBtn">🐼 Stickers &amp; Emojis</button>
+    <button type="button" class="fab-pill stickers-btn" id="toggleStickersBtn">🐼 Stickers</button>
   </div>
 
-  <!-- CARD PREVIEW MODAL -->
   <div class="modal" id="previewModal">
     <div class="modal-content preview-modal-content">
-      <div class="preview-modal-head">
-        <div>
-          <h2 id="previewModalTitle" style="font-family:var(--font-serif); font-size:1.95rem; font-weight:400; line-height:1.1;">Pack Preview</h2>
-          <p id="previewModalSub" style="font-family:var(--font-grace); font-size:1.1rem; color:var(--y2k-ink-muted);">Tap the puffy white wing on any locked card to pin it as your Chase Card</p>
-        </div>
-
-        <div class="preview-mode-group">
-          <button type="button" class="filter-pill active" id="previewClearBtn">Clear Preview</button>
-          <button type="button" class="filter-pill" id="previewBlurBtn">Blurred Preview</button>
-          <button type="button" class="btn-pill btn-soft" id="closePreviewModalBtn" style="padding: 4px 12px;">Close</button>
-        </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h2 id="previewModalTitle" style="font-size:1.9rem;font-weight:400;">Pack Preview</h2>
+        <button type="button" class="btn-pill btn-soft" id="closePreviewModalBtn">Close</button>
       </div>
-
       <div class="preview-cards-scroll" id="previewCardsGrid"></div>
     </div>
   </div>
 
-  <!-- ICONIC CARD PULL REVEAL MODAL -->
   <div class="modal" id="pullModal">
     <div class="modal-content">
-      <h2 id="pullModalHeading" style="font-family:var(--font-serif); font-size:2.05rem; font-weight:400;">Photocard Unlocked!</h2>
-      <div class="pulled-card-container">
-        <div class="photocard iconic-reveal-card" id="modalCardSlot"></div>
-      </div>
-      <h3 id="modalCardName" style="font-family:var(--font-grace); font-size:1.3rem; font-weight:400; margin-bottom:14px; color:var(--y2k-ink);">Card Name</h3>
-      <button type="button" class="btn-pill btn-pink" id="closePullModalBtn" style="padding: 9px 22px;">Collect &amp; Save</button>
+      <h2 style="font-size:2rem;font-weight:400;">Photocard Unlocked!</h2>
+      <div class="pulled-card-container"><div class="photocard" id="modalCardSlot"></div></div>
+      <p id="modalCardName" style="font-family:var(--font-grace);font-size:1.3rem;margin-bottom:12px;"></p>
+      <button type="button" class="btn-pill btn-pink" id="closePullModalBtn">Collect &amp; Save</button>
     </div>
   </div>
 
-  <!-- ENLARGED PHOTOCARD VIEWER MODAL -->
   <div class="modal" id="viewModal">
-    <div class="modal-content" style="max-width: 320px;">
-      <h2 id="viewCardName" style="font-family:var(--font-serif); font-size:1.85rem; font-weight:400;">Card Name</h2>
-      <div class="view-card-container">
-        <div class="photocard" id="viewCardSlot" style="width:100%; height:100%;"></div>
-      </div>
-      <button type="button" class="btn-pill btn-brown" id="closeViewModalBtn" style="padding: 8px 20px;">Close</button>
-    </div>
-  </div>
-
-  <!-- EMAIL SIGN-UP / LOG-IN MODAL -->
-  <div class="modal" id="authModal">
-    <div class="modal-content">
-      <h2 id="authModalTitle" style="font-family:var(--font-serif); font-size:2rem; font-weight:400;">Log In</h2>
-      <p style="font-family: var(--font-grace); font-size: 1.1rem; color:var(--y2k-ink-muted); margin-top:4px;">Save your Coins, unlocked cards, chase pin &amp; study streak with your email.</p>
-      <form class="auth-form" id="authForm">
-        <input type="email" id="authEmail" class="auth-input" placeholder="Email address" required />
-        <input type="password" id="authPassword" class="auth-input" placeholder="Password" required />
-        <button type="submit" class="btn-pill btn-pink" id="authSubmitBtn" style="padding: 9px;">Submit</button>
-        <button type="button" class="btn-pill btn-soft" id="closeAuthModalBtn" style="padding: 8px;">Cancel</button>
-      </form>
+    <div class="modal-content" style="max-width:320px;">
+      <h2 id="viewCardName" style="font-size:1.85rem;font-weight:400;"></h2>
+      <div class="view-card-container"><div class="photocard" id="viewCardSlot"></div></div>
+      <button type="button" class="btn-pill btn-brown" id="closeViewModalBtn">Close</button>
     </div>
   </div>
 
   <script>
-    /* ====================================================================
-       0. CUSTOM COIN PNG LINK, PACK IMAGES, COUNTS & WING HELPER
-       ==================================================================== */
-    const COIN_ICON_URL = '';
+    const PONDPHUWIN_PLAYLIST = [
+      'Xlc4NiN3ZKk','e4y-58KJ1pg','iakJ8ODp3a4','PWMQorLzFWc','v5sjabMMcbM','uI5NWSN0wMA','KY7PUmYKr4g','pURfo4ey5y0','EwP8i4pfOHM','YhJgHZs24qQ','LxHuDCUXM6s','NWYYgOXbYHA','SeB0RsCPceI','qLb9ZfWBxIw','RVHUtn8x9y8','oa5nvcdJRcY','vL1xSwP48IU','KO78TDSp_bo','YpVjU4OJ4Ms','B7UejCpvCf8','_ROx1Bj3T0Y','J0-Js0sKQvk','PqxirEcuFTg','-Y9NfUPdlFg','RRD1Rtsj4cE','EZ7AO_G0MkE','K7u_RcLipSc','Nmd1A2QnQBI','Hr2JwNfi4ag','lrzwXAkjL30','p6zhxmrdUNk','E_iHxCqX_vE','Bzx89phzpek'
+    ].map((id, i) => ({ id, url: `https://www.youtube.com/watch?v=${id}&list=PL5eOPPU_Axrvpl3TLLjoyC1kg7aAEIvS1&index=${i + 1}` }));
 
-    const packEnvelopeImages = {
-      riser_con: 'https://i.postimg.cc/FzBnBT8Y/Pond-Riser-The-First-Rise-Photocard.jpg',
-      starolympics: 'https://i.postimg.cc/nhkw8Vyc/Pond.jpg',
-      lol_26: 'https://i.postimg.cc/TY2tVvyC/Pondphuwin.jpg',
-      moshi_moshi: 'https://i.postimg.cc/RZd9PBGs/Pondphuwin.jpg',
-      happy_fam_bond: 'https://i.postimg.cc/sXQrDZzb/Pond.jpg',
-      selfie_random: 'https://i.postimg.cc/3JCHRhMr/Pond-Selfie-Random-Card.jpg',
-      kazz: 'https://i.postimg.cc/d1TbKPRx/Pond.jpg',
-      songkrans: 'https://i.postimg.cc/L8bQ4QsM/PW1-The-Mall-Songkran.jpg',
-      rendezvous: 'https://i.postimg.cc/TY2tVvyC/Pondphuwin.jpg',
-      popup_hongkong: 'https://i.postimg.cc/ncMvVF9x/Pond.jpg',
-      back_to_school: 'https://i.postimg.cc/sggDCxM5/Pond-Back-To-School-Collectible-Random-Card.jpg',
-      fanfest_japan: 'https://i.postimg.cc/ydc7ySGc/Pondphuwin.jpg',
-      popup_osaka: 'https://i.postimg.cc/Pr2TyHS2/Pondphuwin.jpg',
-      popup_tokyo: 'https://i.postimg.cc/155ZfTyF/Pondphuwin.jpg',
-      popup_nagoya: 'https://i.postimg.cc/6pFsbpn8/Pond-Phuwin-Pop-up-Nagoya-Card-Holder.jpg',
-      popup_fukuoka: 'https://i.postimg.cc/63LDQVS3/Pondphuwin.jpg',
-      too_cute_to_spook: 'https://i.postimg.cc/DZrKX3W5/Pondphuwin.jpg',
-      mystery: 'https://i.postimg.cc/DZzSCm70/Pond-Phuwin-(1).jpg',
-      space_soul_dyssey: 'https://i.postimg.cc/X7zjcxz1/01.jpg',
-      all_eyes_here: 'https://i.postimg.cc/3xCWY2R8/Pondphuwin-All-Eyes-Here-Secret-Photocard.jpg',
-      heart_shot: 'https://i.postimg.cc/T3qJyk0j/Heart-Shot-Secret-Card-Pond-Phuwin.jpg',
-      candy_wink: 'https://i.postimg.cc/zXXyS8CJ/image.jpg',
-    };
+    let activeMvIndex = 0;
 
-    const PACK_CARD_COUNTS = {
-      riser_con: 6,
-      starolympics: 8,
-      lol_26: 11,
-      moshi_moshi: 10,
-      happy_fam_bond: 2,
-      selfie_random: 4,
-      kazz: 4,
-      songkrans: 8,
-      rendezvous: 55,
-      popup_hongkong: 4,
-      back_to_school: 4,
-      fanfest_japan: 6,
-      popup_osaka: 3,
-      popup_tokyo: 3,
-      popup_nagoya: 3,
-      popup_fukuoka: 4,
-      too_cute_to_spook: 3,
-      mystery: 8,
-      space_soul_dyssey: 22,
-      all_eyes_here: 4,
-      heart_shot: 4,
-      candy_wink: 3,
-    };
-
-    const packImages = {
-      riser_con: ['https://i.postimg.cc/FzRBpMWj/Phuwin-Riser-The-First-Rise-Photocard.jpg', 'https://i.postimg.cc/FzRBpMWc/Phuwin-Riser-The-First-Rise-Photocard-(1).jpg', 'https://i.postimg.cc/MHTF5CP0/Phuwin-Secret-Card-Riser-The-First-Rise-Photocard.jpg', 'https://i.postimg.cc/90Mnb68d/Pond-riser-concert-the-first-rise-random-card-set-JASP-ER-photocard-scan.jpg', 'https://i.postimg.cc/FzBnBT8Y/Pond-Riser-The-First-Rise-Photocard.jpg', 'https://i.postimg.cc/R0ddYPnS/Riser-concert-the-first-rise-official-t-shirt-postcard-scan-phuwin.jpg'],
-      starolympics: ['https://i.postimg.cc/8zHn8k2p/Phuwin.jpg', 'https://i.postimg.cc/x1RFrjwn/Phuwin-1.jpg', 'https://i.postimg.cc/nhkw8Vyc/Pond.jpg', 'https://i.postimg.cc/Jzqdw7f7/Pond-1.jpg', 'https://i.postimg.cc/nhjMgMjr/GMMTV-Starlympics2025-Card-Phuwin.jpg', 'https://i.postimg.cc/htzh6hzj/GMMTV-Starlympics2025-Card-Phuwin-(1).jpg', 'https://i.postimg.cc/qvhgSghz/GMMTV-Starlympics2025-Card-Pond.jpg', 'https://i.postimg.cc/DwJmHmJm/GMMTV-Starlympics2025-Card-Pond-(1).jpg'],
-      lol_26: ['https://i.postimg.cc/3rFL0xw1/PC-LOL-FANFEST-PHUWIN-ZOOM.jpg', 'https://i.postimg.cc/qBxm6v7Z/Phuwin-Love-out-loud-fan-fest-2026-lol-fan-fest-collectible-random-card-set-GMMTV.jpg', 'https://i.postimg.cc/c1BDtLJm/Phuwin-Love-out-loud-fan-fest-2026-lol-fan-fest-collectible-random-card-set-GMMTV-(1).jpg', 'https://i.postimg.cc/2j7HLS5K/Phuwin-Love-out-loud-fan-fest-2026-lol-fan-fest-collectible-random-card-set-GMMTV-(2).jpg', 'https://i.postimg.cc/3rFL0xwq/Pond-LOL-Fan-Fest-2026-Collectible-Random-Card.jpg', 'https://i.postimg.cc/Y2zXLCSV/Pond-Love-out-loud-fan-fest-2026-lol-fan-fest-collectible-random-card-set-GMMTV.jpg', 'https://i.postimg.cc/7PnBJZLj/Pond-Love-Out-Loud-Heart-Race-Photocard.jpg', 'https://i.postimg.cc/TY2tVvyC/Pondphuwin.jpg', 'https://i.postimg.cc/ZYxfv5q1/Pondphuwin-2.jpg', 'https://i.postimg.cc/y6yf38NM/Pondphuwin-3.jpg', 'https://i.postimg.cc/PrfSWnLK/Pondphuwin-Love-out-loud-LOL-fan-fest-2026-official-photobook-photocard-scan-gmmtv.jpg'],
-      moshi_moshi: ['https://i.postimg.cc/NjDYNcb7/Phuwin-1.jpg', 'https://i.postimg.cc/kgs9jmwc/Phuwin-2.jpg', 'https://i.postimg.cc/SxdqZhV6/Phuwin-3.jpg', 'https://i.postimg.cc/zG75drpw/Phuwin-Tangsakyuen.jpg', 'https://i.postimg.cc/RZd9PBGd/Pond-1.jpg', 'https://i.postimg.cc/4xPZ8gwB/Pond-2.jpg', 'https://i.postimg.cc/y8jBfHnn/Pond-3.jpg', 'https://i.postimg.cc/8z4DySwy/Pond-Naravit.jpg', 'https://i.postimg.cc/RZd9PBGs/Pondphuwin.jpg', 'https://i.postimg.cc/pLCx0Hk1/pondphuwin-Moshi-Moshix-Pond-Phuwin.jpg'],
-      happy_fam_bond: ['https://i.postimg.cc/Ss2hNz45/Phuwin.jpg', 'https://i.postimg.cc/sXQrDZzb/Pond.jpg'],
-      selfie_random: ['https://i.postimg.cc/xTySCQr1/Phuwin.jpg', 'https://i.postimg.cc/KvryzbXv/Phuwin-Selfie-Random-Card.jpg', 'https://i.postimg.cc/J4cWn8wr/Pond.jpg', 'https://i.postimg.cc/3JCHRhMr/Pond-Selfie-Random-Card.jpg'],
-      kazz: ['https://i.postimg.cc/ZRyGhtPs/Phuwin.jpg', 'https://i.postimg.cc/C1f3VTC6/Phuwinn.jpg', 'https://i.postimg.cc/d1TbKPRx/Pond.jpg', 'https://i.postimg.cc/d1TbKPRX/%F0%9D%90%9A-%F0%9D%92%91%F0%9D%92%90%F0%9D%92%8F%F0%9D%92%85%F0%9D%92%8F%F0%9D%92%82%F0%9D%92%93%F0%9D%92%82%F0%9D%92%97%F0%9D%92%8A%F0%9D%92%95-%F0%9D%90%9A.jpg'],
-      songkrans: ['https://i.postimg.cc/y8bp6p8n/P1-The-Mall-Songkran.jpg', 'https://i.postimg.cc/bwBVYVwg/P2-The-Mall-Songkran.jpg', 'https://i.postimg.cc/kgpYMYgT/Phuwin-Songkran-Random-Card.jpg', 'https://i.postimg.cc/YCsD2DCn/Phuwin-Songkran-Random-Card-(1).jpg', 'https://i.postimg.cc/cLbk1kJG/Pond-Songkran-Random-Card.jpg', 'https://i.postimg.cc/XYz1N1YP/Pond-Songkran-Random-Card-(1).jpg', 'https://i.postimg.cc/L8bQ4QsM/PW1-The-Mall-Songkran.jpg', 'https://i.postimg.cc/CxQrMrKg/PW2-The-Mall-Songkran.jpg'],
-      rendezvous: ['https://i.postimg.cc/kGLQWW3V/736a02f88bdff72647996cc0a01209a2.jpg', 'https://i.postimg.cc/Y0T6QQKv/download-(25).jpg', 'https://i.postimg.cc/QCvQccGK/download-(27).jpg', 'https://i.postimg.cc/br4x11cn/download-(28).jpg', 'https://i.postimg.cc/sxbY55dh/download-(29).jpg', 'https://i.postimg.cc/3NzX225p/download-(30).jpg', 'https://i.postimg.cc/hvNLVVWV/Gemini-Generated-Image-2eccd8fe7fddba0c.jpg', 'https://i.postimg.cc/2ygQnnR3/image.jpg', 'https://i.postimg.cc/SQPf0bXB/phuwin.jpg', 'https://i.postimg.cc/gc7H9bwt/phuwin-(1).jpg', 'https://i.postimg.cc/kMHvrPVh/phuwin-(2).jpg', 'https://i.postimg.cc/jq14VYWF/phuwin-(3).jpg', 'https://i.postimg.cc/fWPf4Q3F/Phuwin-(5).jpg', 'https://i.postimg.cc/BZzBWf8h/Phuwin-(scans).jpg', 'https://i.postimg.cc/hvNLVVWT/Phuwin-(scans)-(1).jpg', 'https://i.postimg.cc/yx2m004F/Phuwin-(scans)-(2).jpg', 'https://i.postimg.cc/Xqtf99Sf/Phuwin-(scans)-(3).jpg', 'https://i.postimg.cc/mZnyxWcX/Phuwin-(scans)-(4).jpg', 'https://i.postimg.cc/Xqtf99Sc/Phuwin-(scans)-(5).jpg', 'https://i.postimg.cc/h4Y1FRJ6/Phuwin-Tangsakyuen.jpg', 'https://i.postimg.cc/440QCRKr/Phuwin-Tangsakyuen-(1).jpg', 'https://i.postimg.cc/SQPf0b2p/Phuwintang.jpg', 'https://i.postimg.cc/7PRnvrGq/Pond-(scans).jpg', 'https://i.postimg.cc/KcWDXhkS/Pond-(scans)-(1).jpg', 'https://i.postimg.cc/gc7H9bXb/Pond-(scans)-(2).jpg', 'https://i.postimg.cc/fWPf4QtN/Pond-(scans)-(3).jpg', 'https://i.postimg.cc/Y2PzcBG7/Pond-(scans)-(4).jpg', 'https://i.postimg.cc/9XkY3HRV/Pond-(scans)-(5).jpg', 'https://i.postimg.cc/7PRnvrGY/pond-naravit.jpg', 'https://i.postimg.cc/HWN9G1cp/Pond-naravit-(1).jpg', 'https://i.postimg.cc/dQfjMcks/Pond-naravit-(2).jpg', 'https://i.postimg.cc/mZnyxWzZ/Pond-Naravit-(3).jpg', 'https://i.postimg.cc/jdJQt3Px/Pond-Phuwin-(10).jpg', 'https://i.postimg.cc/Hs74dvXk/Pond-Phuwin-(11).jpg', 'https://i.postimg.cc/dtTmwNr0/Pond-Phuwin-(12).jpg', 'https://i.postimg.cc/sDZ9sH7M/Pond-Phuwin-(13).jpg', 'https://i.postimg.cc/YqmfMDYL/Pond-Phuwin-(15).jpg', 'https://i.postimg.cc/xTbynpMJ/Pond-Phuwin-(16).jpg', 'https://i.postimg.cc/fT0jDqm0/Pond-Phuwin-(18).jpg', 'https://i.postimg.cc/9FqtCgZZ/Pond-Phuwin-(19).jpg', 'https://i.postimg.cc/65GLtbnr/Pond-Phuwin-(21).jpg', 'https://i.postimg.cc/KvgrxpB7/Pond-Phuwin-(22).jpg', 'https://i.postimg.cc/BZzBWfLv/Pond-Phuwin-(4).jpg', 'https://i.postimg.cc/0540g1MQ/Pond-Phuwin-(5).jpg', 'https://i.postimg.cc/66Pfsx2q/Pond-Phuwin-(6).jpg', 'https://i.postimg.cc/ZYQxkzBC/Pond-Phuwin-(7).jpg', 'https://i.postimg.cc/zDQFmYb3/Pond-Phuwin-(8).jpg', 'https://i.postimg.cc/VLbBmZnY/Pond-Phuwin-(9).jpg', 'https://i.postimg.cc/9FqtCgZ1/Pond-Phuwin-Wallpaper.jpg', 'https://i.postimg.cc/QxWkhY1H/pondphuwin-(14).jpg', 'https://i.postimg.cc/3JDCYfmv/pondphuwin-(17).jpg', 'https://i.postimg.cc/GhsJdgGk/pondphuwin-(20).jpg', 'https://i.postimg.cc/28BFr9hG/P%F0%9D%95%A0%F0%9D%95%9F%F0%9D%95%95-P%F0%9D%95%99%F0%9D%95%A6%F0%9D%95%A8%F0%9D%95%9A%F0%9D%95%9F.jpg', 'https://i.postimg.cc/xTbynpMR/%F0%9D%91%83%F0%9D%91%9C%F0%9D%91%9B%F0%9D%91%91-%F0%9D%91%83%F0%9D%91%95%F0%9D%91%A2%F0%9D%91%A4%F0%9D%91%96%F0%9D%91%9B.jpg', 'https://i.postimg.cc/KvgrxpBJ/%F0%9D%91%83%F0%9D%91%9C%F0%9D%91%9B%F0%9D%91%91-%F0%9D%91%83%F0%9D%91%95%F0%9D%91%A2%F0%9D%91%A4%F0%9D%91%96%F0%9D%91%9B-(1).jpg'],
-      popup_hongkong: ['https://i.postimg.cc/Fs1jFrkm/Phuwin.jpg', 'https://i.postimg.cc/154pRmVs/Phuwin-1.jpg', 'https://i.postimg.cc/ncMvVF9x/Pond.jpg', 'https://i.postimg.cc/fTkxWzSM/pond-1.jpg'],
-      back_to_school: ['https://i.postimg.cc/BnnQfbjx/Phuwin-Back-To-School-Collectible-Random-Card.jpg', 'https://i.postimg.cc/BnnQfbj5/Phuwin-Back-To-School-Collectible-Random-Card-(1).jpg', 'https://i.postimg.cc/sggDCxM5/Pond-Back-To-School-Collectible-Random-Card.jpg', 'https://i.postimg.cc/Dwwy30Sr/Pond-Back-To-School-Collectible-Random-Card-(1).jpg'],
-      fanfest_japan: ['https://i.postimg.cc/gJ8GH676/Phuwin.jpg', 'https://i.postimg.cc/bJkq925D/Phuwin-Pop-up-in-Japan-Collectible-Random-Card.jpg', 'https://i.postimg.cc/j5PR4J1L/Pond-Fan-Fest-2026-Live-In-Japan-Photocard.jpg', 'https://i.postimg.cc/k4K7vtHR/Pond-Pop-up-in-Japan-Collectible-Random-Card.jpg', 'https://i.postimg.cc/ydc7ySGc/Pondphuwin.jpg', 'https://i.postimg.cc/xCM93bZH/Pondphuwin-2.jpg'],
-      popup_osaka: ['https://i.postimg.cc/KvJxfb0q/Phuwin.jpg', 'https://i.postimg.cc/FsDNpvTT/Pond.jpg', 'https://i.postimg.cc/Pr2TyHS2/Pondphuwin.jpg'],
-      popup_tokyo: ['https://i.postimg.cc/dttKLXJT/Phuwin.jpg', 'https://i.postimg.cc/TYYXpSTD/Pond.jpg', 'https://i.postimg.cc/155ZfTyF/Pondphuwin.jpg'],
-      popup_nagoya: ['https://i.postimg.cc/9Qs3gQZz/Phuwin.jpg', 'https://i.postimg.cc/RZ2rpZKh/Pond.jpg', 'https://i.postimg.cc/6pFsbpn8/Pond-Phuwin-Pop-up-Nagoya-Card-Holder.jpg'],
-      popup_fukuoka: ['https://i.postimg.cc/Hx4fL0Kn/Phuwin.jpg', 'https://i.postimg.cc/1tZkP7Ww/Pond.jpg', 'https://i.postimg.cc/63LDQVS3/Pondphuwin.jpg', 'https://i.postimg.cc/tTtLgdfg/pondphuwin-(4).jpg'],
-      too_cute_to_spook: ['https://i.postimg.cc/PxWkwnLQ/Phuwin.jpg', 'https://i.postimg.cc/j5Hr7YWX/Pond.jpg', 'https://i.postimg.cc/DZrKX3W5/Pondphuwin.jpg'],
-      mystery: ['https://i.postimg.cc/zBfyd38M/(1).jpg', 'https://i.postimg.cc/DZzSCm7F/Phuwin-(2).jpg', 'https://i.postimg.cc/xCdXsq9Q/Phuwin-(3).jpg', 'https://i.postimg.cc/zBfyd3qq/Pond-(1).jpg', 'https://i.postimg.cc/JnhsTtRM/Pond-(2).jpg', 'https://i.postimg.cc/C1KRvdwK/Pond-(3).jpg', 'https://i.postimg.cc/DZzSCm70/Pond-Phuwin-(1).jpg', 'https://i.postimg.cc/C1KRvdwd/Pond-Phuwin-(2).jpg'],
-      space_soul_dyssey: ['https://i.postimg.cc/X7zjcxz1/01.jpg', 'https://i.postimg.cc/JzH1TJf9/02.jpg', 'https://i.postimg.cc/QdKX61Lr/03.jpg', 'https://i.postimg.cc/0yK8tDgP/04.jpg', 'https://i.postimg.cc/htQSCTFg/05.jpg', 'https://i.postimg.cc/Z5vTfpkJ/06.jpg', 'https://i.postimg.cc/0yK8tDg5/07.jpg', 'https://i.postimg.cc/GmTcMG0T/08.jpg', 'https://i.postimg.cc/pL520zNh/09.jpg', 'https://i.postimg.cc/QdKX61LB/10.jpg', 'https://i.postimg.cc/8C8TxcDp/11.jpg', 'https://i.postimg.cc/7LvqjhDh/12-space-noodle.jpg', 'https://i.postimg.cc/nL8nNrZC/Phuwin-1.jpg', 'https://i.postimg.cc/25pCgym3/Phuwin-2.jpg', 'https://i.postimg.cc/5tcfDy1X/Phuwin-3.jpg', 'https://i.postimg.cc/HLGTFnH7/Phuwin-4.jpg', 'https://i.postimg.cc/vmRGCTMV/Phuwin-5.jpg', 'https://i.postimg.cc/5tcfDy1z/Pond-1.jpg', 'https://i.postimg.cc/jjVRB2KN/Pond-2.jpg', 'https://i.postimg.cc/VNyz2v1n/Pond-3.jpg', 'https://i.postimg.cc/ZqkJXnZr/Pond-4.jpg', 'https://i.postimg.cc/xdr9B8Yv/Pond-5.jpg'],
-      all_eyes_here: ['https://i.postimg.cc/g2qrm3Jp/Phuwin-All-Eyes-Here-Photocard.jpg', 'https://i.postimg.cc/RZQq4wFM/Pond-All-Eyes-Here-Photocard.jpg', 'https://i.postimg.cc/MpbXq1TZ/Pond-All-eyes-here-random-card-set-photocard-scan-GMMTV.jpg', 'https://i.postimg.cc/3xCWY2R8/Pondphuwin-All-Eyes-Here-Secret-Photocard.jpg'],
-      heart_shot: ['https://i.postimg.cc/T3qJyk0j/Heart-Shot-Secret-Card-Pond-Phuwin.jpg', 'https://i.postimg.cc/htb1JCss/phuwin-selfie-heart-shot.jpg', 'https://i.postimg.cc/3xCFyL1B/pond-selfie-heart-shot.jpg', 'https://i.postimg.cc/XNGKKNx5/Heart-Shot-Collectible-Random-Card-Pond.jpg'],
-      candy_wink: ['https://i.postimg.cc/zXXyS8CJ/image.jpg', 'https://i.postimg.cc/PrrCzTWT/Phuwin.jpg', 'https://i.postimg.cc/RVVWQ479/Pond.jpg'],
-    };
-
-    const COLLECTION_SET_TAGS = {
-      'Space Soul-dyssey': Array.from({ length: 17 }, (_, i) => `space_soul_dyssey_${i + 1}`),
-      'Mystery Box': ['mystery_1', 'mystery_2', 'mystery_3', 'mystery_4', 'mystery_5', 'mystery_6', 'mystery_7', 'mystery_8'],
-      'All Eyes Here': Array.from({ length: 4 }, (_, i) => `all_eyes_here_${i + 1}`),
-      'Heart Shot': Array.from({ length: 4 }, (_, i) => `heart_shot_${i + 1}`)
-    };
-
-    const packs = [
-      { key: 'riser_con', name: 'Riser Con', color: 'E5A8BC' },
-      { key: 'starolympics', name: 'Starolympics', color: 'F7EBAD' },
-      { key: 'lol_26', name: 'LOL 26', color: '9EC2B0' },
-      { key: 'moshi_moshi', name: 'Moshi Moshi', color: 'DCEAF6' },
-      { key: 'happy_fam_bond', name: 'Happy Fam Bond', color: 'B6C8DC' },
-      { key: 'selfie_random', name: 'Selfie Random', color: 'E2DAF2' },
-      { key: 'kazz', name: 'Kazz', color: 'F3C6D3' },
-      { key: 'songkrans', name: 'Songkrans', color: 'E5A8BC' },
-      { key: 'rendezvous', name: 'Rendezvous', color: 'F7EBAD' },
-      { key: 'popup_hongkong', name: 'POP UP Hongkong', color: '9EC2B0' },
-      { key: 'back_to_school', name: 'Back to school', color: 'DCEAF6' },
-      { key: 'fanfest_japan', name: 'Fanfest Japan', color: 'B6C8DC' },
-      { key: 'popup_osaka', name: 'POP UP Osaka', color: 'E2DAF2' },
-      { key: 'popup_tokyo', name: 'POP UP Tokyo', color: 'F3C6D3' },
-      { key: 'popup_nagoya', name: 'POP UP Nagoya', color: 'E5A8BC' },
-      { key: 'popup_fukuoka', name: 'POP UP Fukuoka', color: 'F7EBAD' },
-      { key: 'too_cute_to_spook', name: 'Too Cute To Spook', color: '9EC2B0' },
-      { key: 'mystery', name: 'Mystery Box', color: 'DCEAF6' },
-      { key: 'space_soul_dyssey', name: 'Space Soul-dyssey', color: 'B6C8DC' },
-      { key: 'all_eyes_here', name: 'All Eyes Here', color: 'E5A8BC' },
-      { key: 'heart_shot', name: 'Heart Shot', color: 'F7EBAD' },
-      { key: 'candy_wink', name: 'Candy Wink', color: 'E5A8BC' },
-    ];
-
-    function getPuffyWingSvg(size = 20) {
-      return (
-        `<svg class="puffy-wing-icon" width="${size}" height="${size}" viewBox="0 0 64 64" fill="none" aria-hidden="true">` +
-        `<defs><radialGradient id="wingPuffGrad" cx="35%" cy="30%" r="70%">` +
-        `<stop offset="0%" stop-color="#FFFFFF"/>` +
-        `<stop offset="68%" stop-color="#F7F5F8"/>` +
-        `<stop offset="100%" stop-color="#D8D2DE"/>` +
-        `</radialGradient></defs>` +
-        `<path d="M16 44C12 44 10 39 14 35C18 31 24 29 29 25C35 20 41 13 48 12C53 11 56 16 53 21C51 24 55 25 55 29C55 33 50 35 51 39C52 43 47 46 42 45C37 44 33 48 26 50C19 52 14 48 16 44Z" fill="url(#wingPuffGrad)" stroke="#3A2E39" stroke-width="2.6" stroke-linejoin="round"/>` +
-        `<path d="M22 43C25 40 28 38 31 37" stroke="#3A2E39" stroke-width="2.2" stroke-linecap="round"/>` +
-        `</svg>`
-      );
+    function buildEmbedUrl(trackId, autoplay = false) {
+      const originParam = window.location.origin && window.location.origin.startsWith('http')
+        ? `&origin=${encodeURIComponent(window.location.origin)}`
+        : '';
+      return `https://www.youtube.com/embed/${trackId}?autoplay=${autoplay ? 1 : 0}&rel=0&playsinline=1${originParam}`;
     }
 
-    let activeCollectionTag = 'all';
-    let activeMemberFilter = 'all';
-
-    /* ====================================================================
-       3. PACK DEFINITIONS & AUTOMATIC DATABASE BUILDER
-       ==================================================================== */
-    const CARD_MEMBERS = {
-      // Space Soul-dyssey: first 12 are PondPhuwin duo; last 5 are Phuwin solo.
-      ...Object.fromEntries(Array.from({ length: 12 }, (_, i) => [`space_soul_dyssey_${i + 1}`, 'both'])),
-      ...Object.fromEntries(Array.from({ length: 5 }, (_, i) => [`space_soul_dyssey_${i + 13}`, 'phuwin'])),
-      ...Object.fromEntries(Array.from({ length: 5 }, (_, i) => [`space_soul_dyssey_${i + 18}`, 'pond'])),
-      // All Eyes Here: Phuwin, Pond, Pond, then the duo secret card.
-      all_eyes_here_1: 'phuwin', all_eyes_here_2: 'pond', all_eyes_here_3: 'pond', all_eyes_here_4: 'both',
-      // Heart Shot: duo secret, Phuwin selfie, Pond selfie, Pond random card.
-      heart_shot_1: 'both', heart_shot_2: 'phuwin', heart_shot_3: 'pond', heart_shot_4: 'pond',
-      // Candy Wink: duo photo, Phuwin solo, Pond solo.
-      candy_wink_1: 'both', candy_wink_2: 'phuwin', candy_wink_3: 'pond',
-      // Mystery Box: (1).jpg is PondPhuwin duo.
-      mystery_1: 'both', mystery_2: 'phuwin', mystery_3: 'phuwin',
-      mystery_4: 'pond', mystery_5: 'pond', mystery_6: 'pond', mystery_7: 'both', mystery_8: 'both',
-      // Songkrans labels: P = Pond, PW = Phuwin.
-      songkrans_1: 'pond', songkrans_2: 'pond', songkrans_3: 'phuwin', songkrans_4: 'phuwin',
-      songkrans_5: 'pond', songkrans_6: 'pond', songkrans_7: 'phuwin', songkrans_8: 'phuwin',
-      kazz_4: 'pond',
-    };
-
-    const cardsDatabase = [];
-
-    packs.forEach((p) => {
-      const countForPack = Math.max(1, parseInt(PACK_CARD_COUNTS[p.key], 10) || 15);
-      const imgList = packImages[p.key] || [];
-
-      for (let i = 1; i <= countForPack; i++) {
-        const cardId = `${p.key}_${i}`;
-        const rawUrl = imgList[i - 1] ? imgList[i - 1].trim() : '';
-        const cardImg = rawUrl !== ''
-          ? rawUrl
-          : `https://placehold.co/165x255/${p.color}/3A2E39?text=${encodeURIComponent(p.name + ' #' + i)}`;
-
-        const tags = Object.entries(COLLECTION_SET_TAGS)
-          .filter(([, ids]) => ids.includes(cardId))
-          .map(([tagName]) => tagName);
-
-        cardsDatabase.push({
-          id: cardId,
-          name: `${p.name} #${i}`,
-          packName: p.name,
-          pack: p.key,
-          image: cardImg,
-          member: CARD_MEMBERS[cardId] || (() => {
-            const fname = decodeURIComponent(rawUrl.split('/').pop() || '').toLowerCase();
-            const hasPhuwin = /phuwin/.test(fname) || /(^|[^a-z])pw(\d|[-_.]|$)/.test(fname);
-            const hasPond = /pond/.test(fname) || /(^|[^a-z])p(\d|[-_.]|$)/.test(fname);
-            if (hasPhuwin && hasPond) return 'both';
-            if (hasPhuwin) return 'phuwin';
-            if (hasPond) return 'pond';
-            return 'both';
-          })(),
-          tags
-        });
-      }
-    });
-
-    function initPackEnvelopeImages() {
-      document.querySelectorAll('.envelope-pack-image').forEach((img) => {
-        const url = (packEnvelopeImages[img.dataset.packImage] || '').trim();
-        const fallback = img.nextElementSibling;
-
-        if (url) {
-          img.onerror = () => {
-            img.style.display = 'none';
-            if (fallback) fallback.style.display = 'inline';
-          };
-          img.onload = () => {
-            img.style.display = 'block';
-            if (fallback) fallback.style.display = 'none';
-          };
-          img.src = url;
-        } else if (fallback) {
-          fallback.style.display = 'inline';
-        }
-      });
+    function setBlockedBanner(show) {
+      const banner = document.getElementById('embedBlockedBanner');
+      const track = PONDPHUWIN_PLAYLIST[activeMvIndex];
+      document.getElementById('embedFallbackLink').href = track.url;
+      banner.classList.toggle('show', show);
     }
 
-    function renderBoutiqueCollectionTags() {
-      const bar = document.getElementById('boutiqueCollectionTags');
-      if (!bar) return;
-      bar.innerHTML = '<span class="collection-tag-label">Collection Sets:</span>';
-
-      const allTagBtn = document.createElement('button');
-      allTagBtn.type = 'button';
-      allTagBtn.className = `filter-pill ${activeCollectionTag === 'all' ? 'active' : ''}`;
-      allTagBtn.textContent = 'All Sets';
-      allTagBtn.addEventListener('click', () => {
-        activeCollectionTag = 'all';
-        activeMemberFilter = 'all';
-        renderBoutiqueCollectionTags();
-        renderBinderFilterPills();
-        renderBinder();
-      });
-      bar.appendChild(allTagBtn);
-
-      Object.keys(COLLECTION_SET_TAGS).forEach((tagName) => {
-        const ids = COLLECTION_SET_TAGS[tagName];
-        const owned = ids.filter((id) => unlockedCardIds.includes(id)).length;
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = `filter-pill ${activeCollectionTag === tagName ? 'active' : ''}`;
-        btn.textContent = `${tagName} (${owned}/${ids.length})`;
-        btn.addEventListener('click', () => {
-          activeCollectionTag = activeCollectionTag === tagName ? 'all' : tagName;
-          activeBinderFilter = 'all';
-          activeMemberFilter = 'all';
-          currentAlbumPage = 1;
-          renderBoutiqueCollectionTags();
-          renderBinderFilterPills();
-          renderBinder();
-          switchWorkspaceTab('album');
-        });
-        bar.appendChild(btn);
-      });
+    function selectMv(idx, autoplay = true) {
+      activeMvIndex = (idx + PONDPHUWIN_PLAYLIST.length) % PONDPHUWIN_PLAYLIST.length;
+      const track = PONDPHUWIN_PLAYLIST[activeMvIndex];
+      setBlockedBanner(false);
+      document.getElementById('mvPlayerIframe').src = buildEmbedUrl(track.id, autoplay);
+      document.getElementById('mvNowPlaying').textContent = `Now Playing: PondPhuwin MV #${activeMvIndex + 1}`;
+      document.getElementById('mvExternalLink').href = track.url;
+      renderPlaylistGrid();
     }
 
-    function renderBinderFilterPills() {
-      const container = document.getElementById('binderFilters');
-      if (!container) return;
-      container.innerHTML = '';
-
-      const allBtn = document.createElement('button');
-      allBtn.type = 'button';
-      allBtn.className = `filter-pill ${activeBinderFilter === 'all' && activeCollectionTag === 'all' && activeMemberFilter === 'all' ? 'active' : ''}`;
-      allBtn.dataset.filter = 'all';
-      allBtn.textContent = `All (${cardsDatabase.length})`;
-      allBtn.addEventListener('click', () => {
-        activeBinderFilter = 'all';
-        activeCollectionTag = 'all';
-        activeMemberFilter = 'all';
-        currentAlbumPage = 1;
-        renderBoutiqueCollectionTags();
-        renderBinderFilterPills();
-        renderBinder();
-      });
-      container.appendChild(allBtn);
-
-      [
-        { key: 'pond', label: 'POND PC' },
-        { key: 'phuwin', label: 'PHUWIN PC' },
-        { key: 'both', label: 'PONDPHUWIN PC' }
-      ].forEach((member) => {
-        const memberCards = cardsDatabase.filter((c) => c.member === member.key);
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = `filter-pill ${activeMemberFilter === member.key ? 'active' : ''}`;
-        btn.textContent = `${member.label} (${memberCards.length})`;
-        btn.title = `${member.label}: ${memberCards.length} verified cards`;
-        btn.addEventListener('click', () => {
-          activeMemberFilter = activeMemberFilter === member.key ? 'all' : member.key;
-          activeBinderFilter = 'all'; activeCollectionTag = 'all'; currentAlbumPage = 1;
-          renderBoutiqueCollectionTags(); renderBinderFilterPills(); renderBinder();
-        });
-        container.appendChild(btn);
-      });
-
-      packs.forEach((p) => {
-        const totalInPack = cardsDatabase.filter((c) => c.pack === p.key).length;
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = `filter-pill ${activeBinderFilter === p.key ? 'active' : ''}`;
-        btn.dataset.filter = p.key;
-        btn.textContent = `${p.name} (${totalInPack})`;
-        btn.addEventListener('click', () => {
-          activeBinderFilter = p.key;
-          activeCollectionTag = 'all';
-          activeMemberFilter = 'all';
-          currentAlbumPage = 1;
-          renderBoutiqueCollectionTags();
-          renderBinderFilterPills();
-          renderBinder();
-        });
-        container.appendChild(btn);
-      });
-
-
-    }
-
-    /* ====================================================================
-       SAFE STORAGE HELPER
-       ==================================================================== */
-    const memoryFallback = {};
-    function storageGet(key) {
-      try {
-        return window.localStorage.getItem(key);
-      } catch (e) {
-        return Object.prototype.hasOwnProperty.call(memoryFallback, key) ? memoryFallback[key] : null;
-      }
-    }
-
-    function storageSet(key, val) {
-      try {
-        window.localStorage.setItem(key, val);
-      } catch (e) {
-        memoryFallback[key] = val;
-      }
-    }
-
-    function storageRemove(key) {
-      try {
-        window.localStorage.removeItem(key);
-      } catch (e) {
-        delete memoryFallback[key];
-      }
-    }
-
-    /* ====================================================================
-       COIN ICON INITIALIZER & TOAST NOTIFICATION
-       ==================================================================== */
-    const DEFAULT_COIN_SVG =
-      'data:image/svg+xml;utf8,' +
-      encodeURIComponent(
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">' +
-        '<circle cx="32" cy="32" r="29" fill="#F7EBAD" stroke="#3A2E39" stroke-width="3.5"/>' +
-        '<circle cx="32" cy="32" r="21" fill="none" stroke="#C27892" stroke-width="2" stroke-dasharray="4 3"/>' +
-        '<text x="32" y="40" text-anchor="middle" font-size="24" font-family="Georgia, serif" fill="#3A2E39">C</text>' +
-        '</svg>'
-      );
-
-    function initCoinIcon() {
-      const img = document.getElementById('coinIconImg');
-      const customUrl = COIN_ICON_URL.trim();
-      img.onerror = () => {
-        img.src = DEFAULT_COIN_SVG;
-      };
-      img.src = customUrl !== '' ? customUrl : DEFAULT_COIN_SVG;
-    }
-
-    let toastTimeout = null;
-    function showToast(message) {
-      const el = document.getElementById('toastBanner');
-      el.textContent = message;
-      el.classList.add('show');
-      clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => {
-        el.classList.remove('show');
-      }, 3000);
-    }
-
-    /* ====================================================================
-       LIGHTWEIGHT AMBIENT FOCUS SOUNDSCAPE (WEB AUDIO)
-       ==================================================================== */
-    let audioCtx = null;
-    let ambientTimer = null;
-    let activeSoundMode = 'off';
-
-    function ensureAudioContext() {
-      if (!audioCtx) {
-        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-        if (AudioContextClass) {
-          audioCtx = new AudioContextClass();
-        }
-      }
-      if (audioCtx && audioCtx.state === 'suspended') {
-        audioCtx.resume().catch(() => {});
-      }
-      return audioCtx;
-    }
-
-    function playSoftChime() {
-      const ctx = ensureAudioContext();
-      if (!ctx) return;
-      const now = ctx.currentTime;
-      const freqs = [523.25, 659.25, 783.99];
-      const baseFreq = freqs[Math.floor(Math.random() * freqs.length)];
-
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'sine';
-      osc.frequency.setValueAtTime(baseFreq, now);
-
-      gain.gain.setValueAtTime(0.0001, now);
-      gain.gain.exponentialRampToValueAtTime(0.025, now + 0.08);
-      gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.4);
-
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(now);
-      osc.stop(now + 2.5);
-    }
-
-    function playRainDrop() {
-      const ctx = ensureAudioContext();
-      if (!ctx) return;
-      const now = ctx.currentTime;
-      const bufferSize = Math.floor(ctx.sampleRate * 0.14);
-      const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
-      const data = buffer.getChannelData(0);
-      for (let i = 0; i < bufferSize; i++) {
-        data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (bufferSize * 0.35));
-      }
-
-      const noise = ctx.createBufferSource();
-      noise.buffer = buffer;
-
-      const filter = ctx.createBiquadFilter();
-      filter.type = 'bandpass';
-      filter.frequency.setValueAtTime(1400 + Math.random() * 1400, now);
-      filter.Q.setValueAtTime(2.5, now);
-
-      const gain = ctx.createGain();
-      gain.gain.setValueAtTime(0.02, now);
-      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.14);
-
-      noise.connect(filter);
-      filter.connect(gain);
-      gain.connect(ctx.destination);
-      noise.start(now);
-    }
-
-    function stopAmbientSound() {
-      if (ambientTimer) {
-        clearInterval(ambientTimer);
-        ambientTimer = null;
-      }
-    }
-
-    function syncAmbientSound() {
-      stopAmbientSound();
-      if (activeSoundMode === 'off') return;
-
-      if (activeSoundMode === 'chime') {
-        playSoftChime();
-        ambientTimer = setInterval(() => {
-          if (isRunning || !document.hidden) playSoftChime();
-        }, 7500);
-      }
-    }
-
-    function setSoundMode(mode) {
-      activeSoundMode = mode;
-      document.querySelectorAll('.sound-chip[data-sound]').forEach((btn) => {
-        btn.classList.toggle('active', btn.dataset.sound === mode);
-      });
-      if (mode === 'off') {
-        stopAmbientSound();
-        showToast('Focus sound off.');
-      } else {
-        ensureAudioContext();
-        syncAmbientSound();
-        showToast('Gentle chime enabled.');
-      }
-    }
-
-    /* ====================================================================
-       TIMEZONE-AWARE STUDY HISTORY HELPERS
-       ==================================================================== */
-    function getLocalDateKey(dateObj = new Date()) {
-      const year = dateObj.getFullYear();
-      const month = String(dateObj.getMonth() + 1).padStart(2, '0');
-      const day = String(dateObj.getDate()).padStart(2, '0');
-      return `${year}-${month}-${day}`;
-    }
-
-    function formatStudyDuration(totalSeconds) {
-      const totalMins = Math.floor(totalSeconds / 60);
-      if (totalMins < 60) {
-        return `${totalMins}m`;
-      }
-      const hrs = Math.floor(totalMins / 60);
-      const mins = totalMins % 60;
-      return mins > 0 ? `${hrs}h ${mins}m` : `${hrs}h`;
-    }
-
-    /* ====================================================================
-       EMAIL SIGN-UP / LOG-IN & GUEST PERSISTENCE SYSTEM
-       ==================================================================== */
-    let usersDb = {};
-    try {
-      usersDb = JSON.parse(storageGet('ppw_users_db')) || {};
-    } catch (e) {
-      usersDb = {};
-    }
-    let currentUser = storageGet('ppw_current_user') || null;
-    let authMode = 'login';
-
-    let coins = 0;
-    let unlockedCardIds = [];
-    let studyHistory = {};
-    let placedStickers = [];
-    let chaseCardId = null;
-
-    let activeBinderFilter = 'all';
-    let activeStatusFilter = 'all';
-    let albumSearchQuery = '';
-    let currentAlbumPage = 1;
-    let showAllPockets = false;
-    const POCKETS_PER_PAGE = 9;
-
-    function initUserSession() {
-      const emailElem = document.getElementById('userEmail');
-      const loginBtn = document.getElementById('loginBtn');
-      const signupBtn = document.getElementById('signupBtn');
-
-      if (currentUser && usersDb[currentUser]) {
-        emailElem.textContent = `✉️ ${currentUser}`;
-        loginBtn.textContent = 'Log Out';
-        loginBtn.className = 'btn-pill btn-soft';
-        loginBtn.onclick = logoutUser;
-        signupBtn.style.display = 'none';
-
-        coins = usersDb[currentUser].coins || 0;
-        unlockedCardIds = usersDb[currentUser].unlockedCardIds || [];
-        studyHistory = usersDb[currentUser].studyHistory || {};
-        placedStickers = usersDb[currentUser].placedStickers || [];
-        chaseCardId = usersDb[currentUser].chaseCardId || null;
-      } else {
-        currentUser = null;
-        emailElem.textContent = 'Guest Mode';
-        loginBtn.textContent = 'Log In';
-        loginBtn.className = 'btn-pill btn-brown';
-        loginBtn.onclick = () => openAuthModal('login');
-        signupBtn.style.display = 'inline-block';
-
-        coins = parseInt(storageGet('ppw_guest_coins'), 10) || 0;
-        chaseCardId = storageGet('ppw_guest_chase_card') || null;
-        try {
-          unlockedCardIds = JSON.parse(storageGet('ppw_guest_cards')) || [];
-          studyHistory = JSON.parse(storageGet('ppw_guest_study_history')) || {};
-          placedStickers = JSON.parse(storageGet('ppw_guest_stickers')) || [];
-        } catch (e) {
-          unlockedCardIds = [];
-          studyHistory = {};
-          placedStickers = [];
-        }
-      }
-
-      if (chaseCardId && !cardsDatabase.some((c) => c.id === chaseCardId)) {
-        chaseCardId = null;
-      }
-
-      updateCoinDisplay(false);
-      updateChasePinUI();
-      renderBoutiqueCollectionTags();
-      renderBinderFilterPills();
-      renderBinder();
-      renderStudyTracker();
-      renderStickers();
-      updateBoutiqueCounts();
-    }
-
-    function saveUserData() {
-      if (currentUser && usersDb[currentUser]) {
-        usersDb[currentUser].coins = coins;
-        usersDb[currentUser].unlockedCardIds = unlockedCardIds;
-        usersDb[currentUser].studyHistory = studyHistory;
-        usersDb[currentUser].placedStickers = placedStickers;
-        usersDb[currentUser].chaseCardId = chaseCardId;
-        storageSet('ppw_users_db', JSON.stringify(usersDb));
-      } else {
-        storageSet('ppw_guest_coins', String(coins));
-        storageSet('ppw_guest_cards', JSON.stringify(unlockedCardIds));
-        storageSet('ppw_guest_study_history', JSON.stringify(studyHistory));
-        storageSet('ppw_guest_stickers', JSON.stringify(placedStickers));
-        if (chaseCardId) {
-          storageSet('ppw_guest_chase_card', chaseCardId);
-        } else {
-          storageRemove('ppw_guest_chase_card');
-        }
-      }
-    }
-
-    /* ====================================================================
-       WISHLIST / CHASE PIN LOGIC (PUFFY WHITE ANGEL WING)
-       ==================================================================== */
-    function toggleChasePin(cardId) {
-      const card = cardsDatabase.find((c) => c.id === cardId);
-      if (!card) return;
-
-      if (unlockedCardIds.includes(cardId)) {
-        showToast(`You already collected ${card.name}!`);
-        return;
-      }
-
-      if (chaseCardId === cardId) {
-        chaseCardId = null;
-        showToast(`Unpinned ${card.name} from Chase Pin.`);
-      } else {
-        chaseCardId = cardId;
-        showToast(`Chasing ${card.name}! Stay focused!`);
-      }
-
-      saveUserData();
-      updateChasePinUI();
-      renderBinder();
-      if (currentPreviewPackKey) {
-        renderPreviewModalCards(currentPreviewPackKey);
-      }
-    }
-
-    function updateChasePinUI() {
-      const badge = document.getElementById('chasePinBadge');
-      const label = document.getElementById('chasePinLabel');
-      const wingSlot = document.getElementById('chasePinWingSlot');
-      if (!badge || !label || !wingSlot) return;
-
-      if (!chaseCardId) {
-        badge.classList.remove('active');
-        return;
-      }
-
-      const card = cardsDatabase.find((c) => c.id === chaseCardId);
-      if (!card || unlockedCardIds.includes(chaseCardId)) {
-        chaseCardId = null;
-        badge.classList.remove('active');
-        return;
-      }
-
-      wingSlot.innerHTML = getPuffyWingSvg(22);
-      label.textContent = `Chasing: ${card.name}`;
-      badge.classList.add('active');
-    }
-
-    function exportSaveJson() {
-      const payload = {
-        exportedAt: new Date().toISOString(),
-        profile: currentUser || 'guest',
-        coins,
-        unlockedCardIds,
-        studyHistory,
-        placedStickers,
-        chaseCardId
-      };
-      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `pondphuwin-binder-${getLocalDateKey()}.json`;
-      a.click();
-      URL.revokeObjectURL(url);
-      showToast('Binder backup exported!');
-    }
-
-    function importSaveJsonFile(file) {
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        try {
-          const parsed = JSON.parse(String(e.target.result || '{}'));
-          if (typeof parsed.coins === 'number') coins = Math.max(0, Math.floor(parsed.coins));
-          if (Array.isArray(parsed.unlockedCardIds)) {
-            const validIds = new Set(cardsDatabase.map((c) => c.id));
-            unlockedCardIds = parsed.unlockedCardIds.filter((id) => validIds.has(id));
-          }
-          if (parsed.studyHistory && typeof parsed.studyHistory === 'object') {
-            studyHistory = parsed.studyHistory;
-          }
-          if (Array.isArray(parsed.placedStickers)) {
-            placedStickers = parsed.placedStickers;
-          }
-          if (typeof parsed.chaseCardId === 'string' && cardsDatabase.some((c) => c.id === parsed.chaseCardId)) {
-            chaseCardId = parsed.chaseCardId;
-          } else {
-            chaseCardId = null;
-          }
-          saveUserData();
-          updateCoinDisplay(false);
-          updateChasePinUI();
-          renderBinder();
-          renderStudyTracker();
-          renderStickers();
-          updateBoutiqueCounts();
-          showToast('Binder backup restored!');
-        } catch (err) {
-          showToast('Could not read backup file.');
-        }
-      };
-      reader.readAsText(file);
-    }
-
-    function openAuthModal(mode) {
-      authMode = mode;
-      document.getElementById('authModalTitle').textContent = mode === 'signup' ? 'Sign Up with Email' : 'Log In';
-      document.getElementById('authEmail').value = '';
-      document.getElementById('authPassword').value = '';
-      document.getElementById('authModal').style.display = 'flex';
-    }
-
-    function closeAuthModal() {
-      document.getElementById('authModal').style.display = 'none';
-    }
-
-    function handleAuthSubmit(e) {
-      e.preventDefault();
-      const email = document.getElementById('authEmail').value.trim().toLowerCase();
-      const password = document.getElementById('authPassword').value.trim();
-
-      if (!email || !password) {
-        showToast('Please enter both your email and password.');
-        return;
-      }
-
-      if (authMode === 'signup') {
-        if (usersDb[email]) {
-          showToast('Email already registered! Please log in instead.');
-          return;
-        }
-        usersDb[email] = {
-          password,
-          coins: coins,
-          unlockedCardIds: [...unlockedCardIds],
-          studyHistory: { ...studyHistory },
-          placedStickers: [...placedStickers],
-          chaseCardId
-        };
-        storageSet('ppw_users_db', JSON.stringify(usersDb));
-        currentUser = email;
-        storageSet('ppw_current_user', currentUser);
-        showToast(`Account created! Welcome, ${email}`);
-      } else {
-        if (!usersDb[email] || usersDb[email].password !== password) {
-          showToast('Invalid email or password.');
-          return;
-        }
-        currentUser = email;
-        storageSet('ppw_current_user', currentUser);
-        showToast(`Welcome back, ${email}!`);
-      }
-
-      closeAuthModal();
-      initUserSession();
-    }
-
-    function logoutUser() {
-      storageRemove('ppw_current_user');
-      currentUser = null;
-      showToast('Logged out! Switched to Guest Mode.');
-      initUserSession();
-    }
-
-    /* ====================================================================
-       STUDY TRACKER RENDERER
-       ==================================================================== */
-    function renderStudyTracker() {
-      const now = new Date();
-      const todayKey = getLocalDateKey(now);
-      const todaySeconds = studyHistory[todayKey] || 0;
-      const formattedToday = formatStudyDuration(todaySeconds);
-
-      const formattedTodayDate = now.toLocaleDateString(undefined, {
-        weekday: 'short',
-        month: 'short',
-        day: 'numeric'
-      });
-
-      document.getElementById('todayDateLabel').textContent = `Today • ${formattedTodayDate}`;
-      document.getElementById('todayStudyDisplay').textContent = formattedToday;
-      const journalTodayBig = document.getElementById('journalTodayBig');
-      if (journalTodayBig) journalTodayBig.textContent = formattedToday;
-
-      const days = [];
-      let maxSeconds = 1800;
-      let weeklyTotalSeconds = 0;
-
-      for (let i = 6; i >= 0; i--) {
-        const d = new Date(now);
-        d.setDate(now.getDate() - i);
-        const key = getLocalDateKey(d);
-        const secs = studyHistory[key] || 0;
-        weeklyTotalSeconds += secs;
-        if (secs > maxSeconds) maxSeconds = secs;
-
-        days.push({
-          key,
-          secs,
-          dayName: i === 0 ? 'Today' : d.toLocaleDateString(undefined, { weekday: 'short' }),
-          isToday: i === 0
-        });
-      }
-
-      const weeklyTotalBadge = document.getElementById('weeklyTotalBadge');
-      if (weeklyTotalBadge) weeklyTotalBadge.textContent = formatStudyDuration(weeklyTotalSeconds);
-
-      const journalMilestoneBig = document.getElementById('journalMilestoneBig');
-      if (journalMilestoneBig) {
-        journalMilestoneBig.textContent = `${unlockedCardIds.length} / ${cardsDatabase.length}`;
-      }
-
-      const grid = document.getElementById('weekBarsGrid');
-      if (!grid) return;
+    function renderPlaylistGrid() {
+      const grid = document.getElementById('playlistGrid');
       grid.innerHTML = '';
-
-      days.forEach((item) => {
-        const pct = item.secs > 0 ? Math.max(10, Math.min(100, Math.round((item.secs / maxSeconds) * 100))) : 6;
-        const timeLabel = item.secs >= 60 ? formatStudyDuration(item.secs) : (item.secs > 0 ? '<1m' : '-');
-
-        const col = document.createElement('div');
-        col.className = `day-bar-col ${item.isToday ? 'is-today' : ''}`;
-        col.title = `${item.key}: ${formatStudyDuration(item.secs)}`;
-        col.innerHTML = `
-          <div class="day-bar-time">${timeLabel}</div>
-          <div class="day-bar-track">
-            <div class="day-bar-fill" style="height: ${pct}%;"></div>
+      PONDPHUWIN_PLAYLIST.forEach((track, idx) => {
+        const card = document.createElement('div');
+        card.className = `mv-card ${idx === activeMvIndex ? 'is-playing' : ''}`;
+        card.innerHTML = `
+          <div class="mv-thumb-wrap">
+            <img src="https://i.ytimg.com/vi/${track.id}/hqdefault.jpg" alt="PondPhuwin MV #${idx + 1}" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/${track.id}/mqdefault.jpg'">
+            <span class="mv-index-pill">#${idx + 1}</span>
           </div>
-          <div class="day-bar-label">${item.dayName}</div>
-        `;
-        grid.appendChild(col);
+          <div style="font-size:1.2rem;">PondPhuwin MV #${idx + 1}</div>
+          <div class="mv-card-actions">
+            <button type="button" class="btn-pill btn-pink play-btn">${idx === activeMvIndex ? 'Playing' : 'Play Here'}</button>
+            <a class="btn-pill btn-soft" href="${track.url}" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+          </div>`;
+        card.querySelector('.mv-thumb-wrap').onclick = () => selectMv(idx, true);
+        card.querySelector('.play-btn').onclick = () => selectMv(idx, true);
+        grid.appendChild(card);
       });
     }
 
-    /* ====================================================================
-       BACKGROUND-SAFE TIMESTAMP TIMER + LARGE HERO RING PROGRESS
-       ==================================================================== */
-    const RING_CIRCUMFERENCE = 2 * Math.PI * 42;
-    let timerInterval = null;
-    let totalTimerSeconds = 1500;
-    let secondsLeft = 1500;
-    let endTime = null;
-    let isRunning = false;
-    let previousElapsedIntervals = 0;
-    let previousTrackedElapsed = 0;
+    const PACK_CARD_COUNTS = { riser_con:6, starolympics:8, lol_26:11, moshi_moshi:10, happy_fam_bond:2, selfie_random:4, kazz:4, songkrans:8, rendezvous:55, popup_hongkong:4, back_to_school:4, fanfest_japan:6, popup_osaka:3, popup_tokyo:3, popup_nagoya:3, popup_fukuoka:4, too_cute_to_spook:3, mystery:8, space_soul_dyssey:22, all_eyes_here:4, heart_shot:4, candy_wink:3 };
+    const packs = Object.entries(PACK_CARD_COUNTS).map(([key, count]) => ({ key, count, name: key.replace(/_/g, ' ').replace(/\b\w/g, m => m.toUpperCase()) }));
+    const cardsDatabase = packs.flatMap(p => Array.from({ length: p.count }, (_, i) => ({
+      id: `${p.key}_${i + 1}`, pack: p.key, packName: p.name, name: `${p.name} #${i + 1}`,
+      image: `https://placehold.co/165x255/E5A8BC/3A2E39?text=${encodeURIComponent(p.name + ' #' + (i + 1))}`
+    })));
 
-    function formatTime(sec) {
-      const safeSec = Math.max(0, sec);
-      const m = Math.floor(safeSec / 60).toString().padStart(2, '0');
-      const s = (safeSec % 60).toString().padStart(2, '0');
-      return `${m}:${s}`;
+    let coins = 0, unlockedCardIds = [], chaseCardId = null, studyHistory = {}, placedStickers = [];
+    let presetMinutes = 25, durationSec = 1500, secLeft = 1500, running = false, endAt = null, trackedSec = 0, awardedBlocks = 0;
+    let soundMode = 'off', activeFilter = 'all', page = 1, showAll = false, searchQ = '';
+    const PAGE_SIZE = 9;
+    const RING_C = 2 * Math.PI * 42;
+    const todayKey = () => new Date().toISOString().slice(0, 10);
+
+    function showToast(msg) {
+      const el = document.getElementById('toastBanner');
+      el.textContent = msg; el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 2800);
     }
 
-    function updateCoinDisplay(save = true) {
-      const coinEl = document.getElementById('coinCount');
-      if (coinEl) coinEl.textContent = String(coins);
-      if (save) saveUserData();
+    function playChime() {
+      if (soundMode !== 'chime') return;
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(880, ctx.currentTime);
+        gain.gain.setValueAtTime(0.08, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.7);
+        osc.connect(gain); gain.connect(ctx.destination);
+        osc.start(); osc.stop(ctx.currentTime + 0.72);
+      } catch {}
     }
 
-    function updateTimerVisuals() {
-      const timerEl = document.getElementById('timer');
-      if (timerEl) timerEl.textContent = formatTime(secondsLeft);
+    function save() {
+      localStorage.setItem('ppw_v3', JSON.stringify({
+        coins, unlockedCardIds, chaseCardId, studyHistory, placedStickers,
+        timer: { presetMinutes, durationSec, secLeft, running, endAt, trackedSec, awardedBlocks }
+      }));
+    }
 
-      const ratio = totalTimerSeconds > 0 ? secondsLeft / totalTimerSeconds : 1;
-      const offset = RING_CIRCUMFERENCE * (1 - ratio);
-      const ringEl = document.getElementById('timerRingProgress');
-      const wrapEl = document.getElementById('timerRingWrap');
-      const statusSubEl = document.getElementById('timerStatusSub');
+    function load() {
+      try {
+        const d = JSON.parse(localStorage.getItem('ppw_v3') || localStorage.getItem('ppw_v2') || '{}');
+        coins = d.coins || 0;
+        unlockedCardIds = d.unlockedCardIds || [];
+        chaseCardId = d.chaseCardId || null;
+        studyHistory = d.studyHistory || {};
+        placedStickers = d.placedStickers || [];
+        if (d.timer) {
+          presetMinutes = d.timer.presetMinutes || 25;
+          durationSec = d.timer.durationSec || presetMinutes * 60;
+          secLeft = typeof d.timer.secLeft === 'number' ? d.timer.secLeft : durationSec;
+          running = Boolean(d.timer.running);
+          endAt = d.timer.endAt || null;
+          trackedSec = d.timer.trackedSec || 0;
+          awardedBlocks = d.timer.awardedBlocks || 0;
+        }
+      } catch {}
+    }
 
-      if (ringEl) {
-        ringEl.style.strokeDashoffset = String(offset);
-        ringEl.style.stroke = isRunning ? 'var(--y2k-pink-hot)' : 'var(--y2k-lemon-deep)';
+    function reconcileTimer(fromBackground = false) {
+      if (!running || !endAt) return;
+      const now = Date.now();
+      const remaining = Math.max(0, Math.ceil((endAt - now) / 1000));
+      const elapsed = Math.min(durationSec, Math.max(0, durationSec - remaining));
+
+      if (elapsed > trackedSec) {
+        const delta = elapsed - trackedSec;
+        studyHistory[todayKey()] = (studyHistory[todayKey()] || 0) + delta;
+        trackedSec = elapsed;
       }
 
-      if (wrapEl) {
-        wrapEl.classList.toggle('is-running', isRunning);
+      const blocks = Math.floor(elapsed / 300);
+      if (blocks > awardedBlocks) {
+        const earned = (blocks - awardedBlocks) * 10;
+        coins += earned;
+        awardedBlocks = blocks;
+        showToast(`+${earned} Coins earned while focusing!`);
       }
 
-      if (statusSubEl) {
-        if (isRunning) {
-          statusSubEl.textContent = 'Focusing now...';
-        } else if (secondsLeft < totalTimerSeconds && secondsLeft > 0) {
-          statusSubEl.textContent = 'Paused';
-        } else {
-          statusSubEl.textContent = 'Ready to focus';
+      secLeft = remaining;
+
+      if (now >= endAt) {
+        running = false;
+        endAt = null;
+        secLeft = durationSec;
+        trackedSec = 0;
+        awardedBlocks = 0;
+        playChime();
+        showToast('Focus session complete!');
+        if (fromBackground && 'Notification' in window && Notification.permission === 'granted') {
+          new Notification('PondPhuwin Study Timer', { body: 'Your focus session finished!' });
         }
       }
+      save();
     }
 
-    function setActivePresetBtn(btnElement) {
-      document.querySelectorAll('.preset-chip').forEach((b) => b.classList.remove('active'));
-      if (btnElement) btnElement.classList.add('active');
+    function drawTimer() {
+      const m = Math.floor(secLeft / 60);
+      const s = secLeft % 60;
+      document.getElementById('timer').textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+      const progressEl = document.getElementById('timerRingProgress');
+      const ratio = durationSec > 0 ? secLeft / durationSec : 1;
+      progressEl.style.strokeDashoffset = String(RING_C * (1 - ratio));
+      progressEl.classList.toggle('is-running', running);
+      document.getElementById('timerStatusSub').textContent = running ? 'Focusing...' : 'Ready to focus';
+      document.getElementById('startBtn').textContent = running ? 'Pause' : (secLeft < durationSec ? 'Resume' : 'Start');
+      document.querySelectorAll('.preset-chip').forEach(c => c.classList.toggle('active', Number(c.dataset.minutes) === presetMinutes));
     }
 
-    function setTimerPreset(minutes, btnElement) {
-      if (isRunning) resetTimer();
-      totalTimerSeconds = minutes * 60;
-      secondsLeft = totalTimerSeconds;
-      previousElapsedIntervals = 0;
-      previousTrackedElapsed = 0;
-      updateTimerVisuals();
-      setActivePresetBtn(btnElement);
+    function renderBoutique() {
+      const grid = document.getElementById('boutiqueGrid');
+      grid.innerHTML = '';
+      packs.forEach(p => {
+        const left = cardsDatabase.filter(c => c.pack === p.key && !unlockedCardIds.includes(c.id)).length;
+        const el = document.createElement('div');
+        el.className = 'foil-envelope';
+        el.innerHTML = `<div class="envelope-title">${p.name}</div><div class="envelope-remaining">${left} / ${p.count} left</div><div class="envelope-actions-row"><button type="button" class="btn-pill btn-soft tear">Tear Open (50)</button><button type="button" class="btn-pill btn-peek peek">Preview</button></div>`;
+        el.querySelector('.tear').onclick = () => pullPack(p.key);
+        el.querySelector('.peek').onclick = () => openPreview(p.key);
+        grid.appendChild(el);
+      });
     }
 
-    function syncTimerProgress() {
-      if (!isRunning || !endTime) return;
-
-      const remaining = Math.ceil((endTime - Date.now()) / 1000);
-      secondsLeft = Math.max(0, remaining);
-      updateTimerVisuals();
-
-      const elapsed = totalTimerSeconds - secondsLeft;
-      const deltaSeconds = elapsed - previousTrackedElapsed;
-      if (deltaSeconds > 0) {
-        const todayKey = getLocalDateKey(new Date());
-        studyHistory[todayKey] = (studyHistory[todayKey] || 0) + deltaSeconds;
-        previousTrackedElapsed = elapsed;
-        renderStudyTracker();
-      }
-
-      const currentIntervals = Math.floor(elapsed / 300);
-      if (currentIntervals > previousElapsedIntervals) {
-        const intervalsEarned = currentIntervals - previousElapsedIntervals;
-        coins += intervalsEarned * 10;
-        updateCoinDisplay();
-        previousElapsedIntervals = currentIntervals;
-        showToast(`+${intervalsEarned * 10} Coins earned for studying!`);
-      } else if (deltaSeconds > 0 && elapsed % 15 === 0) {
-        saveUserData();
-      }
-
-      if (secondsLeft <= 0) {
-        clearInterval(timerInterval);
-        isRunning = false;
-        endTime = null;
-        saveUserData();
-        showToast('Study session complete! Coins added!');
-        resetTimer();
-      }
-    }
-
-    function toggleTimer() {
-      if (isRunning) {
-        syncTimerProgress();
-        saveUserData();
-        clearInterval(timerInterval);
-        document.getElementById('startBtn').textContent = 'Resume';
-        isRunning = false;
-        endTime = null;
-        updateTimerVisuals();
-      } else {
-        isRunning = true;
-        document.getElementById('startBtn').textContent = 'Pause';
-        endTime = Date.now() + secondsLeft * 1000;
-        updateTimerVisuals();
-        timerInterval = setInterval(syncTimerProgress, 500);
-      }
-    }
-
-    function resetTimer() {
-      clearInterval(timerInterval);
-      isRunning = false;
-      endTime = null;
-      secondsLeft = totalTimerSeconds;
-      previousElapsedIntervals = 0;
-      previousTrackedElapsed = 0;
-      document.getElementById('startBtn').textContent = 'Start';
-      updateTimerVisuals();
-    }
-
-    document.addEventListener('visibilitychange', () => {
-      if (!document.hidden && isRunning) {
-        syncTimerProgress();
-      }
-    });
-
-    /* ====================================================================
-       CARD PREVIEW MODAL (CLEAR / BLURRED + PUFFY WING CHASE PIN)
-       ==================================================================== */
-    let currentPreviewPackKey = null;
-    let previewBlurMode = false;
-
-    function openPreviewModal(packKey) {
-      const packObj = packs.find((p) => p.key === packKey);
-      currentPreviewPackKey = packKey;
-      previewBlurMode = false;
-
-      document.getElementById('previewModalTitle').textContent = `${packObj ? packObj.name : 'Pack'} Preview`;
-      document.getElementById('previewClearBtn').classList.add('active');
-      document.getElementById('previewBlurBtn').classList.remove('active');
-
-      renderPreviewModalCards(packKey);
+    function openPreview(packKey) {
+      document.getElementById('previewModalTitle').textContent = `${packKey} Preview`;
+      const grid = document.getElementById('previewCardsGrid');
+      grid.innerHTML = '';
+      cardsDatabase.filter(c => c.pack === packKey).forEach(card => {
+        const owned = unlockedCardIds.includes(card.id);
+        const item = document.createElement('div');
+        item.className = 'preview-card-item';
+        item.innerHTML = `<div class="preview-card-frame"><img src="${card.image}" alt="${card.name}"></div><div style="font-size:0.95rem;text-align:center;">${card.name} ${owned ? '✓' : ''}</div>`;
+        if (!owned) {
+          const b = document.createElement('button');
+          b.type = 'button'; b.className = 'wing-pin-btn'; b.textContent = chaseCardId === card.id ? '🕊️ Chasing' : '🕊️ Pin';
+          b.onclick = () => { chaseCardId = chaseCardId === card.id ? null : card.id; save(); openPreview(packKey); renderBinder(); };
+          item.appendChild(b);
+        }
+        grid.appendChild(item);
+      });
       document.getElementById('previewModal').style.display = 'flex';
     }
 
-    function closePreviewModal() {
-      document.getElementById('previewModal').style.display = 'none';
-      currentPreviewPackKey = null;
-    }
-
-    function renderPreviewModalCards(packKey) {
-      const grid = document.getElementById('previewCardsGrid');
-      if (!grid) return;
-      grid.innerHTML = '';
-
-      const packCards = cardsDatabase.filter((c) => c.pack === packKey);
-      packCards.forEach((card) => {
-        const isUnlocked = unlockedCardIds.includes(card.id);
-        const isPinned = chaseCardId === card.id;
-
-        const item = document.createElement('div');
-        item.className = 'preview-card-item';
-
-        const frame = document.createElement('div');
-        frame.className = `preview-card-frame ${previewBlurMode && !isUnlocked ? 'is-blurred' : ''}`;
-        frame.innerHTML = `
-          <img src="${card.image}" alt="${card.name}" onerror="this.src='${cardFallbackSvg(card.name)}'">
-          <span class="preview-status-pill ${isUnlocked ? 'owned' : ''}">${isUnlocked ? 'Collected' : 'Locked'}</span>
-        `;
-
-        const foot = document.createElement('div');
-        foot.className = 'preview-card-foot';
-
-        const nameSpan = document.createElement('span');
-        nameSpan.className = 'preview-card-name';
-        nameSpan.textContent = card.name;
-        foot.appendChild(nameSpan);
-
-        if (!isUnlocked) {
-          const pinBtn = document.createElement('button');
-          pinBtn.type = 'button';
-          pinBtn.className = `wing-pin-btn ${isPinned ? 'is-pinned' : ''}`;
-          pinBtn.title = isPinned ? 'Unpin Chase Card' : 'Pin as Chase Card';
-          pinBtn.setAttribute('aria-label', isPinned ? 'Unpin Chase Card' : 'Pin as Chase Card');
-          pinBtn.innerHTML = `${getPuffyWingSvg(15)}<span>${isPinned ? 'Pinned' : 'Pin'}</span>`;
-          pinBtn.addEventListener('click', () => toggleChasePin(card.id));
-          foot.appendChild(pinBtn);
-        }
-
-        item.appendChild(frame);
-        item.appendChild(foot);
-        grid.appendChild(item);
-      });
-    }
-
-    /* ====================================================================
-       PACK BOUTIQUE & FOIL ENVELOPE TEAR-OPEN REVEAL
-       ==================================================================== */
-    function updateBoutiqueCounts() {
-      packs.forEach((p) => {
-        const total = cardsDatabase.filter((c) => c.pack === p.key).length;
-        const left = cardsDatabase.filter((c) => c.pack === p.key && !unlockedCardIds.includes(c.id)).length;
-        const el = document.getElementById(`rem-${p.key}`);
-        if (el) el.textContent = `${left} / ${total} left`;
-      });
-    }
-
-    function buyPack(packType) {
-      if (coins < 50) {
-        showToast('You need at least 50 Coins to tear open a pack! Keep studying!');
-        return;
-      }
-
-      const availablePool = packType === 'random'
-        ? cardsDatabase.filter((card) => !unlockedCardIds.includes(card.id))
-        : cardsDatabase.filter((card) => card.pack === packType && !unlockedCardIds.includes(card.id));
-
-      if (availablePool.length === 0) {
-        showToast(
-          packType === 'random'
-            ? `You collected all ${cardsDatabase.length} PondPhuwin photocards!`
-            : 'Every card in this pack is already unlocked! Try another pack!'
-        );
-        return;
-      }
-
-      const envEl = document.getElementById(`env-${packType}`);
-      if (envEl) {
-        envEl.classList.remove('tearing');
-        void envEl.offsetWidth;
-        envEl.classList.add('tearing');
-      }
-
-      const randomIndex = Math.floor(Math.random() * availablePool.length);
-      const pulledCard = availablePool[randomIndex];
-      const wasChaseCard = chaseCardId && pulledCard.id === chaseCardId;
-
+    function pullPack(packKey) {
+      if (coins < 50) return showToast('Need 50 Coins! Study to earn more.');
+      const pool = cardsDatabase.filter(c => (packKey === 'random' || c.pack === packKey) && !unlockedCardIds.includes(c.id));
+      if (!pool.length) return showToast('Pack complete!');
       coins -= 50;
-      updateCoinDisplay();
-
-      unlockedCardIds.push(pulledCard.id);
-      if (wasChaseCard) {
-        chaseCardId = null;
-      }
-
-      saveUserData();
-      updateChasePinUI();
-      renderBinder();
-      renderStudyTracker();
-      updateBoutiqueCounts();
-
-      setTimeout(() => {
-        showPullModal(pulledCard, wasChaseCard);
-      }, 240);
-    }
-
-    function cardFallbackSvg(label) {
-      return (
-        'data:image/svg+xml;utf8,' +
-        encodeURIComponent(
-          `<svg xmlns="http://www.w3.org/2000/svg" width="165" height="255" viewBox="0 0 165 255">` +
-          `<rect width="100%" height="100%" fill="#F3C6D3"/>` +
-          `<text x="50%" y="50%" fill="#3A2E39" font-size="15" font-family="Georgia, serif" text-anchor="middle" dominant-baseline="middle">${label}</text>` +
-          `</svg>`
-        )
-      );
-    }
-
-    function showPullModal(card, isChaseUnlock = false) {
-      const heading = document.getElementById('pullModalHeading');
-      if (heading) {
-        heading.innerHTML = isChaseUnlock
-          ? `${getPuffyWingSvg(24)} Chase Card Unlocked!`
-          : 'Photocard Unlocked!';
-      }
-
-      const slot = document.getElementById('modalCardSlot');
-      slot.className = 'photocard iconic-reveal-card';
-      slot.innerHTML = `<img src="${card.image}" alt="${card.name}" onerror="this.src='${cardFallbackSvg(card.name)}'">`;
-      document.getElementById('modalCardName').textContent = isChaseUnlock
-        ? `${card.name} — You did it!`
-        : card.name;
+      const card = pool[Math.floor(Math.random() * pool.length)];
+      unlockedCardIds.push(card.id);
+      if (chaseCardId === card.id) chaseCardId = null;
+      save(); updateUI();
+      document.getElementById('modalCardSlot').innerHTML = `<img src="${card.image}" alt="${card.name}">`;
+      document.getElementById('modalCardName').textContent = card.name;
       document.getElementById('pullModal').style.display = 'flex';
     }
 
-    function closePullModal() {
-      document.getElementById('pullModal').style.display = 'none';
-      renderBinder();
-    }
-
-    /* ====================================================================
-       RING-BOUND ALBUM SPREAD RENDERER
-       ==================================================================== */
-    function openViewModal(card) {
-      const slot = document.getElementById('viewCardSlot');
-      slot.className = 'photocard';
-      slot.innerHTML = `<img src="${card.image}" alt="${card.name}" onerror="this.src='${cardFallbackSvg(card.name)}'">`;
-      document.getElementById('viewCardName').textContent = card.name;
-      document.getElementById('viewModal').style.display = 'flex';
-    }
-
-    function closeViewModal() {
-      document.getElementById('viewModal').style.display = 'none';
-    }
-
     function renderBinder() {
+      const filters = document.getElementById('binderFilters');
+      filters.innerHTML = '';
+      const allBtn = document.createElement('button');
+      allBtn.type = 'button'; allBtn.className = `filter-pill ${activeFilter === 'all' ? 'active' : ''}`; allBtn.textContent = 'All';
+      allBtn.onclick = () => { activeFilter = 'all'; page = 1; renderBinder(); };
+      filters.appendChild(allBtn);
+      packs.slice(0, 8).forEach(p => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = `filter-pill ${activeFilter === p.key ? 'active' : ''}`; b.textContent = p.name;
+        b.onclick = () => { activeFilter = p.key; page = 1; renderBinder(); };
+        filters.appendChild(b);
+      });
+
+      const q = searchQ.trim().toLowerCase();
+      const list = cardsDatabase.filter(c => (activeFilter === 'all' || c.pack === activeFilter) && (!q || c.name.toLowerCase().includes(q)));
+      const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+      page = Math.min(page, pages);
+      const slice = showAll ? list : list.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+      document.getElementById('pageIndicator').textContent = showAll ? `All (${list.length})` : `Page ${page} / ${pages}`;
+
       const grid = document.getElementById('binderGrid');
       grid.innerHTML = '';
-
-      const normalizedQuery = albumSearchQuery.trim().toLowerCase();
-
-      const filteredCards = cardsDatabase.filter((c) => {
-        if (activeBinderFilter !== 'all' && c.pack !== activeBinderFilter) return false;
-        if (activeMemberFilter !== 'all' && c.member !== activeMemberFilter) return false;
-        if (activeCollectionTag !== 'all' && !(c.tags || []).includes(activeCollectionTag)) return false;
-        const isUnlocked = unlockedCardIds.includes(c.id);
-        if (activeStatusFilter === 'collected' && !isUnlocked) return false;
-        if (activeStatusFilter === 'locked' && isUnlocked) return false;
-        if (normalizedQuery) {
-          const cleanQuery = normalizedQuery.replace(/^#/, '');
-          const hay = `${c.name.toLowerCase()} ${c.packName.toLowerCase()} ${(c.tags || []).join(' ').toLowerCase()} ${c.id.toLowerCase()}`;
-          if (!hay.includes(cleanQuery) && !c.name.toLowerCase().includes(normalizedQuery)) {
-            return false;
-          }
-        }
-        return true;
+      slice.forEach(card => {
+        const owned = unlockedCardIds.includes(card.id);
+        const sleeve = document.createElement('div');
+        sleeve.className = 'pocket-sleeve';
+        sleeve.innerHTML = `<div class="pocket-sleeve-head"><div class="pocket-sleeve-dots"><span></span><span></span></div><span>${chaseCardId === card.id ? '🕊️' : ''}</span></div><div class="photocard ${owned ? '' : 'locked'}"><img class="${owned ? '' : 'blurred-preview'}" src="${card.image}" alt="${card.name}">${owned ? '' : '<div class="locked-frosted-badge"><span>🔒</span><span class="lock-tag">Locked</span></div>'}</div><div class="pocket-caption"><span>${card.name}</span><span>${owned ? 'Collected' : 'Blurred'}</span></div>`;
+        sleeve.querySelector('.photocard').onclick = () => {
+          if (!owned) return showToast('Locked! Pull a pack to unblur.');
+          document.getElementById('viewCardName').textContent = card.name;
+          document.getElementById('viewCardSlot').innerHTML = `<img src="${card.image}" alt="${card.name}">`;
+          document.getElementById('viewModal').style.display = 'flex';
+        };
+        grid.appendChild(sleeve);
       });
+    }
 
-      const totalPages = Math.max(1, Math.ceil(filteredCards.length / POCKETS_PER_PAGE));
-      if (currentAlbumPage > totalPages) currentAlbumPage = totalPages;
-
-      const visibleCards = showAllPockets
-        ? filteredCards
-        : filteredCards.slice((currentAlbumPage - 1) * POCKETS_PER_PAGE, currentAlbumPage * POCKETS_PER_PAGE);
-
-      const pageInd = document.getElementById('pageIndicator');
-      const prevBtn = document.getElementById('prevPageBtn');
-      const nextBtn = document.getElementById('nextPageBtn');
-      const toggleSpreadBtn = document.getElementById('toggleSpreadBtn');
-
-      if (showAllPockets) {
-        pageInd.textContent = `Showing All (${filteredCards.length})`;
-        prevBtn.disabled = true;
-        nextBtn.disabled = true;
-        toggleSpreadBtn.textContent = '9-Pocket View';
-      } else {
-        pageInd.textContent = `Page ${currentAlbumPage} / ${totalPages}`;
-        prevBtn.disabled = currentAlbumPage <= 1;
-        nextBtn.disabled = currentAlbumPage >= totalPages;
-        toggleSpreadBtn.textContent = 'Show All';
+    function renderJournal() {
+      const todayMins = Math.floor((studyHistory[todayKey()] || 0) / 60);
+      document.getElementById('todayStudyDisplay').textContent = `${todayMins}m`;
+      document.getElementById('journalTodayBig').textContent = `${todayMins}m`;
+      document.getElementById('journalMilestoneBig').textContent = `${unlockedCardIds.length} / ${cardsDatabase.length}`;
+      const bars = document.getElementById('weekBarsGrid');
+      bars.innerHTML = '';
+      let sum = 0;
+      for (let i = 6; i >= 0; i--) {
+        const d = new Date(); d.setDate(d.getDate() - i);
+        const k = d.toISOString().slice(0, 10);
+        const s = studyHistory[k] || 0; sum += s;
+        const col = document.createElement('div');
+        col.className = `day-bar-col ${i === 0 ? 'is-today' : ''}`;
+        col.innerHTML = `<div class="day-bar-track"><div class="day-bar-fill" style="height:${Math.min(100, Math.max(8, Math.round(s / 36)))}%"></div></div><div class="day-bar-label">${i === 0 ? 'Today' : d.toLocaleDateString(undefined, { weekday: 'short' })}</div>`;
+        bars.appendChild(col);
       }
+      document.getElementById('weeklyTotalBadge').textContent = `${Math.floor(sum / 60)}m`;
+    }
 
-      if (visibleCards.length === 0) {
-        const emptyNote = document.createElement('div');
-        emptyNote.style.gridColumn = '1 / -1';
-        emptyNote.style.textAlign = 'center';
-        emptyNote.style.padding = '28px 12px';
-        emptyNote.style.fontFamily = 'var(--font-grace)';
-        emptyNote.style.fontSize = '1.25rem';
-        emptyNote.textContent = 'No photocards match that filter or search.';
-        grid.appendChild(emptyNote);
-      }
-
-      visibleCards.forEach((card) => {
-        const isUnlocked = unlockedCardIds.includes(card.id);
-        const isPinned = chaseCardId === card.id;
-        const pocket = document.createElement('div');
-        pocket.className = 'pocket-sleeve';
-
-        const sleeveHead = document.createElement('div');
-        sleeveHead.className = 'pocket-sleeve-head';
-        sleeveHead.innerHTML = `<div class="pocket-sleeve-dots"><span></span><span></span></div>`;
-
-        if (!isUnlocked) {
-          const pinBtn = document.createElement('button');
-          pinBtn.type = 'button';
-          pinBtn.className = `wing-pin-btn ${isPinned ? 'is-pinned' : ''}`;
-          pinBtn.title = isPinned ? 'Unpin Chase Card' : 'Pin as Chase Card';
-          pinBtn.innerHTML = `${getPuffyWingSvg(15)} <span>${isPinned ? 'Chasing' : 'Pin'}</span>`;
-          pinBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            toggleChasePin(card.id);
-          });
-          sleeveHead.appendChild(pinBtn);
-        }
-
-        const cardElem = document.createElement('div');
-        cardElem.className = `photocard ${isUnlocked ? 'unlocked' : 'locked'}`;
-
-        if (isUnlocked) {
-          cardElem.innerHTML = `<img src="${card.image}" alt="${card.name}" onerror="this.src='${cardFallbackSvg(card.name)}'">`;
-          cardElem.addEventListener('click', () => openViewModal(card));
-        } else {
-          cardElem.innerHTML = `
-            <img class="blurred-preview" src="${card.image}" alt="Locked Photocard" onerror="this.src='${cardFallbackSvg('PondPhuwin')}'">
-            <div class="locked-frosted-badge">
-              <span class="lock-icon">🔒</span>
-              <span class="lock-tag">Locked</span>
-            </div>
-          `;
-          cardElem.addEventListener('click', () => {
-            showToast('Locked! Study and pull a pack (50 Coins) to unblur this photocard.');
-          });
-        }
-
-        const caption = document.createElement('div');
-        caption.className = 'pocket-caption';
-        caption.innerHTML = `
-          <span>${card.name}</span>
-          <span class="pocket-tag">${isUnlocked ? 'Collected' : 'Blurred'}</span>
-        `;
-
-        pocket.appendChild(sleeveHead);
-        pocket.appendChild(cardElem);
-        pocket.appendChild(caption);
-        grid.appendChild(pocket);
-      });
-
-      const total = cardsDatabase.length;
-      const count = unlockedCardIds.length;
-      const pct = total > 0 ? Math.round((count / total) * 100) : 0;
-
-      document.getElementById('binderProgress').textContent = `Collected: ${count} / ${total} photocards`;
+    function updateUI() {
+      document.getElementById('coinCount').textContent = String(coins);
+      const pct = Math.round((unlockedCardIds.length / cardsDatabase.length) * 100);
+      document.getElementById('binderProgress').textContent = `Collected: ${unlockedCardIds.length} / ${cardsDatabase.length} photocards`;
       document.getElementById('binderPercent').textContent = `${pct}%`;
       document.getElementById('binderProgressBar').style.width = `${pct}%`;
+      const badge = document.getElementById('chasePinBadge');
+      const card = cardsDatabase.find(c => c.id === chaseCardId);
+      if (card) { document.getElementById('chasePinLabel').textContent = `Chasing: ${card.name}`; badge.classList.add('active'); }
+      else badge.classList.remove('active');
+      drawTimer(); renderBinder(); renderBoutique(); renderJournal();
     }
 
-    /* ====================================================================
-       PUBLIC STICKERS & EMOJIS DRAWER
-       ==================================================================== */
-    const DEFAULT_EMOJIS = [
-      '🐼', '🎧', '🌸', '🌿', '🧸', '✨',
-      '🍓', '🍵', '🎀', '💌', '🌷', '☁️',
-      '🌙', '🦋', '🍰', '📚', '💫', '🫶'
-    ];
-
-    function initStickerPalette() {
-      const palette = document.getElementById('stickerPalette');
-      palette.innerHTML = '';
-      DEFAULT_EMOJIS.forEach((emoji) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'sticker-emoji-btn';
-        btn.textContent = emoji;
-        btn.addEventListener('click', () => addSticker('emoji', emoji));
-        palette.appendChild(btn);
-      });
+    let tickInterval = null;
+    function startTickLoop() {
+      clearInterval(tickInterval);
+      tickInterval = setInterval(() => {
+        reconcileTimer(false);
+        drawTimer();
+        renderJournal();
+        document.getElementById('coinCount').textContent = String(coins);
+      }, 500);
     }
 
-    function addSticker(type, content) {
-      const clean = content.trim();
-      if (!clean) return;
-
-      const x = Math.round(window.innerWidth * (0.32 + Math.random() * 0.34));
-      const y = Math.round(window.innerHeight * (0.28 + Math.random() * 0.34));
-
-      placedStickers.push({
-        id: 'stk_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
-        type,
-        content: clean,
-        x,
-        y
-      });
-
-      saveUserData();
-      renderStickers();
-    }
-
-    function removeSticker(id) {
-      placedStickers = placedStickers.filter((s) => s.id !== id);
-      saveUserData();
-      renderStickers();
-    }
-
-    function renderStickers() {
-      const stage = document.getElementById('stickerStage');
-      stage.innerHTML = '';
-
-      placedStickers.forEach((stk) => {
-        const el = document.createElement('div');
-        el.className = 'dropped-sticker';
-        el.style.left = `${stk.x}px`;
-        el.style.top = `${stk.y}px`;
-
-        if (stk.type === 'png') {
-          const img = document.createElement('img');
-          img.src = stk.content;
-          img.alt = 'Sticker';
-          img.onerror = () => removeSticker(stk.id);
-          el.appendChild(img);
-        } else {
-          const span = document.createElement('span');
-          span.className = 'sticker-emoji';
-          span.textContent = stk.content;
-          el.appendChild(span);
-        }
-
-        const closeBtn = document.createElement('button');
-        closeBtn.type = 'button';
-        closeBtn.className = 'del-sticker';
-        closeBtn.textContent = '×';
-        closeBtn.title = 'Remove sticker';
-        closeBtn.addEventListener('click', (e) => {
-          e.stopPropagation();
-          removeSticker(stk.id);
-        });
-        el.appendChild(closeBtn);
-
-        let dragging = false;
-        let offsetX = 0;
-        let offsetY = 0;
-
-        el.addEventListener('pointerdown', (e) => {
-          if (e.target === closeBtn) return;
-          dragging = true;
-          offsetX = e.clientX - stk.x;
-          offsetY = e.clientY - stk.y;
-          el.setPointerCapture(e.pointerId);
-        });
-
-        el.addEventListener('pointermove', (e) => {
-          if (!dragging) return;
-          stk.x = Math.max(8, Math.min(window.innerWidth - 58, e.clientX - offsetX));
-          stk.y = Math.max(8, Math.min(window.innerHeight - 58, e.clientY - offsetY));
-          el.style.left = `${stk.x}px`;
-          el.style.top = `${stk.y}px`;
-        });
-
-        el.addEventListener('pointerup', (e) => {
-          if (!dragging) return;
-          dragging = false;
-          el.releasePointerCapture(e.pointerId);
-          saveUserData();
-        });
-
-        stage.appendChild(el);
-      });
-    }
-
-    /* ====================================================================
-       WORKSPACE FOLDER TAB SWITCHER
-       ==================================================================== */
-    function switchWorkspaceTab(tabKey) {
-      document.querySelectorAll('.folder-tab').forEach((btn) => {
-        btn.classList.toggle('active', btn.dataset.tab === tabKey);
-      });
-      document.querySelectorAll('.tab-panel').forEach((panel) => {
-        panel.classList.toggle('active', panel.id === `panel-${tabKey}`);
-      });
-    }
-
-    /* ====================================================================
-       DOM INITIALIZATION & EVENT LISTENERS
-       ==================================================================== */
     document.addEventListener('DOMContentLoaded', () => {
-      initPackEnvelopeImages();
-      initCoinIcon();
-      initStickerPalette();
-      initUserSession();
-      updateTimerVisuals();
+      load();
+      reconcileTimer(true);
+      updateUI();
+      renderPlaylistGrid();
+      selectMv(0, false);
+      if (running) startTickLoop();
 
-      document.querySelectorAll('.sound-chip[data-sound]').forEach((btn) => {
-        btn.addEventListener('click', () => setSoundMode(btn.dataset.sound));
-      });
-
-      document.querySelectorAll('.folder-tab[data-tab]').forEach((tabBtn) => {
-        tabBtn.addEventListener('click', () => switchWorkspaceTab(tabBtn.dataset.tab));
-      });
-
-      document.getElementById('chasePinUnpinBtn').addEventListener('click', () => {
-        if (chaseCardId) toggleChasePin(chaseCardId);
-      });
-
-      document.getElementById('signupBtn').addEventListener('click', () => openAuthModal('signup'));
-      document.getElementById('closeAuthModalBtn').addEventListener('click', closeAuthModal);
-      document.getElementById('authForm').addEventListener('submit', handleAuthSubmit);
-      document.getElementById('authModal').addEventListener('click', (e) => {
-        if (e.target.id === 'authModal') closeAuthModal();
-      });
-
-      document.querySelectorAll('.preset-chip[data-minutes]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          document.getElementById('customInlineBox').classList.remove('open');
-          setTimerPreset(parseInt(btn.dataset.minutes, 10), btn);
-        });
-      });
-
-      document.getElementById('customPresetBtn').addEventListener('click', (e) => {
-        setActivePresetBtn(e.currentTarget);
-        document.getElementById('customInlineBox').classList.toggle('open');
-      });
-
-      document.getElementById('applyCustomBtn').addEventListener('click', () => {
-        const mins = parseInt(document.getElementById('customMinutesInput').value, 10);
-        if (mins && mins >= 1 && mins <= 180) {
-          setTimerPreset(mins, document.getElementById('customPresetBtn'));
-          document.getElementById('customInlineBox').classList.remove('open');
-          showToast(`Timer set to ${mins} minutes.`);
-        } else {
-          showToast('Enter minutes between 1 and 180.');
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) {
+          reconcileTimer(true);
+          updateUI();
         }
       });
 
-      document.getElementById('startBtn').addEventListener('click', toggleTimer);
-      document.getElementById('resetBtn').addEventListener('click', resetTimer);
-      document.getElementById('quickPullBtn').addEventListener('click', () => buyPack('random'));
-
-      const statusFilterBtn = document.getElementById('statusFilterBtn');
-      statusFilterBtn.addEventListener('click', () => {
-        if (activeStatusFilter === 'all') {
-          activeStatusFilter = 'collected';
-          statusFilterBtn.textContent = 'Status: Collected';
-        } else if (activeStatusFilter === 'collected') {
-          activeStatusFilter = 'locked';
-          statusFilterBtn.textContent = 'Status: Locked';
-        } else {
-          activeStatusFilter = 'all';
-          statusFilterBtn.textContent = 'Status: All';
+      document.getElementById('coinIconImg').src = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#F7EBAD" stroke="#3A2E39" stroke-width="3.5"/><text x="32" y="40" text-anchor="middle" font-size="24" font-family="Georgia" fill="#3A2E39">C</text></svg>');
+      document.querySelectorAll('.folder-tab').forEach(b => b.onclick = () => {
+        document.querySelectorAll('.folder-tab').forEach(x => x.classList.toggle('active', x === b));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === `panel-${b.dataset.tab}`));
+      });
+      document.querySelectorAll('.sound-chip').forEach(c => c.onclick = () => {
+        soundMode = c.dataset.sound;
+        document.querySelectorAll('.sound-chip').forEach(x => x.classList.toggle('active', x === c));
+      });
+      document.querySelectorAll('.preset-chip').forEach(c => c.onclick = () => {
+        if (running) return showToast('Pause or reset before changing presets.');
+        presetMinutes = Number(c.dataset.minutes);
+        durationSec = presetMinutes * 60;
+        secLeft = durationSec;
+        trackedSec = 0;
+        awardedBlocks = 0;
+        save(); drawTimer();
+      });
+      document.getElementById('startBtn').onclick = () => {
+        if ('Notification' in window && Notification.permission === 'default') {
+          Notification.requestPermission().catch(() => {});
         }
-        statusFilterBtn.classList.toggle('active', activeStatusFilter !== 'all');
-        currentAlbumPage = 1;
-        renderBinder();
-      });
-
-      document.getElementById('albumSearchInput').addEventListener('input', (e) => {
-        albumSearchQuery = e.target.value || '';
-        currentAlbumPage = 1;
-        renderBinder();
-      });
-
-      document.getElementById('exportSaveBtn').addEventListener('click', exportSaveJson);
-      const importFileInput = document.getElementById('importSaveFile');
-      document.getElementById('importSaveBtn').addEventListener('click', () => importFileInput.click());
-      importFileInput.addEventListener('change', (e) => {
-        const file = e.target.files && e.target.files[0];
-        importSaveJsonFile(file);
-        e.target.value = '';
-      });
-
-      document.getElementById('prevPageBtn').addEventListener('click', () => {
-        if (currentAlbumPage > 1) {
-          currentAlbumPage -= 1;
-          renderBinder();
-        }
-      });
-
-      document.getElementById('nextPageBtn').addEventListener('click', () => {
-        currentAlbumPage += 1;
-        renderBinder();
-      });
-
-      document.getElementById('toggleSpreadBtn').addEventListener('click', () => {
-        showAllPockets = !showAllPockets;
-        renderBinder();
-      });
-
-      document.querySelectorAll('[data-pack]').forEach((btn) => {
-        btn.addEventListener('click', () => buyPack(btn.dataset.pack));
-      });
-
-      document.querySelectorAll('[data-preview-pack]').forEach((btn) => {
-        btn.addEventListener('click', () => openPreviewModal(btn.dataset.previewPack));
-      });
-
-      document.getElementById('closePreviewModalBtn').addEventListener('click', closePreviewModal);
-      document.getElementById('previewModal').addEventListener('click', (e) => {
-        if (e.target.id === 'previewModal') closePreviewModal();
-      });
-
-      document.getElementById('previewClearBtn').addEventListener('click', () => {
-        previewBlurMode = false;
-        document.getElementById('previewClearBtn').classList.add('active');
-        document.getElementById('previewBlurBtn').classList.remove('active');
-        if (currentPreviewPackKey) renderPreviewModalCards(currentPreviewPackKey);
-      });
-
-      document.getElementById('previewBlurBtn').addEventListener('click', () => {
-        previewBlurMode = true;
-        document.getElementById('previewBlurBtn').classList.add('active');
-        document.getElementById('previewClearBtn').classList.remove('active');
-        if (currentPreviewPackKey) renderPreviewModalCards(currentPreviewPackKey);
-      });
-
-      document.getElementById('closePullModalBtn').addEventListener('click', closePullModal);
-      document.getElementById('pullModal').addEventListener('click', (e) => {
-        if (e.target.id === 'pullModal') closePullModal();
-      });
-
-      document.getElementById('closeViewModalBtn').addEventListener('click', closeViewModal);
-      document.getElementById('viewModal').addEventListener('click', (e) => {
-        if (e.target.id === 'viewModal') closeViewModal();
-      });
-
-      const guidePopover = document.getElementById('guidePopover');
-      document.getElementById('toggleGuideBtn').addEventListener('click', () => {
-        guidePopover.classList.toggle('open');
-      });
-      document.getElementById('closeGuideBtn').addEventListener('click', () => {
-        guidePopover.classList.remove('open');
-      });
-
-      const stickersDrawer = document.getElementById('stickersDrawer');
-      document.getElementById('toggleStickersBtn').addEventListener('click', () => {
-        stickersDrawer.classList.toggle('open');
-      });
-      document.getElementById('closeStickersBtn').addEventListener('click', () => {
-        stickersDrawer.classList.remove('open');
-      });
-
-      document.getElementById('addStickerPngBtn').addEventListener('click', () => {
-        const input = document.getElementById('stickerPngInput');
-        const url = input.value.trim();
-        if (!url || (!url.startsWith('http://') && !url.startsWith('https://'))) {
-          showToast('Please paste a valid sticker PNG link (https://...).');
+        if (running) {
+          reconcileTimer(false);
+          running = false;
+          endAt = null;
+          clearInterval(tickInterval);
+          save(); drawTimer();
           return;
         }
-        addSticker('png', url);
-        input.value = '';
+        running = true;
+        endAt = Date.now() + secLeft * 1000;
+        save(); drawTimer(); startTickLoop();
+      };
+      document.getElementById('resetBtn').onclick = () => {
+        clearInterval(tickInterval);
+        running = false; endAt = null;
+        secLeft = durationSec; trackedSec = 0; awardedBlocks = 0;
+        save(); drawTimer();
+      };
+      document.getElementById('quickPullBtn').onclick = () => pullPack('random');
+      document.getElementById('closePreviewModalBtn').onclick = () => document.getElementById('previewModal').style.display = 'none';
+      document.getElementById('closePullModalBtn').onclick = () => document.getElementById('pullModal').style.display = 'none';
+      document.getElementById('closeViewModalBtn').onclick = () => document.getElementById('viewModal').style.display = 'none';
+      document.getElementById('mvPrevBtn').onclick = () => selectMv(activeMvIndex - 1, true);
+      document.getElementById('mvNextBtn').onclick = () => selectMv(activeMvIndex + 1, true);
+      document.getElementById('embedSkipBtn').onclick = () => selectMv(activeMvIndex + 1, true);
+      document.getElementById('mvToggleFallbackBtn').onclick = () => setBlockedBanner(!document.getElementById('embedBlockedBanner').classList.contains('show'));
+      document.getElementById('studilyliChip').onclick = e => { const n = document.getElementById('studilyliLoveNote'); e.currentTarget.setAttribute('aria-expanded', String(n.classList.toggle('open'))); };
+      document.getElementById('albumSearchInput').oninput = e => { searchQ = e.target.value; page = 1; renderBinder(); };
+      document.getElementById('prevPageBtn').onclick = () => { if (page > 1) { page--; renderBinder(); } };
+      document.getElementById('nextPageBtn').onclick = () => { page++; renderBinder(); };
+      document.getElementById('toggleSpreadBtn').onclick = () => { showAll = !showAll; renderBinder(); };
+      document.getElementById('chasePinUnpinBtn').onclick = () => { chaseCardId = null; save(); updateUI(); };
+      document.getElementById('toggleGuideBtn').onclick = () => document.getElementById('guidePopover').classList.toggle('open');
+      document.getElementById('toggleStickersBtn').onclick = () => document.getElementById('stickersDrawer').classList.toggle('open');
+      const pal = document.getElementById('stickerPalette');
+      ['🐼','🎧','🌸','🌿','🧸','✨'].forEach(em => {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'sticker-emoji-btn'; b.textContent = em;
+        b.onclick = () => { placedStickers.push({ id: Date.now() + Math.random(), em, x: 180 + Math.random() * 200, y: 180 + Math.random() * 200 }); save(); renderStickers(); };
+        pal.appendChild(b);
       });
-
-      document.getElementById('clearStickersBtn').addEventListener('click', () => {
-        placedStickers = [];
-        saveUserData();
-        renderStickers();
-        showToast('Cleared all stickers.');
-      });
+      document.getElementById('clearStickersBtn').onclick = () => { placedStickers = []; save(); renderStickers(); };
+      function renderStickers() {
+        const st = document.getElementById('stickerStage'); st.innerHTML = '';
+        placedStickers.forEach(s => {
+          const el = document.createElement('div'); el.className = 'dropped-sticker'; el.style.left = `${s.x}px`; el.style.top = `${s.y}px`;
+          el.innerHTML = `<span class="sticker-emoji">${s.em}</span><button type="button" class="del-sticker">×</button>`;
+          el.querySelector('.del-sticker').onclick = () => { placedStickers = placedStickers.filter(x => x.id !== s.id); save(); renderStickers(); };
+          st.appendChild(el);
+        });
+      }
+      renderStickers();
     });
   </script>
 </body>
