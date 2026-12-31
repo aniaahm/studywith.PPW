@@ -2449,7 +2449,16 @@
 
     let activeCollectionTag = 'all';
     let activeMemberFilter = 'all';
+const PONDPHUWIN_PLAYLIST = [
+  'Xlc4NiN3ZKk','e4y-58KJ1pg','iakJ8ODp3a4','PWMQorLzFWc','v5sjabMMcbM','uI5NWSN0wMA','KY7PUmYKr4g','pURfo4ey5y0','EwP8i4pfOHM','YhJgHZs24qQ','LxHuDCUXM6s','NWYYgOXbYHA','SeB0RsCPceI','qLb9ZfWBxIw','RVHUtn8x9y8','oa5nvcdJRcY','vL1xSwP48IU','KO78TDSp_bo','YpVjU4OJ4Ms','B7UejCpvCf8','_ROx1Bj3T0Y','J0-Js0sKQvk','PqxirEcuFTg','-Y9NfUPdlFg','RRD1Rtsj4cE','EZ7AO_G0MkE','K7u_RcLipSc','Nmd1A2QnQBI','Hr2JwNfi4ag','lrzwXAkjL30','p6zhxmrdUNk','E_iHxCqX_vE','Bzx89phzpek'
+].map((id, i) => ({
+  index: i + 1,
+  id,
+  url: `https://www.youtube.com/watch?v=${id}&list=PL5eOPPU_Axrvpl3TLLjoyC1kg7aAEIvS1&index=${i + 1}`
+}));
 
+let activePlaylistIndex = 0, playlistFilterQuery = '';
+    
     /* ====================================================================
        3. PACK DEFINITIONS & AUTOMATIC DATABASE BUILDER
        ==================================================================== */
@@ -3720,7 +3729,23 @@
         panel.classList.toggle('active', panel.id === `panel-${tabKey}`);
       });
     }
-
+function renderPlaylist() {
+  const track = PONDPHUWIN_PLAYLIST[activePlaylistIndex];
+  document.getElementById('playlistIframe').src = `https://www.youtube-nocookie.com/embed/${track.id}?list=PL5eOPPU_Axrvpl3TLLjoyC1kg7aAEIvS1&rel=0`;
+  document.getElementById('playlistNowPlaying').textContent = `MV #${track.index} / ${PONDPHUWIN_PLAYLIST.length}`;
+  document.getElementById('playlistExternalLink').href = track.url;
+  const grid = document.getElementById('playlistGrid'); grid.innerHTML = '';
+  const q = playlistFilterQuery.trim().toLowerCase().replace(/^#/, '');
+  PONDPHUWIN_PLAYLIST.filter((t) => !q || String(t.index).includes(q)).forEach((t) => {
+    const card = document.createElement('div');
+    card.className = `playlist-track-card ${t.index - 1 === activePlaylistIndex ? 'is-active' : ''}`;
+    card.innerHTML = `
+      <button type="button" class="playlist-thumb-btn"><img src="https://i.ytimg.com/vi/${t.id}/hqdefault.jpg" alt="MV #${t.index}" loading="lazy"></button>
+      <div class="playlist-track-meta"><span>MV #${t.index}</span><a href="${t.url}" target="_blank" rel="noopener noreferrer">YouTube Link ↗</a></div>`;
+    card.querySelector('.playlist-thumb-btn').addEventListener('click', () => { activePlaylistIndex = t.index - 1; renderPlaylist(); });
+    grid.appendChild(card);
+  });
+}
     /* ====================================================================
        DOM INITIALIZATION & EVENT LISTENERS
        ==================================================================== */
